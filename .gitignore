@@ -1,0 +1,17 @@
+# 白名单：默认忽略根目录下的一切，只跟踪公开的部分。
+# 私有内容留在本地，不进入 git，与处理密钥的方式相同。
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/docs-site/
+/docs-site/README.md
+!/docs-site/azure-ai/
+!/assets/
+/assets/*
+!/assets/diagrams/
+/assets/diagrams/*
+!/assets/diagrams/export/
+# 未被页面引用的草稿，保留在本地
+/assets/diagrams/export/foundry-agent-platform-v2-layered.png
+/assets/diagrams/export/foundry-agent-platform-v3-hub.png
