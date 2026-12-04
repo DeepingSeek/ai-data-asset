@@ -47,7 +47,7 @@ Tool calling（函数调用）是模型请求“调用某个函数并传入这�
 2. 模型返回 tool call，应用据此调用自己的函数或 API。
 3. 应用把执行结果追加到对话，再次调用模型，得到最终回答。
 
-![图：工具调用往返，图中 ①–⑧ 为时序编号，应用在校验通过后才执行函数（自绘）](../../../../assets/diagrams/export/agents-tool-calling-01.png)
+![图：工具调用往返，图中 ①–⑧ 为时序编号，校验失败分支接在 ③ 之后，应用在校验通过后才执行函数（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/agents-tool-calling-01.png)
 
 消息格式与具体 API 的写法见 [函数调用（API 写法）](../../Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-function-calling.md)。
 

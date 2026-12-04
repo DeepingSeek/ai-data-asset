@@ -66,7 +66,7 @@ Azure AI 的能力分为两类：可以直接调用的 AI 服务（Foundry Tools
 
 ## 选型步骤
 
-![图：选择 Azure AI 服务的决策路径（自绘）](../../../../assets/diagrams/export/choose-azure-ai-service-01.png)
+![图：选择 Azure AI 服务的决策路径（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/choose-azure-ai-service-01.png)
 
 | 步骤 | 检查什么 | 结果 |
 | --- | --- | --- |

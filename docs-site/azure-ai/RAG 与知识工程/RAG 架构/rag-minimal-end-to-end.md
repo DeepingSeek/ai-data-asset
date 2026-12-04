@@ -54,7 +54,7 @@ sources:
 
 以下脚本按 (a) 到 (f) 的顺序组织。每段代码都依赖前面的公共初始化。运行前安装依赖：`pip install azure-search-documents azure-identity openai`。
 
-![图：最小 RAG 示例的写入索引与查询回答两段流程，标出搜索索引、嵌入部署与对话部署三个组件（自绘）](../../../../assets/diagrams/export/rag-minimal-end-to-end-01.png)
+![图：最小 RAG 示例的写入索引与查询回答两段流程，标出搜索索引、嵌入部署与对话部署三个组件（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/rag-minimal-end-to-end-01.png)
 
 ### 公共初始化
 

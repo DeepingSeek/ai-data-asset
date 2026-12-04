@@ -4,135 +4,160 @@ slug: scenario-data-analysis-assistant
 category: 场景与案例 > 数据分析与自然语言查询
 type: Post
 status: Published
-last_synced_at: 2026-12-01
+last_synced_at: 2026-12-04
 content_role: decision
 volatility: high
 sources:
   - https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction
   - https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent
   - https://learn.microsoft.com/en-us/fabric/data-science/how-to-create-data-agent
-  - https://learn.microsoft.com/en-us/azure/architecture/ai-ml/
-read_scope: 正文已读
+  - https://learn.microsoft.com/en-us/fabric/enterprise/metrics-app
+  - https://learn.microsoft.com/en-us/fabric/fundamentals/copilot-fabric-consumption
+  - https://azure.microsoft.com/pricing/details/microsoft-fabric/
+  - https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing
+  - https://prices.azure.com/api/retail/prices
+read_scope: 正文已读（Copilot for Power BI 概述、Fabric 数据代理概念与创建页、容量指标应用页，2026-12-03 核对）；数据代理的计费口径与 token 计量位置未在已读页面中写明，见成本模块
 ---
 
 # 数据分析助手
 
-数据分析助手让业务人员用自然语言查询已定义好的指标，并临时切换维度。问数结果用于决策前，要先与报表对账。结果要进入财务结账或对外披露时，以固定报表为准。
+业务人员用自然语言查询已建模的指标，并临时切换维度。问数结果用于决策前，先与报表对账；进入财务结账或对外披露的数字，以固定报表为准。
 
 ## 解决的典型问题
 
-- 业务问题要先找报表、再筛选、再计算，链路长。自然语言问数能否缩短这条路径？见“典型条件”。
-- 同一指标在不同报表中数字不一致，问数会放大这个问题。见“失败模式”。
-- 报表内 Copilot 与 Fabric 数据代理（可配置、可发布的问数入口）应选哪一个？见“关键决策”。
+- 查一个指标要先找报表、再筛选、再计算，链路长。问数能否缩短这条路径？见“数据流”。
+- 同一指标在报表与问数中数字不一致，问数会放大这个问题。见“失败模式与验收”。
+- 报表内 Copilot 与 Fabric 数据代理应选哪一个？见“关键决策与权衡”。
+
+## 示意场景（假设）
+
+以下为示意场景，并非真实客户。假设一家零售企业有 800 名可以问数的业务人员（占位），销售与库存两个主题各有一个语义模型，月度财务结账使用固定报表。
+
+- 区域经理在周会前问“本周各门店销售额与上周相比如何”。问题围绕一个打开的报表，报表内 Copilot 即可回答。
+- 运营同事问“哪些高销量商品的库存低于安全线”。问题同时需要销售与库存两个语义模型，报表内 Copilot 的回答范围限于当前打开的报表，因此应配置数据代理。
+- 财务需要本月结账的收入数字。以固定报表为准，问数只用于探索原因。
 
 ## 典型条件
 
-适用于围绕已建模指标提问、临时切换维度或时间范围的场景。语义模型需定义度量值并补充字段说明。
+适用于围绕已建模指标提问、临时切换维度或时间范围的场景。语义模型要先为 AI 准备：定义度量值，并为关键表与字段补充描述。
 
 不适用于：
 
-- 需要归因、因果或预测分析。Fabric 数据代理生成读取查询，不负责这类分析。
-- 处理 PDF、Word 等非结构化文档。应使用[企业知识助手](../企业知识问答/scenario-enterprise-knowledge-assistant.md)。
+- 归因、因果或预测分析。数据代理只检索与汇总结构化数据，不执行高级分析、机器学习或因果推断。
+- 处理 PDF、Word、文本等非结构化文档。这类问题见[企业知识助手](../企业知识问答/scenario-enterprise-knowledge-assistant.md)。
+- 导出完整明细。数据代理的回答会限制并摘要返回的数据。
 
 ## 核心概念
 
 | 概念 | 在本场景中的含义 |
 | --- | --- |
 | 语义模型 | 表、关系、度量值与业务含义的集合，是问数的主要依据 |
-| 度量值 | 语义模型中定义好的指标公式。问数与报表应共用同一个度量值 |
-| 数据准备 | 模型所有者为语义模型补充描述、命名与业务说明，让 Copilot 正确理解数据 |
+| 度量值 | 语义模型中定义的指标公式。问数与报表应共用同一个度量值 |
 | 数据代理 | Fabric 中可配置、可发布的问数入口，可连接湖仓、仓库、语义模型、KQL 数据库等数据源 |
 | 口径 | 同一指标在报表与问数中的定义是否一致 |
 
 ## 数据流
 
-以 Fabric 数据代理为例，一次提问的处理步骤如下：
+以 Fabric 数据代理为例，一次提问依次经过以下步骤：
 
-1. 提问人以自己的 Microsoft Entra ID 身份提问。代理用该身份读取数据源的结构，只能看到其有权限的表与字段。
+1. 提问人以自己的 Microsoft Entra ID 身份提问。代理用该身份读取数据源的结构，只看到有权限的表与字段。
 2. 代理把问题、数据源结构、数据代理指令和示例查询组合起来，判断应查询哪个数据源。
-3. 按数据源选择生成工具：湖仓和仓库生成 SQL，语义模型生成 DAX，KQL 数据库生成 KQL。
-4. 校验生成的查询，并确认其为只读查询。
+3. 按数据源选择生成工具：湖仓与仓库生成 SQL，语义模型生成 DAX，KQL 数据库生成 KQL。
+4. 工具生成查询并校验。数据代理只生成读取查询，不生成创建、修改或删除数据的语句。
 5. 以提问人的权限执行查询。语义模型的行级安全与列级安全仍然生效。
-6. 把结果以可读形式返回给提问人。
+6. 返回结果，并展示中间步骤和生成的查询代码，便于核对。
+
+问数只需要对语义模型的读取权限，不需要工作区角色。配置或共享数据代理不授予底层数据权限。
 
 ## 关键决策与权衡
 
-### 问数入口选报表内 Copilot 还是 Fabric 数据代理
+### 问数入口：报表内 Copilot、数据代理还是固定报表
 
-Power BI 提供语义模型、报表与报表内 Copilot。Fabric 数据代理可查询湖仓、仓库、KQL 数据库和 Power BI 语义模型，因此可与报表内 Copilot 并存。
-
-| 方案 | 能回答的范围 | 代价 | 选择条件 |
+| 方案 | 回答范围 | 代价 | 选择条件 |
 | --- | --- | --- | --- |
-| 报表内 Copilot（Power BI） | 当前打开的报表及其语义模型；相关问题也可能由通用知识回答 | 在报表中操作；回答可能超出语义模型依据 | 问题围绕当前打开的报表，且可核对回答依据 |
-| Fabric 数据代理 | 湖仓、仓库、语义模型、KQL 数据库等，可组合多个数据源 | 需要配置数据表、指令与示例查询，发布后维护；示例查询不适用于语义模型 | 问题跨多个数据源，或要把问数作为独立入口发布给一组用户，并可被其他工具调用 |
+| 报表内 Copilot | 当前打开的报表及其语义模型。问题超出语义模型时，Copilot 改用模型的通用知识回答 | 只能在报表中使用；通用知识回答没有企业数据依据 | 问题围绕当前报表，且能核对回答是否引用了模型中的表与度量值 |
+| Fabric 数据代理 | 湖仓、仓库、语义模型、KQL 数据库等，可组合多个数据源 | 需要配置数据表、指令与示例查询，发布后需维护；示例查询不支持语义模型 | 问题跨多个数据源，或要作为独立入口发布给一组用户，并可被其他工具调用 |
 | 固定报表 | 预先设计好的视图 | 不能临时切换维度 | 问题集固定，结果需要逐个可追溯 |
 
-报表内 Copilot 与 Fabric 数据代理都要求受支持的付费容量，免费 SKU 和试用容量不支持。需求随容量层级、区域与功能体验而异，实施前按官方前提核对。按以下顺序选择：
+两种问数入口都需要付费容量。报表内 Copilot 不支持试用容量与免费层级；数据代理要求付费 Fabric 容量或 Power BI Premium 容量。两者的最低层级以官方页面为准。
+
+按以下顺序选择：
 
 1. 问题只围绕当前打开的报表：用报表内 Copilot。
 2. 问题跨多个数据源，或要作为独立入口发布给一组用户：用 Fabric 数据代理。
 3. 结果用于财务、对外披露或其他需要逐个数字可追溯的决策：以固定报表为准，问数只用于探索。
 
-![图：问数入口的选择顺序，依次判断问题范围、是否跨源或需独立发布，以及结果是否用于财务或对外披露（自绘）](../../../../assets/diagrams/export/scenario-data-analysis-assistant-01.png)
+![图：问数入口的选择顺序，依次判断问题范围、是否跨源或需独立发布，以及结果是否用于财务或对外披露（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-data-analysis-assistant-01.png)
 
-独立式 Copilot 与工作区应用内的 Copilot 正在退役（[退役安排见 Copilot for Power BI 概述](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction)），新方案应选用报表内 Copilot 或 Fabric 数据代理。
+### 指标定义放在哪里
 
-### 决策二：指标定义放在哪里
-
-- **语义模型的度量值（建议作为口径来源）**：报表与问数共用同一公式，改一处即可生效。代价是模型所有者要维护描述。只提问时，代理以提问人对语义模型的读取权限访问，不需要工作区级访问。
-- **数据代理的指令**：可以快速说明术语与数据源选择，但只作用于该代理。同一指标在其他入口仍可能得到不同结果。
+- **语义模型的度量值（建议作为口径来源）**：报表与问数读取同一公式，修改一处即可生效。代价是模型所有者要持续维护描述。
+- **数据代理的指令**：可以说明术语与数据源选择，但只作用于该代理。同一指标在其他入口仍可能得到不同结果。
 - **提问人自行编写的提示词**：每次提问各不相同，不能作为口径来源。
 
-## 成本驱动因素
+## 成本模块
 
-- **提问次数与对话长度**：Copilot 计费以 token 消耗为依据。对话越长，带入的上下文越多。
-- **下游用量**：问数触发的 DAX 查询、语义模型刷新与订阅，按 Fabric 标准路径单独计费。
-- **语义模型的刷新频率**：刷新频率由业务时效要求决定，频率越高，下游用量越多。
-- **同时提问的人数**：影响容量占用。可在 [Fabric 容量指标应用](https://learn.microsoft.com/en-us/fabric/enterprise/metrics-app)中按 Copilot in Fabric 操作筛选观察。
-- **数据代理的配置与维护工时**：数据表选择、指令与示例查询需要人工更新。
-- **人工复核比例**：抽样核对的比例决定人工成本。指标风险越高，复核比例越高。
-- **专用容量的使用方式**：是否使用专用的 Fabric Copilot 容量，决定 Copilot 用量归集到哪个容量。
+![图：问数成本结构：用量驱动项经计费项汇入月成本，容量费用未计入（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-data-analysis-assistant-02.png)
 
-成本模型的建立方法见[成本估算方法](../../架构与选型/成本与容量/cost-estimation-method.md)。
+价格为 2026-12-04 的 Azure 公开零售价，币种为美元，取美国东部区域口径，不含税、折扣与协议价。Power BI Pro 单价取自其官网定价页，该页未标注区域。用量为示意假设，实际费用以官方定价页或 Azure 定价计算器为准。
 
-## 参考实现
+| 成本项 | 计量单位 | 单价（美元） | 月用量（假设） | 月费用（美元） |
+| --- | --- | --- | --- | --- |
+| 问数用量（Copilot in Fabric） | 每 CU 小时 | 0.18 | 3,555.56 CU 小时 | 640.00 |
+| Power BI Pro | 每用户每月 | 14.00 | 100 名查看人员 | 1,400.00 |
+| 合计（计入 2 项，不含 Fabric 容量的固定费用） | | | | 2,040 |
 
-- [创建 Fabric 数据代理](https://learn.microsoft.com/en-us/fabric/data-science/how-to-create-data-agent)：从选择数据源、配置指令与示例查询到发布的官方教程。
-- [Copilot for Power BI 概述](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction)：报表内 Copilot 的前提条件，以及语义模型准备入口。
-- [企业参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md)：身份、网络与运维要求。数据与检索部分可参考。
-- 若同一入口还需要检索文档，检索部分见 [RAG 参考架构](../../RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md)。
+用量假设：800 名问数人员（假设），每人每月提问 40 次（假设），共 32,000 次。每次提问为 2,000 输入 token 与 500 输出 token（假设）。按 Copilot in Fabric 的换算规则，每 1,000 输入 token 消耗 100 CU 秒，每 1,000 输出 token 消耗 400 CU 秒，每次提问为 400 CU 秒。月用量为 32,000 × 400 = 12,800,000 CU 秒，即 3,555.56 CU 小时，费用为 3,555.56 × 0.18 = 640.00 美元。Power BI Pro 按 100 名查看人员（假设）计，费用为 100 × 14.00 = 1,400.00 美元。
 
-## 失败模式
+未计入：Fabric 容量的 SKU 价格（以官方定价页为准）、数据代理除 CU 用量以外的计费项（以官方定价页为准）、报表与问数的下游查询和数据刷新，以及数据代理的配置与维护工时。
+
+- 主要驱动项是 Power BI Pro 许可，占合计的 68.6%（1,400 美元）；问数用量占 31.4%（640 美元）。问数用量与每次提问的 token 成正比，输入 token 每减少 1,000，月费用减少 160 美元。
+- 降低成本的做法是只为确需查看报表的人员分配 Power BI Pro。查看人员从 100 人减至 50 人，月费用减少 700 美元，合计降至 1,340 美元。
+
+## 失败模式与验收
 
 | 风险 | 表现 | 控制 |
 | --- | --- | --- |
 | 指标口径不一致 | 同一问题在报表与问数中得到不同数字 | 度量值集中在语义模型，问数与报表共用 |
-| 字段含义被误读 | 相似字段被当成同一指标 | 为关键字段补充描述，表名与字段名使用描述性命名，上线前抽样核对 |
-| 回答不来自企业模型 | 问题超出语义模型范围时，Copilot 会改用通用知识回答 | 核对回答是否引用了模型中的表与度量值，通用知识回答不用于决策 |
-| 权限越界 | 授权过宽，或误以为配置数据代理即授予了数据权限 | 代理以提问人身份执行，配置或共享代理不授予底层数据权限；用无权限的测试账号验证 |
-| 策略截断 | Microsoft Purview 数据丢失防护或访问限制策略阻止查询，回答不完整 | 上线前用含敏感数据的数据源测试，被截断的问题单独记录 |
-| 上下文串扰 | 前面的提问影响后面的回答 | 换主题时清空对话，再提问 |
+| 字段含义被误读 | 相似字段被当成同一指标 | 为关键字段补充描述，表与字段名使用描述性命名，上线前抽样核对 |
+| 回答不来自企业模型 | 问题超出语义模型范围时，Copilot 改用通用知识回答 | 核对回答是否引用了模型中的表与度量值；通用知识回答不作为决策依据 |
+| 权限越界 | 授权过宽，或误以为配置数据代理即授予了数据权限 | 代理以提问人身份执行；用无权限的测试账号验证，结果应被拒绝或不可见 |
+| 策略截断 | Purview 数据丢失防护或访问限制策略阻止查询，回答不完整 | 上线前用含敏感数据的数据源测试，被截断的问题单独记录 |
+| 上下文串扰 | 前面的提问影响后面的回答 | 换主题时清空对话；需要精确数字时开新会话重问 |
+| 旧结果被复用 | 修改模型后仍得到旧答案 | 模型（结构、数据与自定义指令）未变化时，同一提问在 24 小时内返回缓存结果；仍见旧答案时换措辞或刷新模型 |
 | 下游数字对不上 | 问数数字与报表基准不一致 | 按验收标准对账，偏差回写到语义模型描述 |
 
-组件层面的身份与网络要求见[企业参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md)。上线前的回归与门禁见[上线门禁与回归](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)。
+验收标准：
 
-## 验收标准
-
-- 标注问题集（每个问题附基准答案，覆盖主要指标）的回答与基准一致，偏差原因已记录。
+- 标注问题集（每题附基准答案，覆盖主要指标）的回答与基准一致，偏差原因已记录。
 - 语义模型中的关键度量值均有描述。
 - 用无权限的测试账号查询受限数据，结果被拒绝或不可见。
+- 第一个计费周期内完成成本对账，偏差原因已记录。
+
+上线前的回归与门禁见[上线门禁与回归](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)。
+
+## 相关页面
+
+- [企业知识助手](../企业知识问答/scenario-enterprise-knowledge-assistant.md)：非结构化文档的问答场景。
+- [场景对比](../场景对比/scenario-comparison.md)：四类场景的选型入口。
+- [企业参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md)：身份、网络与运维要求。
 
 ## 限制
 
-- Fabric 数据代理目前不支持非英语语言；问题、指令与示例查询使用英文。
 - 数据代理只生成读取查询，不写入、修改或删除数据。
-- 数据代理回答会限制或摘要化返回数据，不适合导出完整明细；行列上限以官方页面为准。
+- 数据代理的回答只返回有限的行与列，适合汇总与问答，不适合导出明细。上限以官方页面为准。
+- 数据代理目前不支持非英语。问题、指令与示例查询使用英文。
 - 对话历史可能不会长期保留。
-- 功能范围、容量、区域与退役安排以官方页面为准。
+- 独立式 Copilot 与工作区应用内的 Copilot 正在退役，报表内 Copilot 不受影响。退役时间以官方公告为准。
+- 功能范围、容量层级、区域与计费口径以官方页面为准。
 
 ## 参考来源
 
-- [Copilot for Power BI 概述](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction)：报表内 Copilot 的功能范围、前提条件、语义模型与通用知识的回答规则、计费说明，以及独立式与应用内 Copilot 的退役公告。
+- [Copilot for Power BI 概述](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction)：报表内 Copilot 的前提条件、语义模型与通用知识的回答规则、计费说明，以及独立式与应用内 Copilot 的退役公告。
 - [Fabric 数据代理概念](https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent)：数据源范围、查询生成方式、权限模型、治理与限制。
 - [创建 Fabric 数据代理](https://learn.microsoft.com/en-us/fabric/data-science/how-to-create-data-agent)：数据源选择、指令与示例查询、发布与权限要求。
-- [AI 与机器学习架构方案](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/)：架构中心的 AI 与机器学习方案入口。
+- [容量指标应用](https://learn.microsoft.com/en-us/fabric/enterprise/metrics-app)：Copilot 用量的查看方式、CU 计量口径与数据延迟。
+- [Copilot in Fabric 的容量消耗](https://learn.microsoft.com/en-us/fabric/fundamentals/copilot-fabric-consumption)：成本模块中每 1,000 token 对应的 CU 秒换算规则。
+- [Microsoft Fabric 定价](https://azure.microsoft.com/pricing/details/microsoft-fabric/)：CU 计量与容量的官方定价页。
+- [Power BI Pro 定价](https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing)：Power BI Pro 每用户每月单价的官方定价页。
+- [Azure 零售价接口](https://prices.azure.com/api/retail/prices)：成本模块中 CU 小时单价的数值来源，查询条件为美元与美国东部区域。

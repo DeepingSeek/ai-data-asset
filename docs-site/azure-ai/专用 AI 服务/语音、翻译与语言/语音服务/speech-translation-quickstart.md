@@ -98,14 +98,14 @@ recognize_and_translate()
 
 若识别失败，输出对应分支的提示：没有识别到语音，或识别被取消并附带错误信息。
 
+![图：语音翻译示例的配置、单次识别与 result.reason 的三种结果分支（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/speech-translation-quickstart-01.png)
+
 ### 修改语言
 
 - 识别语言：修改 `speech_recognition_language`，使用带短横线的完整语言代码，例如 `es-ES`。
 - 目标语言：修改 `to_language`，通常只写短横线之前的语言代码，例如 `es`。
 
 支持的语言代码以官方快速开始为准。
-
-![图：语音翻译示例中识别与翻译的数据流，以及 result.reason 的三种结果分支（自绘）](../../../../../assets/diagrams/export/speech-translation-quickstart-01.png)
 
 ## 常见问题
 

@@ -44,7 +44,7 @@ read_scope: 正文已读
 4. 模型基于结果继续推理；同一次请求中可能发生多轮模型调用与工具调用。
 5. 循环结束后返回最终输出，并记录本次请求的追踪信息。
 
-![图：智能体执行循环，模型判断直接回答或请求工具，工具结果回到上下文，达到迭代上限时返回部分结果或转人工（自绘）](../../../../assets/diagrams/export/agents-anatomy-loop-01.png)
+![图：智能体执行循环，模型判断直接回答或请求工具，工具结果回到上下文，达到迭代上限时返回部分结果或转人工（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/agents-anatomy-loop-01.png)
 
 运行中的每一步都记入追踪：在 Traces 中可以按调用顺序逐个 span 查看模型调用与工具调用的输入、输出和结果，用来定位出错或变慢的步骤。配置与查看方法见 [追踪与监控](../../评测与运行治理/追踪与监控/foundry-tracing-monitoring.md)。
 

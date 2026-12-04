@@ -45,7 +45,7 @@ read_scope: 正文已读
 | 评测 | 数据集、模拟或真实会话、按 agent 与时间范围选取的 trace | evaluator 分数与解释 | 按 trace 评测时，从连接的 Application Insights 取数；AI 辅助 evaluator 调用判分模型 |
 | 监控与告警 | 运行指标与评测分数 | 仪表板图表、告警通知 | 告警阈值由团队定义，见 [上线门禁与回归](../应用与智能体评测/eval-release-gates.md) |
 
-![图：托管智能体与自有应用的追踪数据汇入同一 Application Insights 资源，再流向追踪仪表板、监控告警与按 trace 的评测（自绘）](../../../../assets/diagrams/export/foundry-observability-overview-01.png)
+![图：托管智能体与自有应用的追踪数据汇入同一 Application Insights 资源，再流向追踪仪表板、监控告警与按 trace 的评测（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-observability-overview-01.png)
 
 ## 关键决策
 

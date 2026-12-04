@@ -55,7 +55,7 @@ read_scope: 正文已读
 
 先确认所用部署类型的配额池范围，再决定怎么处理。
 
-![图：配额超限时先确认配额池范围，再按重试、申请与评估其他类型的顺序处理（自绘）](../../../../assets/diagrams/export/foundry-choose-deployment-01.png)
+![图：配额超限时先确认配额池范围，再按重试、申请与评估其他类型的顺序处理（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-choose-deployment-01.png)
 
 - **Global Standard**：同一模型与版本的部署共享订阅内所有区域的配额池。换区域不会增加可用配额。
 - **Data Zone Standard**：配额池按数据区划分。换到另一个数据区会改变数据处理范围，不能当作配额问题的解决办法。

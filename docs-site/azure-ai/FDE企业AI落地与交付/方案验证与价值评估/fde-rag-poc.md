@@ -62,7 +62,7 @@ read_scope: 仅元数据
 
 ## 排错
 
-![图：越权测试单独运行，普通测试样例的检索命中与答案成功分别判定，失败原因各自归类（自绘）](../../../../assets/diagrams/export/fde-rag-poc-01.png)
+![图：越权测试单独运行，普通测试样例的检索命中与答案成功分别判定，失败原因各自归类（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-rag-poc-01.png)
 
 | 现象 | 可能原因 | 处理 |
 | --- | --- | --- |

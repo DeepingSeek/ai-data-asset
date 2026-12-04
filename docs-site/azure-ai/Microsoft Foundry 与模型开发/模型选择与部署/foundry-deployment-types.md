@@ -46,7 +46,7 @@ SKU 代码见 [部署类型官方页面](https://learn.microsoft.com/en-us/azure
 
 静态存储的数据始终保留在指定的 Azure 地理区域内。上表说的是推理数据的处理位置，两者不要混为一谈。
 
-![图：推理数据的处理位置随部署类型变化，静态数据始终保留在所选地理区域内（自绘）](../../../../assets/diagrams/export/foundry-deployment-types-01.png)
+![图：推理数据的处理位置随部署类型变化，静态数据始终保留在所选地理区域内（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-deployment-types-01.png)
 
 Microsoft 可能在不通知的情况下向数据区增加区域。当前的数据区区域清单见官方页面。
 

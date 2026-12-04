@@ -84,7 +84,7 @@ read_scope: 正文已读
 | Tool Output Utilization | 是否正确理解并使用工具返回结果 |
 | Tool Call Success | 工具调用是否在技术层面成功执行 |
 
-![图：Agent 单次运行中的环节与对应 evaluator，示意（自绘）](../../../../assets/diagrams/export/eval-agent-methods-01.png)
+![图：Agent 相关 evaluator 按观察范围分组，工具类只用于单轮，任务完成与满意度也支持整段对话（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/eval-agent-methods-01.png)
 
 Intent Resolution、Task Adherence 与工具类 evaluator 只用于单轮范围。Task Completion 与 Customer Satisfaction 同时支持整段对话。
 

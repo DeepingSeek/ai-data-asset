@@ -37,7 +37,7 @@ Azure OpenAI 的函数调用有两种写法：Chat Completions 和 Responses。�
 
 Chat Completions 的 `functions` 和 `function_call` 参数已弃用，改用 `tools` 和 `tool_choice`。`tool_choice` 可设为 `auto`（默认）、`none`，或指定某个函数名强制调用。
 
-![图：函数调用的往返过程，从带 tools 的请求到按 id 回传结果（自绘）](../../../../assets/diagrams/export/aoai-function-calling-01.png)
+![图：函数调用的往返过程，从带 tools 的请求到按 id 回传结果（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-function-calling-01.png)
 
 ## 最小示例：Chat Completions
 

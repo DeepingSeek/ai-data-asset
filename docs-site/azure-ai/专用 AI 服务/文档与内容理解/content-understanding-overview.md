@@ -61,7 +61,7 @@ Content Understanding 使用分配给 Foundry 模型部署的护栏。根据动�
 
 阻止级别的选择应按样本评测误拦与漏过，见[阻止级别配置](../../评测与运行治理/安全与护栏/内容安全/content-safety-block-levels.md)；护栏的创建与分配见[护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)。
 
-![图：内容理解护栏检测的三种结果分支，以及下游需要检查的警告、操作状态与错误对象（自绘）](../../../../assets/diagrams/export/content-understanding-overview-01.png)
+![图：内容理解护栏检测的三种结果分支，以及下游需要检查的警告、操作状态与错误对象（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/content-understanding-overview-01.png)
 
 ## 常见问题
 

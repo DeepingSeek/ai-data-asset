@@ -50,7 +50,7 @@ Foundry 门户网站可从公网访问，但项目功能依赖私有网络。生
 - **治理**：每个模型部署绑定内容过滤策略，模型版本固定。控制项清单见 [安全基线](../../评测与运行治理/安全与护栏/安全治理/arch-security-baseline.md)。
 - **区域**：单区域内使用可用区，不是多区域方案。部署类型的数据处理范围见 [部署类型与区域范围](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md)。
 
-![图：两条外呼路径，内置网页搜索的出站路径需逐项验证（自绘）](../../../../assets/diagrams/export/arch-enterprise-ai-reference-01.png)
+![图：两条外呼路径，内置网页搜索的出站路径需逐项验证（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-enterprise-ai-reference-01.png)
 
 ## 请求与状态流
 

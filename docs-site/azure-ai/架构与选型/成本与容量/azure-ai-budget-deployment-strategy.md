@@ -93,7 +93,7 @@ volatility: critical
 - 不要求实时返回的批量任务（如分类、批量摘要、文档处理）可以用 Batch。Batch 使用独立的排队 token 配额，避免影响在线负载。
 - [Priority Processing](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/priority-processing) 面向需要低延迟、同时希望保留按量付费灵活性的负载。PTU 面向需要固定容量和可预测吞吐的负载；是否适用以工作负载基准测试为依据。
 
-![图：部署类型的适用条件，先按驻留要求限定范围，再依据异步批处理、低延迟与预留吞吐需求评估（自绘）](../../../../assets/diagrams/export/azure-ai-budget-deployment-strategy-01.png)
+![图：部署类型的适用条件，先按驻留要求限定范围，再依据异步批处理、低延迟与预留吞吐需求评估（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/azure-ai-budget-deployment-strategy-01.png)
 
 ## 按量付费还是 PTU
 

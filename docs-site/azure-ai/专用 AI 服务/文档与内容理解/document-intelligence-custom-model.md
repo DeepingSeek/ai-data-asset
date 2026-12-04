@@ -66,7 +66,7 @@ read_scope: 正文已读
 
 **选择方式**：单一抽取模型即可处理时，直接调用该模型。需要类型置信度检查、排除未知文档或分别处理文件中的多份文档时，考虑独立分类器。需要单次调用完成类型路由时，考虑组合模型；v4.0 组合流程不支持忽略文档类型。
 
-![图：自定义模型的选择：单一模型可用时直接调用，需要类型检查或分别处理多份文档时用独立分类器，需要单次路由时用组合模型（自绘）](../../../../assets/diagrams/export/document-intelligence-custom-model-01.png)
+![图：自定义模型的选择：单一模型可用时直接调用，需要类型检查或分别处理多份文档时用独立分类器，需要单次路由时用组合模型（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/document-intelligence-custom-model-01.png)
 
 组合模型会对输入的所有页面执行分类，再按路由到抽取模型的页面计费。计费方式与版本差异见[组合模型页面](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/train/composed-models)。
 

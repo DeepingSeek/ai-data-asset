@@ -45,7 +45,7 @@ volatility: medium
 
 先判断单次调用或固定检索能否满足任务，再评估智能体层级：
 
-![图：从直接模型调用到多智能体编排，逐层升级的判断顺序（自绘）](../../../../assets/diagrams/export/arch-pattern-selection-01.png)
+![图：从直接模型调用到多智能体编排，逐层升级的判断顺序（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-pattern-selection-01.png)
 
 1. 提示词能完成的单步任务，使用直接模型调用。
 2. 问题能对应一次固定检索，用标准 RAG。参考 [RAG 参考架构](../../RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md)。

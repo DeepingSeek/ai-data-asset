@@ -26,7 +26,7 @@ read_scope: 正文已读
 
 使用多服务 Foundry 资源密钥调用翻译服务时，还需要设置区域请求头，见[官方认证说明](https://learn.microsoft.com/en-us/azure/ai-services/authentication)。
 
-![图：按运行环境、组织要求与密钥保存方式选择认证方式（自绘）](../../../../assets/diagrams/export/service-credentials-endpoints-01.png)
+![图：按运行环境、组织要求与密钥保存方式选择认证方式（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/service-credentials-endpoints-01.png)
 
 ## 生产环境的选择
 

@@ -35,7 +35,7 @@ Foundry 资源（account，Azure 中的资源对象）是管理、安全和监�
 
 角色可以分配在三个范围：资源、项目和智能体。资源范围定义管理边界，项目范围组织工作并控制访问，智能体范围目前只用于智能体端点访问。
 
-![图：资源、项目与智能体的范围关系，智能体范围的角色不隔离项目文件（自绘）](../../../../assets/diagrams/export/foundry-resource-project-deployment-01.png)
+![图：资源、项目与智能体的范围关系，智能体范围的角色不隔离项目文件（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-resource-project-deployment-01.png)
 
 同一资源下的项目会继承资源范围的角色分配。调用方需要彼此隔离的项目文件时，应使用独立项目作为信任边界，因为智能体范围的角色不隔离项目文件。
 

@@ -17,7 +17,7 @@ read_scope: 正文已读
 
 AI 应用出现质量退化、安全问题、成本异常或可用性故障时，先止血，再定位原因，然后回滚或修复，最后复盘。流程适用于提示词、工具定义、模型部署与数据变更引发的问题。
 
-![图：AI 应用事件从发现、止血、定位到可回退与否的分支，经验证、对外沟通与复盘后回写回归集（自绘）](../../../../assets/diagrams/export/ai-app-incident-response-01.png)
+![图：AI 应用事件从发现、止血、定位到可回退与否的分支，经验证后复盘并回写回归集，对外沟通与处置并行（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/ai-app-incident-response-01.png)
 
 ## 适用范围
 

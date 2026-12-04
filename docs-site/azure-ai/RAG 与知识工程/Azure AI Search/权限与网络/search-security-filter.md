@@ -77,7 +77,7 @@ read_scope: 正文已读
 2. 文档切成多个块时，每个块都要写入相同的授权标识。
 3. 若使用 Foundry Agent Service 管理会话，应用服务器必须在每次请求时确认经过认证的用户拥有所提供的会话 ID。该服务不替应用执行会话归属授权，详见[企业 Foundry 聊天基线](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat)。
 
-![图：安全过滤在 RAG 请求路径中的位置，过滤器由服务端生成（自绘）](../../../../../assets/diagrams/export/search-security-filter-01.png)
+![图：安全过滤在 RAG 请求路径中的位置，过滤器由服务端生成（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-security-filter-01.png)
 
 ## 排错
 

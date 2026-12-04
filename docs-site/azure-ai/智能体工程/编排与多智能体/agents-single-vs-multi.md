@@ -56,7 +56,7 @@ Azure Architecture Center 的建议是：“Use the lowest level of complexity t
 5. 能否接受多跳通信带来的延迟和额外的模型调用？
 6. 能否按智能体和按编排运行监控 token 消耗，并设置迭代上限？
 
-![图：按四个判断依次选择，从直接模型调用、固定流程、带工具的单智能体到多智能体编排（自绘）](../../../../assets/diagrams/export/agents-single-vs-multi-01.png)
+![图：按四个判断依次选择，从直接模型调用、固定流程、带工具的单智能体到多智能体编排（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/agents-single-vs-multi-01.png)
 
 ## 五种编排模式
 

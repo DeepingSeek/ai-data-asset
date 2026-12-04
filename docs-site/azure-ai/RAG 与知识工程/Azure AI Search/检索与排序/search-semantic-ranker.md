@@ -45,7 +45,7 @@ read_scope: 正文已读
 | 打分 | 为每个文档给出 @search.rerankerScore，分数越高越相关 |
 | 输出 | 按分数降序返回重排结果、captions 与 answers |
 
-![图：语义排序在排名靠前的初始结果上做二次排序，输出重排结果，不补回未召回的内容（自绘）](../../../../../assets/diagrams/export/search-semantic-ranker-01.png)
+![图：语义排序在排名靠前的初始结果上做二次排序，输出重排结果，不补回未召回的内容（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-semantic-ranker-01.png)
 
 超出上限的内容会被忽略，因此语义配置中应把最重要的字段排在前面。
 

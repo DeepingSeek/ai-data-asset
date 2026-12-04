@@ -30,7 +30,7 @@ read_scope: 正文已读
 
 部署前分别确认目标区域和部署类型提供模型，并检查订阅配额及可用容量。成功创建资源不代表目标模型一定可以部署。
 
-![图：部署前三项检查：区域与部署类型是否提供模型、配额范围、目标区域当前容量，订阅配额不能单独判定可部署（自绘）](../../../../assets/diagrams/export/azure-ai-models-region-quota-pricing-entries-01.png)
+![图：部署前三项检查：区域与部署类型是否提供模型、配额范围、目标区域当前容量，订阅配额不能单独判定可部署（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/azure-ai-models-region-quota-pricing-entries-01.png)
 
 ## 入口总表
 

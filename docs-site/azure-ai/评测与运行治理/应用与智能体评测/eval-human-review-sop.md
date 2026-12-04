@@ -82,7 +82,7 @@ read_scope: 正文已读
 
    人工发现的失败样本入样例集，来源标注为人工评测。评测器或样例集修改后，回到[上线门禁与回归](eval-release-gates.md)的回归流程重新运行。
 
-![图：人工评测的抽样、双人标注、分歧裁决与评审模型校准流程，含分歧与校准两个回环（自绘）](../../../../assets/diagrams/export/eval-human-review-sop-01.png)
+![图：人工评测的抽样、双人标注、分歧裁决与评审模型校准流程，含分歧与校准两个回环（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/eval-human-review-sop-01.png)
 
 ## 验证
 

@@ -76,7 +76,7 @@ az role assignment create \
 - 部署源码型托管智能体时，还需放行部署所需的端点，见官方页面。
 - 不需要的可选端点可以阻断，代价是损失对应功能。例如不允许 A365 端点时，可把 Foundry 资源的 `a365LoggingEnabled` 设为 `false`。该设置只对之后启动的会话生效，已开始的会话会继续尝试连接，直到结束。
 
-![图：Agent 出站流量经子网、防火墙与四类工具路径的示意（自绘）](../../../../assets/diagrams/export/foundry-agent-network-01.png)
+![图：Agent 出站流量经子网、防火墙与四类工具路径的示意（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-agent-network-01.png)
 
 工具流量的路径如下。各工具的支持状态以官方页面的工具表为准。
 

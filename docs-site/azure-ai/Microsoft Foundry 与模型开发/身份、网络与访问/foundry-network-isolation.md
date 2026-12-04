@@ -28,7 +28,7 @@ read_scope: 正文已读
 - 资源已经存在，需要事后补加专用终结点。
 - 需要从虚拟网络外（VPN、ExpressRoute 或跳板机）访问。
 
-![图：入站访问经专用终结点进入 Foundry 资源，公网客户端在公共访问关闭时被拒绝（自绘）](../../../../assets/diagrams/export/foundry-network-isolation-01.png)
+![图：入站访问经专用终结点进入 Foundry 资源，公网客户端在公共访问关闭时被拒绝（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-network-isolation-01.png)
 
 ## 开始前检查
 

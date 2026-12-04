@@ -25,7 +25,7 @@ FDE 指进入客户现场、把模型能力变成客户可以稳定依赖的业�
 
 两者之间的距离就是部署差距。FDE 的工作是测量这段距离，再用客户能接受的方式缩小它：补数据、补权限、补评测、补流程，或者收缩范围。
 
-![图：演示与企业场景之间的部署差距，以及 FDE 测量并缩小这段距离的方式（自绘）](../../../../assets/diagrams/export/fde-what-is-fde-01.png)
+![图：演示与企业场景之间的部署差距，以及 FDE 测量并缩小这段距离的方式（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-what-is-fde-01.png)
 
 ## 适用与不适用
 

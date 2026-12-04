@@ -47,7 +47,7 @@ read_scope: 仅元数据
 
 按三步判断。每一步的“否”都对应一种交付方式，不必一律启动 FDE 项目。
 
-![图：判断是否启动 FDE 项目的三步决策路径（自绘）](../../../../assets/diagrams/export/fde-when-to-use-01.png)
+![图：判断是否启动 FDE 项目的三步决策路径（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-when-to-use-01.png)
 
 | 步骤 | 问题 | 回答为“是” | 回答为“否” |
 | --- | --- | --- | --- |

@@ -70,7 +70,7 @@ read_scope: 正文已读
 | 技能集 | 包含分块（Text Split 技能）与向量化（嵌入技能）；通过索引投影把分块映射到子索引 |
 | 索引器 | 驱动索引管道，并保存字段映射 |
 
-![图：导入向导生成的数据源、索引器、技能集与索引，从存储经分块与向量化写入索引（自绘）](../../../../../assets/diagrams/export/search-import-wizard-index-01.png)
+![图：导入向导生成的数据源、索引器、技能集与索引，从存储经分块与向量化写入索引（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-import-wizard-index-01.png)
 
 默认字段为 `chunk_id`（文档键）、`parent_id`、`chunk`、`title` 与文本向量字段 `text_vector`。需要额外字段时，在高级设置中添加；默认字段的属性不能修改。
 

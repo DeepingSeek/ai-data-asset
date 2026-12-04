@@ -58,7 +58,7 @@ read_scope: 仅元数据
 
 团队在立项前写定以下阈值：合规风险的门槛线；价值、数据可用性、可复用性的最低分；技术复杂度与用户采用难度的最低分；进入 PoC 所需的总分区间。阈值的具体数字由团队决定。
 
-![图：合规门槛先判，再依次看价值与数据可用性，并判断任务能否由规则或搜索完成，按结果决定后续动作（自绘）](../../../../assets/diagrams/export/fde-use-case-scoring-01.png)
+![图：合规门槛先判，再依次看价值、数据可用性与技术复杂度，并判断任务能否由规则或搜索完成，按结果决定后续动作（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-use-case-scoring-01.png)
 
 | 评分结果（相对团队阈值） | 动作 | 责任角色 |
 | --- | --- | --- |

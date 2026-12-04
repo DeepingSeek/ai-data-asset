@@ -115,7 +115,7 @@ if __name__ == "__main__":
 
 本表列出 HTTP 状态码与 SDK 异常的对应关系；Azure 特有的错误体代码不在表中。
 
-![图：请求失败后的处理路径，区分可重试错误与直接抛出的错误（自绘）](../../../../assets/diagrams/export/aoai-error-handling-retry-01.png)
+![图：请求失败后的处理路径，区分可重试错误与直接抛出的错误（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-error-handling-retry-01.png)
 
 ## 排错
 

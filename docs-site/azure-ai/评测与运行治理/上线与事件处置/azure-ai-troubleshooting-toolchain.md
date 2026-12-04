@@ -42,7 +42,7 @@ Azure AI 资源出现连接失败、返回错误或部署失败时，按服务�
 4. **仍无法定位**：整理信息后，按“升级提交”提交支持请求。
 5. **社区线索（可选）**：用 Q&A 或搜索引擎查询同类现象。Q&A 的回答是社区内容，需对照官方文档确认。入口见 [Azure AI 官方检索与状态入口](../../MVP%20实验室与资源/官方与社区入口/azure-ai-official-search-entries.md)。
 
-![图：排障三步与按错误类别的分支，4xx 修正后做最小请求验证，问题未消失则保存时间线并提交支持请求（自绘）](../../../../assets/diagrams/export/azure-ai-troubleshooting-toolchain-01.png)
+![图：排障三步与按错误类别的分支，4xx 修正后做最小请求验证，问题未消失则保存时间线并提交支持请求（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/azure-ai-troubleshooting-toolchain-01.png)
 
 ## 服务健康
 

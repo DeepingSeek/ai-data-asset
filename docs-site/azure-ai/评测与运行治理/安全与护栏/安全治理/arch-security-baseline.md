@@ -77,7 +77,7 @@ volatility: high
 | WAF 调优 | 对聊天正文字段做排除，不整体关闭规则 | 应用网关层控制 |
 | DDoS 防护 | 建议在 Application Gateway 公网 IP 上启用 | 网络层控制 |
 
-![图：AI 工作负载的参考架构控制项，包括身份与访问、内容安全、会话归属校验、Azure Policy、网络隔离、Microsoft Purview、WAF 与 DDoS 防护（自绘）](../../../../../assets/diagrams/export/arch-security-baseline-01.png)
+![图：AI 工作负载的参考架构控制项，包括身份与访问、内容安全、会话归属校验、Azure Policy、网络隔离、Microsoft Purview、WAF 与 DDoS 防护（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-security-baseline-01.png)
 
 ## 失败模式
 

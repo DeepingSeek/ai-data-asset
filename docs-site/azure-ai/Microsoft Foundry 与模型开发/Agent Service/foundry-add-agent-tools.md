@@ -36,7 +36,7 @@ read_scope: 正文已读
 
 判断规则：工具要被多个智能体共用、需要集中治理时，用 Toolbox。只有一个智能体使用时，直接添加。函数调用在客户端执行，不能放入 Toolbox，应按智能体工程中的函数调用说明实现。
 
-![图：为智能体添加工具时，需要多个智能体共用、集中治理的用 Toolbox，只供单个智能体使用的直接添加远程 MCP 服务器；函数调用在客户端执行，不能放入 Toolbox（自绘）](../../../../assets/diagrams/export/foundry-add-agent-tools-01.png)
+![图：为智能体添加工具时，需要多个智能体共用、集中治理的用 Toolbox，只供单个智能体使用的直接添加远程 MCP 服务器；函数调用在客户端执行，不能放入 Toolbox（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-add-agent-tools-01.png)
 
 ## 方式一：Toolbox（适合共用）
 

@@ -66,7 +66,7 @@ Foundry 把智能体、模型和工具放在同一个资源提供程序命名空
 
 本章只讲 Foundry 的产品实现，即平台上怎样创建、配置和调用。通用方法与上面的章节互相链接，不在本章重复。
 
-![图：Foundry 智能体的三层组成，应用入口、智能体运行与数据与工具（自绘）](../../../../assets/diagrams/export/foundry-agent-platform-v1-columns.png)
+![图：Foundry 智能体的三层组成，应用入口、智能体运行与数据与工具（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-agent-platform-v1-columns.png)
 
 ## 能力一览
 

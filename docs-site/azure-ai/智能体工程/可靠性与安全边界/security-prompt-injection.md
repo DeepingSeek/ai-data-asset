@@ -44,7 +44,7 @@ LLM 应用把系统指令、用户输入和外部内容放在同一个上下文�
 | 用户输入 | 对话中的用户消息 | 不可信，可能是直接注入 |
 | 外部内容 | 检索文档、邮件、网页、工具返回的结果 | 不可信数据，可能是间接注入 |
 
-![图：系统指令、用户输入与外部内容汇入同一上下文，不可信来源以红色虚线标出，工具调用可造成外部动作（自绘）](../../../../assets/diagrams/export/security-prompt-injection-01.png)
+![图：系统指令、用户输入与外部内容汇入同一上下文，不可信来源以红色虚线标出，工具调用可造成外部动作（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/security-prompt-injection-01.png)
 
 外部内容经模型读取后，可能促使 agent 调用工具，工具结果再回到上下文。这条路径让间接注入的后果从文字输出延伸到外部动作，因此风险高于纯问答。
 
@@ -61,7 +61,7 @@ LLM 应用把系统指令、用户输入和外部内容放在同一个上下文�
 | 输出校验 | 模型输出交给下游系统前，做结构与内容校验 | 结构化输出的校验见 [Tool calling 概念](../工具调用与结构化输出/agents-tool-calling.md) |
 | 回归测试 | 用攻击样本与正常样本做回归测试，纳入评测流程 | 评测方法见 [智能体评测](../../评测与运行治理/应用与智能体评测/eval-agent-methods.md) |
 
-![图：提示注入的六层防护，没有哪一层能单独防住注入（自绘）](../../../../assets/diagrams/export/security-prompt-injection-02.png)
+![图：提示注入的六层防护，没有哪一层能单独防住注入（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/security-prompt-injection-02.png)
 
 ## 失败模式
 

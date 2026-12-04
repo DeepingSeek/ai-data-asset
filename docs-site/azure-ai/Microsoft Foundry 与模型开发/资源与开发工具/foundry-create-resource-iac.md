@@ -231,7 +231,7 @@ az deployment group what-if --resource-group <资源组> --template-file main.bi
 az deployment group create --resource-group <资源组> --template-file main.bicep --parameters aiFoundryName=<资源名> aiProjectName=<项目名> location=<目标区域>
 ```
 
-![图：IaC 部署中预检、执行与失败处理的顺序（自绘）](../../../../assets/diagrams/export/foundry-create-resource-iac-01.png)
+![图：IaC 部署中预检、执行与失败处理的顺序（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-create-resource-iac-01.png)
 
 `az deployment group validate` 只检查模板是否有效。默认的校验级别（Provider）还会检查部署主体对模板中资源的权限。Template 级别只做静态校验，不检查权限。
 

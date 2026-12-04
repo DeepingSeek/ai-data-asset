@@ -56,7 +56,7 @@ read_scope: 仅元数据
 5. 能写出可测量的验收标准与样本：不满足时先定义标准，不进入 PoC。
 6. 以上均不触发：进入[场景筛选与评分](fde-use-case-scoring.md)，再决定采用 RAG、生成或 Agent 的形态。
 
-![图：五道判断依次筛查场景，命中即采用替代方案，均未命中才进入场景筛选与评分（自绘）](../../../../assets/diagrams/export/fde-when-not-ai-01.png)
+![图：五道判断依次筛查场景，命中即采用替代方案，均未命中才进入场景筛选与评分（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-when-not-ai-01.png)
 
 多数真实场景是混合方案：规则处理确定的部分，搜索提供依据，生成式能力只处理剩余部分。
 

@@ -53,7 +53,7 @@ read_scope: 正文已读
 
 ![来源：What is Azure Language in Foundry Tools](https://learn.microsoft.com/en-us/azure/ai-services/language-service/media/overview/text-pii.png)
 
-![图：语音转写的对话文本先经 PII 检测与脱敏，脱敏后再送入语言模型（自绘）](../../../../../assets/diagrams/export/language-overview-01.png)
+![图：语音转写的对话文本先经 PII 检测与脱敏，脱敏后再送入语言模型（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/language-overview-01.png)
 
 ## 边界：语言检测与语音语言识别
 

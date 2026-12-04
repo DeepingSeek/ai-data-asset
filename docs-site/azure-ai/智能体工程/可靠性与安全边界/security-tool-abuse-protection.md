@@ -47,7 +47,7 @@ agent 能发送邮件、修改数据、删除记录、共享文件等。工具�
 3. **设置人工确认**：写入、删除、对外发送、产生费用的工具，执行前需要人工确认。确认结果需要记录。
 4. **配置护栏**：步骤 1 至 3 完成后再配置护栏，护栏的具体配置见 [Foundry 护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)。护栏是附加的一层，它漏判时，前三步的权限与确认决定影响面。
 
-![图：工具调用先判断是否只读，只读工具在最小权限下执行，写入、删除、对外发送等工具经人工确认后执行，护栏是附加的一层（自绘）](../../../../assets/diagrams/export/security-tool-abuse-protection-01.png)
+![图：工具调用先判断是否只读，只读工具在最小权限下执行，写入、删除、对外发送等工具经人工确认后执行，护栏是附加的一层（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/security-tool-abuse-protection-01.png)
 
 护栏配置完成后，按“验证”测试，并准备“回滚”方案。
 

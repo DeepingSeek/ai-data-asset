@@ -87,7 +87,7 @@ read_scope: 正文已读
 | 4. 上线记录 | 门槛、评测版本、复核结论与决策人已登记 | 应用负责人 | 不上线 |
 | 5. 上线后监控 | 持续评测与告警已设置，仪表板可以看到数据，见 [追踪与监控](../追踪与监控/foundry-tracing-monitoring.md) | 运维负责人 | 不上线 |
 
-![图：上线门禁的五道顺序检查，任一门禁未通过则不上线、修复后从回归评测重新开始，通过后形成上线、有条件上线或不上线的决策（自绘）](../../../../assets/diagrams/export/eval-release-gates-01.png)
+![图：上线门禁的五道顺序检查，任一门禁未通过则不上线，并按该门禁的处理方式修复后重跑，通过后形成上线、有条件上线或不上线的决策（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/eval-release-gates-01.png)
 
 ## 验证
 

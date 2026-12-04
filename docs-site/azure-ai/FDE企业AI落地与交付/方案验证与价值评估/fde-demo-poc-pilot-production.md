@@ -56,7 +56,7 @@ Pilot 的指标门槛与验收方法见 [AI 项目的成功指标与验收标准
 
 每次进入下一阶段前，FDE（前线部署工程师）与业务负责人共同确认进入条件。条件不满足时，按下表的处理方式执行。
 
-![图：Demo、PoC、Pilot、Production 四个阶段的退出条件，以及不满足时的回退去向（自绘）](../../../../assets/diagrams/export/fde-demo-poc-pilot-production-01.png)
+![图：Demo、PoC、Pilot、Production 四个阶段的退出条件，以及不满足时的回退去向（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-demo-poc-pilot-production-01.png)
 
 | 进入阶段 | 进入条件 | 不满足时 |
 | --- | --- | --- |

@@ -47,7 +47,7 @@ volatility: medium
 6. 设定预算：预留小幅缓冲，设置阈值告警，并通过标签做团队或项目分摊。标签继承需要用策略补齐，见[Landing zone 与 CAF](../Landing%20Zone%20与区域/arch-landing-zone-caf.md)。
 7. 上线后按计费周期对比实际与预测，偏差较大时回到第 1 步更新假设。
 
-![图：成本估算的七步流程，偏差较大时回到第 1 步（自绘）](../../../../assets/diagrams/export/cost-estimation-method-01.png)
+![图：成本估算的七步流程，偏差较大时回到第 1 步（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/cost-estimation-method-01.png)
 
 ## 估算示例（占位输入）
 

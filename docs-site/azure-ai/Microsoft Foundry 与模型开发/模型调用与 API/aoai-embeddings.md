@@ -20,7 +20,7 @@ read_scope: 正文已读
 
 RAG（检索增强生成）用向量做语义检索。入库时，文本先切分成块，每块再转成向量写入索引。查询时，问题同样转成向量，与索引中的向量比较，取出相近的内容交给模型。
 
-![图：入库时，文本先切分成块，再转成向量写入索引；查询时，问题同样转成向量，与索引比较，取出相近内容交给模型（自绘）](../../../../assets/diagrams/export/aoai-embeddings-01.png)
+![图：入库时，文本先切分成块，再转成向量写入索引；查询时，问题同样转成向量，与索引比较，取出相近内容交给模型（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-embeddings-01.png)
 
 切分与向量化的做法见 [切分与向量化](../../RAG%20与知识工程/数据准备/rag-chunking-vectorization.md)。索引中向量字段的设计见 [索引字段](../../RAG%20与知识工程/Azure%20AI%20Search/索引与数据摄取/search-index-fields.md)。
 

@@ -34,7 +34,7 @@ MCP（Model Context Protocol，模型上下文协议）是一个开源标准，�
 | Client（客户端） | 与一个 server 保持专用连接，从 server 获取上下文 | Host 为每个 server 创建一个 client |
 | Server（服务器） | 向 client 提供上下文，可在本地或远程运行 | 本地文件系统服务器、远程监控服务的 MCP 服务器 |
 
-![图：Host 内的每个 Client 与一个 Server 保持专用连接，本地 Server 经 stdio 连接，远程 Server 经 Streamable HTTP 连接（自绘）](../../../../assets/diagrams/export/mcp-concepts-01.png)
+![图：Host 内的每个 Client 与一个 Server 保持专用连接，本地 Server 经 stdio 连接，远程 Server 经 Streamable HTTP 连接（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/mcp-concepts-01.png)
 
 ## 协议原语（primitives）
 

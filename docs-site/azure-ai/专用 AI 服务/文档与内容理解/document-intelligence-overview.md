@@ -68,7 +68,7 @@ volatility: medium
 3. 需要其他业务字段时，评估模型支持的查询字段功能，或训练自定义模型。版式固定时评估自定义模板模型，混合版式时评估自定义神经网络模型。
 4. 同一流程混有多种单据时，可用自定义分类器识别类型，再路由到对应抽取模型；也可评估用组合模型（composed）合并多个自定义模型。
 
-![图：文档智能选择路径：先判断是否需要生成式输出，再选择预置、模板或神经网络模型，多种单据时用分类器或组合模型（自绘）](../../../../assets/diagrams/export/document-intelligence-overview-01.png)
+![图：文档智能选择路径：先判断是否需要生成式输出，再选择预置、模板或神经网络模型，多种单据时用分类器或组合模型（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/document-intelligence-overview-01.png)
 
 ## 置信度
 

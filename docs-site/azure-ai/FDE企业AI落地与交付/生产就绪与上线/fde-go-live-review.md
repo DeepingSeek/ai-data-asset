@@ -37,7 +37,7 @@ read_scope: 仅元数据
 
 ## 步骤
 
-![图：五道门禁按固定顺序核对，任一未通过即停在该门禁并判定不上线（例外见排错），结论三选一（自绘）](../../../../assets/diagrams/export/fde-go-live-review-01.png)
+![图：五道门禁按固定顺序核对，任一未通过即停在该门禁并判定不上线（例外见排错），结论三选一（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-go-live-review-01.png)
 
 1. 组织评审。应用负责人担任召集人，参会角色包括评测负责人、安全负责人、平台团队、运维负责人和业务负责人。决策人在评审前指定，并写入评审记录。证据包在评审前发给全体参会人。
 2. 按门禁顺序逐项核对。每道门禁由对应负责人说明证据并给出结论。门禁的通过标准在 [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md) 中定义，此处只说明评审流程。

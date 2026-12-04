@@ -42,7 +42,7 @@ Foundry Agent Service 提供三类智能体，也支持直接调用 Responses AP
 
 ## 选择建议
 
-![图：各类需求对应的智能体类型：文本类、逻辑简单选提示词智能体；实时口语交互选语音提示词智能体；需要自定义编排选托管智能体；已有代码只调用模型与平台工具则直接调用 Responses API（自绘）](../../../../assets/diagrams/export/foundry-agent-types-01.png)
+![图：各类需求对应的智能体类型：文本类、逻辑简单选提示词智能体；实时口语交互选语音提示词智能体；需要自定义编排选托管智能体；已有代码只调用模型与平台工具则直接调用 Responses API（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-agent-types-01.png)
 
 | 需求 | 选择 | 不适用或需要权衡的情况 |
 | --- | --- | --- |

@@ -43,7 +43,7 @@ read_scope: 正文已读
 4. 查询必须按某个字段显式排序：混合检索中显式排序会覆盖相关性排序，需要单独验证排序结果是否仍符合预期。
 5. 没有嵌入模型，或不能承担嵌入调用的成本：只用全文检索。
 
-![图：按嵌入模型可用性、问题类型与用户提问方式，选择全文、向量或混合检索的判断路径（自绘）](../../../../../assets/diagrams/export/search-retrieval-types-01.png)
+![图：按嵌入模型可用性、问题类型与用户提问方式，选择全文、向量或混合检索的判断路径（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-retrieval-types-01.png)
 
 选型后的效果比较与指标定义，见[RAG 评测指标](../../检索质量优化/rag-evaluation-metrics.md)。
 

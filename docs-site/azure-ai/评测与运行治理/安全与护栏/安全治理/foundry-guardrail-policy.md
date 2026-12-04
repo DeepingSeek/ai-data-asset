@@ -54,7 +54,7 @@ volatility: high
 4. 把护栏分配给智能体。未分配自定义护栏的智能体继承底层模型部署的护栏；分配自定义护栏后，该护栏完全覆盖模型部署的护栏。
 5. 按“验证”一节测试。
 
-![图：智能体护栏的继承与覆盖分支，以及智能体可用的四个干预点（自绘）](../../../../../assets/diagrams/export/foundry-guardrail-policy-01.png)
+![图：智能体护栏的继承与覆盖分支，以及智能体可用的四个干预点（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-guardrail-policy-01.png)
 
 ## 验证
 

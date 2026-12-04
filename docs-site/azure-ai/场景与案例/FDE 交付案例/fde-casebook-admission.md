@@ -23,7 +23,7 @@ read_scope: 仅元数据
 
 案例的结果字段采用[成功指标与验收标准](../../FDE企业AI落地与交付/方案验证与价值评估/fde-success-metrics-acceptance.md)中的指标与验收口径，并写明项目所处的阶段。
 
-![图：案例收录判断，原始出处可核验、四个字段齐全与结果可测须同时满足，不满足时分别不收录、退回补齐或退回修改（自绘）](../../../../assets/diagrams/export/fde-casebook-admission-01.png)
+![图：案例收录判断，原始出处可核验、四个字段齐全与结果可测须同时满足，不满足时分别不收录、退回补齐或退回修改（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-casebook-admission-01.png)
 
 ## 处理规则
 

@@ -41,7 +41,7 @@ Azure 中国区（Microsoft Azure operated by 21Vianet）与全球 Azure 物理�
 - **默认使用全球区**：用户与数据均在境外，依赖全球区较早提供的模型或功能，或团队无法同时维护两套端点、脚本与价格核算。
 - **使用中国区**：有明确的数据驻留、采购或本地运营要求，且依赖的服务和模型在中国区可用。产品差异需逐项按下表链接核对。
 
-![图：中国区与全球区的选择顺序，依据驻留、采购和本地运营要求（自绘）](../../../../assets/diagrams/export/arch-china-global-regions-01.png)
+![图：中国区与全球区的选择顺序，依据驻留、采购和本地运营要求（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-china-global-regions-01.png)
 
 选择中国区前，确认数据处理范围，并在立项时记录。
 

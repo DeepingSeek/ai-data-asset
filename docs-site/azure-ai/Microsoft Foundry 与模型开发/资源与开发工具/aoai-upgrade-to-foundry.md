@@ -47,7 +47,7 @@ read_scope: 正文已读
 
 ![升级入口示意（来源：Upgrade Azure OpenAI to Microsoft Foundry）](https://learn.microsoft.com/en-us/azure/foundry/media/upgrade-azure-openai/azure-portal-upgrade.png)
 
-![图：从 Azure OpenAI 资源升级到 Foundry 的步骤，含私有终结点分支（自绘）](../../../../assets/diagrams/export/aoai-upgrade-to-foundry-01.png)
+![图：从 Azure OpenAI 资源升级到 Foundry 的步骤，含私有终结点分支（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-upgrade-to-foundry-01.png)
 
 ## 升级期间与升级后的 API
 
