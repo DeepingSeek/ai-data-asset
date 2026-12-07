@@ -16,7 +16,7 @@ sources:
 read_scope: 正文已读
 ---
 
-部署类型决定推理数据在哪里处理、按什么方式计费，以及延迟特征。本页列出各类型的数据处理范围和计费方式，并给出区域检查要点。选型流程见 [如何选择部署方式](foundry-choose-deployment.md)。
+部署类型决定推理数据在哪里处理、按什么方式计费，以及延迟特征。本页列出各类型的数据处理范围和计费方式，并给出区域检查要点。选型流程见 [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)。
 
 ## 部署类型一览
 
@@ -46,7 +46,7 @@ SKU 代码见 [部署类型官方页面](https://learn.microsoft.com/en-us/azure
 
 静态存储的数据始终保留在指定的 Azure 地理区域内。上表说的是推理数据的处理位置，两者不要混为一谈。
 
-![图：推理数据的处理位置随部署类型变化，静态数据始终保留在所选地理区域内（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-deployment-types-01.png)
+![图：推理数据的处理位置随部署类型变化，静态数据始终保留在所选地理区域内](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-deployment-types-01.png)
 
 Microsoft 可能在不通知的情况下向数据区增加区域。当前的数据区区域清单见官方页面。
 
@@ -55,7 +55,7 @@ Microsoft 可能在不通知的情况下向数据区增加区域。当前的数�
 同一区域也不是所有模型版本都上线，区域表又按部署类型分别列出，因此需要逐项核对：
 
 1. 目标模型与版本，是否在目标区域的目标部署类型中可用。模型的区域可用性见 [直接销售模型的区域可用性](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability)。
-2. 订阅在该区域是否有足够配额。配额与容量规则见 [配额与速率限制](aoai-quotas-rate-limits.md)。
+2. 订阅在该区域是否有足够配额。配额与容量规则见 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)。
 3. 依赖的 Foundry 功能（如 Agent 服务、内容安全、语音）是否也在该区域可用。各功能的区域限制见 [功能区域](https://learn.microsoft.com/en-us/azure/foundry/reference/region-support)。
 4. 是否有数据驻留要求，据此选择 Global、Data Zone 还是 Regional。
 

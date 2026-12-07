@@ -23,15 +23,15 @@ Forgebook 是 Microsoft Foundry 组织维护的 Jupyter notebook 配方集，覆
 
 | 主题 | 代表配方 | 站内对照 |
 | --- | --- | --- |
-| Foundry IQ 与检索 | Mastering Foundry IQ；Migrate Azure OpenAI On Your Data to Foundry IQ；BYO Vector Store: LlamaCloud Index V2 到 Azure AI Search | [RAG 参考架构](../../RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md)；[全文、向量与混合检索](../../RAG%20与知识工程/Azure%20AI%20Search/检索与排序/search-retrieval-types.md) |
-| Toolbox 与工具 | Mastering Toolboxes in Microsoft Foundry | [Toolbox](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-toolbox.md) |
-| 智能体 | Create Your First Agent（上、下两部分）；Fix Agent Citations for Custom Azure AI Search Schemas | [Foundry 智能体教程](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-prompt-agent-tutorial.md)；[智能体的组成与执行循环](../../智能体工程/Agent%20设计与运行循环/agents-anatomy-loop.md) |
-| 模型迁移 | 从旧模型迁移到新模型的配方 | [选择部署](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-choose-deployment.md)；[从 Azure OpenAI 升级到 Foundry](../../Microsoft%20Foundry%20与模型开发/资源与开发工具/aoai-upgrade-to-foundry.md) |
-| 多模态 | 图像、语音、转写与视频生成的配方；基于 Content Understanding 置信度的人工复核 | [视觉服务概览](../../专用%20AI%20服务/视觉与其他服务/vision-overview.md)；[语音服务概览](../../专用%20AI%20服务/语音、翻译与语言/语音服务/speech-overview.md)；[Content Understanding 概览](../../专用%20AI%20服务/文档与内容理解/content-understanding-overview.md) |
+| Foundry IQ 与检索 | Mastering Foundry IQ；Migrate Azure OpenAI On Your Data to Foundry IQ；BYO Vector Store: LlamaCloud Index V2 到 Azure AI Search | [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)；[全文、向量与混合检索](https://docs.lunalight.top/article/search-retrieval-types) |
+| Toolbox 与工具 | Mastering Toolboxes in Microsoft Foundry | [Toolbox](https://docs.lunalight.top/article/foundry-toolbox) |
+| 智能体 | Create Your First Agent（上、下两部分）；Fix Agent Citations for Custom Azure AI Search Schemas | [Foundry 智能体教程](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)；[智能体的组成与执行循环](https://docs.lunalight.top/article/agents-anatomy-loop) |
+| 模型迁移 | 从旧模型迁移到新模型的配方 | [选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)；[从 Azure OpenAI 升级到 Foundry](https://docs.lunalight.top/article/aoai-upgrade-to-foundry) |
+| 多模态 | 图像、语音、转写与视频生成的配方；基于 Content Understanding 置信度的人工复核 | [视觉服务概览](https://docs.lunalight.top/article/vision-overview)；[语音服务概览](https://docs.lunalight.top/article/speech-overview)；[Content Understanding 概览](https://docs.lunalight.top/article/content-understanding-overview) |
 
 ## 与样例仓库索引的关系
 
-Forgebook 是 notebook 配方目录，与 [开源项目索引](samples-open-source-index.md) 中的仓库是不同类型的资源。仓库是完整的项目或样例，例如 [Azure-Samples/openai](https://github.com/Azure-Samples/openai) 与 [microsoft-foundry-basic](https://github.com/Azure-Samples/microsoft-foundry-basic)；配方是可以套用的单个模式。需要找仓库时，从开源项目索引进入。
+Forgebook 是 notebook 配方目录，与 [开源项目索引](https://docs.lunalight.top/article/samples-open-source-index) 中的仓库是不同类型的资源。仓库是完整的项目或样例，例如 [Azure-Samples/openai](https://github.com/Azure-Samples/openai) 与 [microsoft-foundry-basic](https://github.com/Azure-Samples/microsoft-foundry-basic)；配方是可以套用的单个模式。需要找仓库时，从开源项目索引进入。
 
 ## 运行与安全
 

@@ -42,7 +42,7 @@ Foundry Agent Service 提供三类智能体，也支持直接调用 Responses AP
 
 ## 选择建议
 
-![图：各类需求对应的智能体类型：文本类、逻辑简单选提示词智能体；实时口语交互选语音提示词智能体；需要自定义编排选托管智能体；已有代码只调用模型与平台工具则直接调用 Responses API（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-agent-types-01.png)
+![图：各类需求对应的智能体类型：文本类、逻辑简单选提示词智能体；实时口语交互选语音提示词智能体；需要自定义编排选托管智能体；已有代码只调用模型与平台工具则直接调用 Responses API](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-agent-types-01.png)
 
 | 需求 | 选择 | 不适用或需要权衡的情况 |
 | --- | --- | --- |
@@ -53,8 +53,8 @@ Foundry Agent Service 提供三类智能体，也支持直接调用 Responses AP
 
 ## 平台能力
 
-- **工具**：内置工具（如网页搜索、文件检索、代码解释器），以及函数、OpenAPI 和 MCP 服务器等自定义工具。Toolbox 把一组工具打包为一个 MCP 兼容端点，供多个智能体共用，见 [Toolbox 与工具](foundry-toolbox.md)。
-- **网络**：提示词智能体支持虚拟网络注入。托管智能体支持自带虚拟网络（BYO VNet）；注入必须在创建 Foundry 资源时配置，不能事后添加。出站网络和防火墙的配置见 [Agent 出站网络与防火墙](foundry-agent-network.md)。
+- **工具**：内置工具（如网页搜索、文件检索、代码解释器），以及函数、OpenAPI 和 MCP 服务器等自定义工具。Toolbox 把一组工具打包为一个 MCP 兼容端点，供多个智能体共用，见 [Toolbox 与工具](https://docs.lunalight.top/article/foundry-toolbox)。
+- **网络**：提示词智能体支持虚拟网络注入。托管智能体支持自带虚拟网络（BYO VNet）；注入必须在创建 Foundry 资源时配置，不能事后添加。出站网络和防火墙的配置见 [Agent 出站网络与防火墙](https://docs.lunalight.top/article/foundry-agent-network)。
 - **安全**：Entra 身份、Azure RBAC、内容过滤和防护措施，包括跨提示注入防护。
 - **发布**：智能体版本自动快照，可以回滚或比较。可以发布为带稳定端点的资源，也可以在 Microsoft Copilot 和 Teams 中共享。
 

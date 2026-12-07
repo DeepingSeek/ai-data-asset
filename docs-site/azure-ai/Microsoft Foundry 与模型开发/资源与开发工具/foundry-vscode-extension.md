@@ -22,7 +22,7 @@ read_scope: 正文已读
 | --- | --- |
 | 编辑器 | Visual Studio Code，并安装 Microsoft Foundry Toolkit 扩展 |
 | 登录 | 登录 Azure 账户，并设置要使用的 Foundry 项目 |
-| 角色 | 在 Foundry 项目上有访问与开发权限。角色分配见 [身份、RBAC 与策略](../身份、网络与访问/foundry-identity-rbac.md) |
+| 角色 | 在 Foundry 项目上有访问与开发权限。角色分配见 [身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac) |
 | 开发环境 | 见 [官方快速入门](https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/get-started-projects-visual-studio-code) |
 | 本地模型 | 可通过 ONNX、Ollama 或 Foundry Local 使用 |
 
@@ -42,14 +42,14 @@ read_scope: 正文已读
 
 | 任务 | 入口或功能 | 相关页面 |
 | --- | --- | --- |
-| 发现和比较模型 | Model Catalog、Model Playground。可比较提示词、参数和附件 | [如何选择部署方式](../模型选择与部署/foundry-choose-deployment.md) |
-| 创建 prompt agent | Agent Builder。保存版本，并生成调用已保存 agent 的客户端代码 | [Agent 类型对比](../Agent%20Service/foundry-agent-types.md) |
-| 开发 hosted agent | 基于 Microsoft Agent Framework 的代码项目，可从源码或容器镜像部署 | [托管智能体部署](../Agent%20Service/foundry-hosted-agent-azd.md) |
-| 添加工具 | Tool Catalog，发现 Foundry 工具、MCP 服务器和 toolbox | [为智能体添加工具](../Agent%20Service/foundry-add-agent-tools.md) |
+| 发现和比较模型 | Model Catalog、Model Playground。可比较提示词、参数和附件 | [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment) |
+| 创建 prompt agent | Agent Builder。保存版本，并生成调用已保存 agent 的客户端代码 | [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) |
+| 开发 hosted agent | 基于 Microsoft Agent Framework 的代码项目，可从源码或容器镜像部署 | [托管智能体部署](https://docs.lunalight.top/article/foundry-hosted-agent-azd) |
+| 添加工具 | Tool Catalog，发现 Foundry 工具、MCP 服务器和 toolbox | [为智能体添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools) |
 | 本地调试 | Agent Inspector，查看本地实时请求、流式响应和工具调用 | 实时事件，与追踪记录的数据来源不同 |
-| 查看追踪 | 本地 OpenTelemetry 收集，或查看 hosted agent 的遥测数据（Application Insights） | [追踪与监控](../../评测与运行治理/追踪与监控/foundry-tracing-monitoring.md) |
-| 评测 | 数据集，以及内置或自定义的评测器，用于模型、prompt 和 agent | [运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md) |
-| 资源管理 | 在 My Resources 中查看模型端点与认证信息，浏览工具和知识源 | [平台概览](../平台概览/foundry-platform-overview.md) |
+| 查看追踪 | 本地 OpenTelemetry 收集，或查看 hosted agent 的遥测数据（Application Insights） | [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring) |
+| 评测 | 数据集，以及内置或自定义的评测器，用于模型、prompt 和 agent | [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation) |
+| 资源管理 | 在 My Resources 中查看模型端点与认证信息，浏览工具和知识源 | [平台概览](https://docs.lunalight.top/article/foundry-platform-overview) |
 
 ## 限制
 

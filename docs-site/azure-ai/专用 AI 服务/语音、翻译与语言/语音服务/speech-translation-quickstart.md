@@ -44,7 +44,7 @@ export ENDPOINT=your-endpoint
 
 ### Python 示例
 
-1. 确认运行程序的终端能读取 `SPEECH_KEY`（资源密钥）与 `ENDPOINT`（资源终结点，形如 `https://<资源名>.cognitiveservices.azure.com`）。与[语音转文字快速开始](speech-to-text-quickstart.md)使用同一组变量名。
+1. 确认运行程序的终端能读取 `SPEECH_KEY`（资源密钥）与 `ENDPOINT`（资源终结点，形如 `https://<资源名>.cognitiveservices.azure.com`）。与[语音转文字快速开始](https://docs.lunalight.top/article/speech-to-text-quickstart)使用同一组变量名。
 2. 安装 Speech SDK：`pip install azure-cognitiveservices-speech`。
 3. 把下面的代码保存为 `speech_translation.py` 并运行：`python speech_translation.py`。
 
@@ -98,7 +98,7 @@ recognize_and_translate()
 
 若识别失败，输出对应分支的提示：没有识别到语音，或识别被取消并附带错误信息。
 
-![图：语音翻译示例的配置、单次识别与 result.reason 的三种结果分支（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/speech-translation-quickstart-01.png)
+![图：语音翻译示例的配置、单次识别与 result.reason 的三种结果分支](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/speech-translation-quickstart-01.png)
 
 ### 修改语言
 

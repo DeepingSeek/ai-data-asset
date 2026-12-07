@@ -84,17 +84,17 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)：上线评审前提表的证据要求，本页的“进入上线评审”列与之对应。
-- [生产就绪检查清单](../生产就绪与上线/fde-production-readiness-checklist.md)：生产就绪评审表十四项检查的判定细节。
-- [上线与移交模板包](../交付模板与工具箱/fde-template-go-live.md)：生产就绪评审表、上线与回滚计划、权限矩阵、移交清单与交付包目录规范的模板。
-- [验证阶段模板包](../交付模板与工具箱/fde-template-poc.md)：PoC 范围说明书与验收标准的模板。
-- [企业 AI 项目的阶段、里程碑与交付物](fde-phases-milestones.md)：每个阶段的产出与 Gate，本页的阶段划分与之对应。
-- [交付契约：范围、SLO、数据边界、验收与回滚](fde-delivery-contract.md)：交付契约的条款要求，对应本页的交付契约行。
-- [移交、Hypercare 与持续运营](fde-handover-hypercare.md)：移交清单 H1 至 H10 的完成标准与观察期要求。
-- [RAID 日志](fde-raid-log.md)：风险、问题与依赖的登记方式，关闭时需要的证据。
-- [FDE 与相邻角色的职责边界](../FDE%20方法与角色/fde-roles-boundary.md)：各阶段交接物的输入与接收方。
-- [成本估算方法](../../架构与选型/成本与容量/cost-estimation-method.md)：成本估算表的依据。
-- [AI 应用事件响应](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)：运维手册中故障处理与升级路径的依据。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：上线评审前提表的证据要求，本页的“进入上线评审”列与之对应。
+- [生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)：生产就绪评审表十四项检查的判定细节。
+- [上线与移交模板包](https://docs.lunalight.top/article/fde-template-go-live)：生产就绪评审表、上线与回滚计划、权限矩阵、移交清单与交付包目录规范的模板。
+- [验证阶段模板包](https://docs.lunalight.top/article/fde-template-poc)：PoC 范围说明书与验收标准的模板。
+- [企业 AI 项目的阶段、里程碑与交付物](https://docs.lunalight.top/article/fde-phases-milestones)：每个阶段的产出与 Gate，本页的阶段划分与之对应。
+- [交付契约：范围、SLO、数据边界、验收与回滚](https://docs.lunalight.top/article/fde-delivery-contract)：交付契约的条款要求，对应本页的交付契约行。
+- [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)：移交清单 H1 至 H10 的完成标准与观察期要求。
+- [RAID 日志](https://docs.lunalight.top/article/fde-raid-log)：风险、问题与依赖的登记方式，关闭时需要的证据。
+- [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)：各阶段交接物的输入与接收方。
+- [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：成本估算表的依据。
+- [AI 应用事件响应](https://docs.lunalight.top/article/ai-app-incident-response)：运维手册中故障处理与升级路径的依据。
 
 ## 参考来源
 

@@ -40,16 +40,16 @@ volatility: medium
 
 ## 相关页面
 
-- LLM01：[提示注入](../../../智能体工程/可靠性与安全边界/security-prompt-injection.md)、[护栏策略](foundry-guardrail-policy.md)
-- LLM02：[护栏策略](foundry-guardrail-policy.md)、[安全基线](arch-security-baseline.md)
-- LLM03：[选择部署](../../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-choose-deployment.md)
-- LLM05：[护栏策略](foundry-guardrail-policy.md)
-- LLM06：[工具滥用防护](../../../智能体工程/可靠性与安全边界/security-tool-abuse-protection.md)、[身份、RBAC 与策略](../../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md)
-- LLM07：[提示注入](../../../智能体工程/可靠性与安全边界/security-prompt-injection.md)
-- LLM08：[权限过滤](../../../RAG%20与知识工程/Azure%20AI%20Search/权限与网络/search-security-filter.md)
-- LLM09：[评测指标与方法](../../应用与智能体评测/eval-metrics-methods.md)、[RAG 评测指标](../../../RAG%20与知识工程/检索质量优化/rag-evaluation-metrics.md)
-- LLM10：[配额与速率限制](../../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md)、[不同预算下的部署方案](../../../架构与选型/成本与容量/azure-ai-budget-deployment-strategy.md)
-- 同组页面：[负责任 AI 与内容安全治理](responsible-ai-governance.md)
+- LLM01：[提示注入](https://docs.lunalight.top/article/security-prompt-injection)、[护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)
+- LLM02：[护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)、[安全基线](https://docs.lunalight.top/article/arch-security-baseline)
+- LLM03：[选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)
+- LLM05：[护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)
+- LLM06：[工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)、[身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)
+- LLM07：[提示注入](https://docs.lunalight.top/article/security-prompt-injection)
+- LLM08：[权限过滤](https://docs.lunalight.top/article/search-security-filter)
+- LLM09：[评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)、[RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)
+- LLM10：[配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)、[不同预算下的部署方案](https://docs.lunalight.top/article/azure-ai-budget-deployment-strategy)
+- 同组页面：[负责任 AI 与内容安全治理](https://docs.lunalight.top/article/responsible-ai-governance)
 
 ## 限制
 

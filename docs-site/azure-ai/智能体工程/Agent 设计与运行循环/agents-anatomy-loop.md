@@ -32,7 +32,7 @@ read_scope: 正文已读
 | 模型 | 推理与语言能力 |
 | 指令 | 描述角色、行为边界与输出要求 |
 | 工具 | 检索信息或执行动作，如查询接口、读取文件、调用外部服务 |
-| 技能 | 专门任务的指令、脚本与资源，见 [Skills 概念](../MCP、A2A%20与%20Skills/skills-concepts.md) |
+| 技能 | 专门任务的指令、脚本与资源，见 [Skills 概念](https://docs.lunalight.top/article/skills-concepts) |
 | 会话 | 保存多轮交互的上下文 |
 | 运行时 | 协调模型与工具调用、处理生命周期并记录追踪 |
 
@@ -40,19 +40,19 @@ read_scope: 正文已读
 
 1. 应用把用户输入交给模型。
 2. 模型判断：直接回答，还是请求调用某个工具。
-3. 工具被执行，结果回到模型上下文中。协议层面由应用执行并回传，见 [Tool calling 概念](../工具调用与结构化输出/agents-tool-calling.md)。
+3. 工具被执行，结果回到模型上下文中。协议层面由应用执行并回传，见 [Tool calling 概念](https://docs.lunalight.top/article/agents-tool-calling)。
 4. 模型基于结果继续推理；同一次请求中可能发生多轮模型调用与工具调用。
 5. 循环结束后返回最终输出，并记录本次请求的追踪信息。
 
-![图：智能体执行循环，模型判断直接回答或请求工具，工具结果回到上下文，达到迭代上限时返回部分结果或转人工（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/agents-anatomy-loop-01.png)
+![图：智能体执行循环，模型判断直接回答或请求工具，工具结果回到上下文，达到迭代上限时返回部分结果或转人工](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/agents-anatomy-loop-01.png)
 
-运行中的每一步都记入追踪：在 Traces 中可以按调用顺序逐个 span 查看模型调用与工具调用的输入、输出和结果，用来定位出错或变慢的步骤。配置与查看方法见 [追踪与监控](../../评测与运行治理/追踪与监控/foundry-tracing-monitoring.md)。
+运行中的每一步都记入追踪：在 Traces 中可以按调用顺序逐个 span 查看模型调用与工具调用的输入、输出和结果，用来定位出错或变慢的步骤。配置与查看方法见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)。
 
 ## 循环的实现方式
 
 | 方式 | 循环由谁负责 | 说明 |
 | --- | --- | --- |
-| 托管运行时（prompt agent） | 平台托管的运行时 | 只需配置指令、模型与工具。产品形态见 [Agent 类型页](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-agent-types.md) |
+| 托管运行时（prompt agent） | 平台托管的运行时 | 只需配置指令、模型与工具。产品形态见 [Agent 类型页](https://docs.lunalight.top/article/foundry-agent-types) |
 | 应用代码自行实现 | 开发者代码，可使用智能体框架或自定义逻辑 | 可以完全控制循环、状态与停止条件，也需要自行处理失败 |
 | 应用每次请求临时组装定义 | 应用代码 | 定义保存在应用中，每次请求的工具与指令都可以不同 |
 
@@ -66,16 +66,16 @@ read_scope: 正文已读
 | 超时 | 单次模型调用、单次工具调用或整个循环超过时限，响应延迟 | 分别为模型调用、工具调用与整个循环设置超时；超时后取消未完成的调用并清理状态 |
 | 工具失败 | 工具返回错误、超时、格式不符，或权限被拒绝 | 把错误结构化地回传给模型，允许有限次重试；区分可重试与不可重试的错误；失败记入追踪，不静默吞掉 |
 | 上下文膨胀 | 每轮追加工具结果，后续推理变慢或超出上下文窗口 | 对工具结果截断或摘要，只回传必要字段 |
-| 输出不合法 | 模型返回的参数或结构无法解析或校验失败 | 按 [结构化输出](../工具调用与结构化输出/agents-tool-calling.md#结构化输出) 中的校验失败处理执行 |
+| 输出不合法 | 模型返回的参数或结构无法解析或校验失败 | 按 [结构化输出](https://docs.lunalight.top/article/agents-tool-calling#结构化输出) 中的校验失败处理执行 |
 
-安全相关的失败，如被注入内容诱导的工具调用或越权调用，不在本表展开，见 [OWASP LLM Top 10 对照](../../评测与运行治理/安全与护栏/安全治理/security-owasp-llm-top10.md) 与 [Foundry 护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)。
+安全相关的失败，如被注入内容诱导的工具调用或越权调用，不在本表展开，见 [OWASP LLM Top 10 对照](https://docs.lunalight.top/article/security-owasp-llm-top10) 与 [Foundry 护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)。
 
 ## 与其他概念的关系
 
-- 工具调用的协议形式（tools、tool_choice、tool call、tool result）、结构化输出与安全建议，见 [Tool calling 概念](../工具调用与结构化输出/agents-tool-calling.md)。
-- MCP 把外部工具与上下文接入智能体，见 [MCP 概念](../MCP、A2A%20与%20Skills/mcp-concepts.md)。
-- 工具、MCP 与 Skills 的区别，见 [Tool calling 概念](../工具调用与结构化输出/agents-tool-calling.md) 的对比表与 [Skills 概念](../MCP、A2A%20与%20Skills/skills-concepts.md)。
-- 没有工具与循环、只需一次性文本输出的任务，直接调用模型即可。是否需要智能体，见 [单 Agent 与多 Agent 选型](../编排与多智能体/agents-single-vs-multi.md)。
+- 工具调用的协议形式（tools、tool_choice、tool call、tool result）、结构化输出与安全建议，见 [Tool calling 概念](https://docs.lunalight.top/article/agents-tool-calling)。
+- MCP 把外部工具与上下文接入智能体，见 [MCP 概念](https://docs.lunalight.top/article/mcp-concepts)。
+- 工具、MCP 与 Skills 的区别，见 [Tool calling 概念](https://docs.lunalight.top/article/agents-tool-calling) 的对比表与 [Skills 概念](https://docs.lunalight.top/article/skills-concepts)。
+- 没有工具与循环、只需一次性文本输出的任务，直接调用模型即可。是否需要智能体，见 [单 Agent 与多 Agent 选型](https://docs.lunalight.top/article/agents-single-vs-multi)。
 
 ## 限制
 

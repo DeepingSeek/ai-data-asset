@@ -34,7 +34,7 @@ MCP（Model Context Protocol，模型上下文协议）是一个开源标准，�
 | Client（客户端） | 与一个 server 保持专用连接，从 server 获取上下文 | Host 为每个 server 创建一个 client |
 | Server（服务器） | 向 client 提供上下文，可在本地或远程运行 | 本地文件系统服务器、远程监控服务的 MCP 服务器 |
 
-![图：Host 内的每个 Client 与一个 Server 保持专用连接，本地 Server 经 stdio 连接，远程 Server 经 Streamable HTTP 连接（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/mcp-concepts-01.png)
+![图：Host 内的每个 Client 与一个 Server 保持专用连接，本地 Server 经 stdio 连接，远程 Server 经 Streamable HTTP 连接](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/mcp-concepts-01.png)
 
 ## 协议原语（primitives）
 
@@ -65,17 +65,17 @@ MCP（Model Context Protocol，模型上下文协议）是一个开源标准，�
 
 | 概念 | 与 MCP 的关系 |
 | --- | --- |
-| Tool calling | 模型请求调用工具的机制；MCP 可以把外部服务器的工具提供给该机制使用。见 [Tool calling 概念](../工具调用与结构化输出/agents-tool-calling.md) |
-| Skills | 打包的指令、脚本与资源；与 MCP 面向不同层面。见 [Skills 概念](skills-concepts.md) |
-| Foundry toolbox | 在 Foundry 中把多种工具（包括 MCP 服务器）组合为受管端点，产品说明见 [Foundry toolbox](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-toolbox.md) |
+| Tool calling | 模型请求调用工具的机制；MCP 可以把外部服务器的工具提供给该机制使用。见 [Tool calling 概念](https://docs.lunalight.top/article/agents-tool-calling) |
+| Skills | 打包的指令、脚本与资源；与 MCP 面向不同层面。见 [Skills 概念](https://docs.lunalight.top/article/skills-concepts) |
+| Foundry toolbox | 在 Foundry 中把多种工具（包括 MCP 服务器）组合为受管端点，产品说明见 [Foundry toolbox](https://docs.lunalight.top/article/foundry-toolbox) |
 
-A2A 连接的是智能体与其他智能体，与 MCP 的分工见 [A2A 协议概念](a2a-concepts.md)。
+A2A 连接的是智能体与其他智能体，与 MCP 的分工见 [A2A 协议概念](https://docs.lunalight.top/article/a2a-concepts)。
 
 ## 使用 MCP 的检查项
 
 - 只连接可信的 MCP 服务器。远程服务器要确认其来源与认证方式。
-- 只暴露任务所需的工具子集，有副作用的工具调用需人工确认。工具返回内容的防护与工具调用的控制见 [Prompt Injection 与防护](../可靠性与安全边界/security-prompt-injection.md) 与 [工具滥用防护](../可靠性与安全边界/security-tool-abuse-protection.md)。
-- 工具参数的校验与安全建议见 [Tool calling 概念](../工具调用与结构化输出/agents-tool-calling.md)。
+- 只暴露任务所需的工具子集，有副作用的工具调用需人工确认。工具返回内容的防护与工具调用的控制见 [Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection) 与 [工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)。
+- 工具参数的校验与安全建议见 [Tool calling 概念](https://docs.lunalight.top/article/agents-tool-calling)。
 
 ## 失败模式
 

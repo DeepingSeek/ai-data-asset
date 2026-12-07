@@ -30,7 +30,7 @@ read_scope: 正文已读
 | Global | 模型部署所在的任意地理区域 | 客户指定的地理区域 |
 | DataZone | 所选数据区域内的任意地理区域 | 客户指定的地理区域 |
 
-![图：推理请求经输入与输出两道内容过滤；被标记的提示与输出由自动审核检查，人工审核仅限授权人员；有状态数据保存在客户资源（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-data-privacy-filtering-01.png)
+![图：推理请求经输入与输出两道内容过滤；被标记的提示与输出由自动审核检查，人工审核仅限授权人员；有状态数据保存在客户资源](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-data-privacy-filtering-01.png)
 
 滥用监控默认由自动审核检查被标记的提示与输出。自动审核不存储这些内容，也不用于训练模型。被标记需要人工审核的内容，只有经授权的 Microsoft 员工可以访问，访问需要请求 ID、安全访问工作站和即时访问批准。
 
@@ -90,12 +90,12 @@ read_scope: 正文已读
 
 ## 相关页面
 
-- [安全治理：护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)
-- [内容安全概览](../../评测与运行治理/安全与护栏/内容安全/content-safety-overview.md)
-- [Responses API](../模型调用与%20API/aoai-responses-api.md)，其中的内容过滤结果字段与拦截请求的返回形式
-- [部署类型与数据处理范围](../模型选择与部署/foundry-deployment-types.md)
-- [资源、项目与部署的关系](../平台概览/foundry-resource-project-deployment.md)
-- [新特性与动态](../平台概览/foundry-updates-timeline.md)
+- [安全治理：护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)
+- [内容安全概览](https://docs.lunalight.top/article/content-safety-overview)
+- [Responses API](https://docs.lunalight.top/article/aoai-responses-api)，其中的内容过滤结果字段与拦截请求的返回形式
+- [部署类型与数据处理范围](https://docs.lunalight.top/article/foundry-deployment-types)
+- [资源、项目与部署的关系](https://docs.lunalight.top/article/foundry-resource-project-deployment)
+- [新特性与动态](https://docs.lunalight.top/article/foundry-updates-timeline)
 
 ## 参考来源
 

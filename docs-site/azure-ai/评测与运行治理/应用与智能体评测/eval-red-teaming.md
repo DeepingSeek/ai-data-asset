@@ -96,16 +96,16 @@ read_scope: 正文已读
 
 ## 回滚或清理
 
-- 修复回滚：若修复导致业务功能退化，回退护栏配置或提示词，并用同一红队配置复测。上线决策与回滚的门禁要求见[上线门禁与回归](eval-release-gates.md)。
+- 修复回滚：若修复导致业务功能退化，回退护栏配置或提示词，并用同一红队配置复测。上线决策与回滚的门禁要求见[上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)。
 - 运行产物：本地 JSON 记分卡和攻击与响应对包含攻击提示与模型回复，按敏感数据保管，不提交到代码仓库。
 - 不再使用的红队与运行，按团队的数据保留规则清理，并在风险登记表中注明。
 
 ## 相关页面
 
-- [上线门禁与回归](eval-release-gates.md)
-- [人工评测操作规程](eval-human-review-sop.md)
-- [OWASP LLM Top 10 对照](../../评测与运行治理/安全与护栏/安全治理/security-owasp-llm-top10.md)
-- [Prompt Injection 与防护](../../智能体工程/可靠性与安全边界/security-prompt-injection.md)
+- [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)
+- [人工评测操作规程](https://docs.lunalight.top/article/eval-human-review-sop)
+- [OWASP LLM Top 10 对照](https://docs.lunalight.top/article/security-owasp-llm-top10)
+- [Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)
 
 ## 限制
 

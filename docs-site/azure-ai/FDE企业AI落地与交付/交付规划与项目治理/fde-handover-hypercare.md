@@ -19,12 +19,12 @@ read_scope: 仅元数据
 
 | 前提 | 检查方式 | 责任角色 |
 | --- | --- | --- |
-| 上线评审结论为上线或有条件上线（[上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)） | 评审纪要或签字记录；有条件上线时，条件、责任人与复审日期已写入交付契约 | 应用负责人 |
+| 上线评审结论为上线或有条件上线（[上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)） | 评审纪要或签字记录；有条件上线时，条件、责任人与复审日期已写入交付契约 | 应用负责人 |
 | 交付契约写明移交范围、观察期期限与验收条件 | 契约中有对应条款，期限由项目填写 | FDE、业务负责人 |
 | 承接人与替补已指定 | 名单经运维负责人签字 | 运维负责人 |
 | 监控与告警已接入值班渠道 | 测试告警能送达值班人员 | 运维负责人 |
 
-监控与追踪的采集方式见 [监控与追踪总览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md)。
+监控与追踪的采集方式见 [监控与追踪总览](https://docs.lunalight.top/article/foundry-observability-overview)。
 
 ## 步骤
 
@@ -35,7 +35,7 @@ read_scope: 仅元数据
 5. 移交签收。运维负责人在移交清单上逐条签字。签收后，日常运维责任转给客户，FDE 只保留契约约定的支持范围。
 6. 进入 Hypercare 观察期。观察期期限由项目在交付契约中定义。观察期内，团队定期检查运行指标（可用性、错误率、安全触发次数，以及按验收方法核算的延迟与单任务成本）和用户反馈，所有问题进入同一份缺陷清单，按严重程度排序处理。观察期结束时，由业务负责人确认关闭。
 
-![图：移交与 Hypercare 步骤在项目团队、运维承接人、客户负责人三条泳道中的先后顺序，移交签收为责任转移点（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-handover-hypercare-01.png)
+![图：移交与 Hypercare 步骤在项目团队、运维承接人、客户负责人三条泳道中的先后顺序，移交签收为责任转移点](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-handover-hypercare-01.png)
 
 ## 验证
 
@@ -59,15 +59,15 @@ read_scope: 仅元数据
 | 现象 | 可能原因 | 处理方式 |
 | --- | --- | --- |
 | 承接人缺席，培训或影子运行无人到场 | 客户排期冲突，承接人调岗 | 启用替补。替补也不可用时，由运维负责人书面指定新承接人，顺延移交日期。不跳过签收步骤。 |
-| 告警无人响应 | 值班表未更新，告警路由指向已离职人员，告警过多导致被忽略 | 检查值班表与告警路由，对重复告警降噪。事件按 [AI 应用事件响应](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md) 的分级执行。 |
+| 告警无人响应 | 值班表未更新，告警路由指向已离职人员，告警过多导致被忽略 | 检查值班表与告警路由，对重复告警降噪。事件按 [AI 应用事件响应](https://docs.lunalight.top/article/ai-app-incident-response) 的分级执行。 |
 | 运维手册与生产配置不一致 | 上线后的配置变更没有回写手册 | 以生产配置为准更新手册，并把变更记入变更清单。 |
-| 观察期内指标持续超出约定范围 | 真实数据或用户行为与测试集不同 | 按 [运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md) 的方法重新评测，确认原因后决定修复、延长观察期或调整契约。 |
+| 观察期内指标持续超出约定范围 | 真实数据或用户行为与测试集不同 | 按 [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation) 的方法重新评测，确认原因后决定修复、延长观察期或调整契约。 |
 
 ## 回滚或清理
 
 - FDE 日常对生产只读。在合同约定的上线窗口与 Hypercare 期内，FDE 可有受控写权限，期满回收，回收操作留有记录。
 - 项目期间创建的临时账号、测试凭据和临时密钥全部吊销。凭据的保管位置改为客户的密钥管理服务。
-- 回收前，逐项对照权限矩阵。角色与授权模型见 [身份与 RBAC](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md)。
+- 回收前，逐项对照权限矩阵。角色与授权模型见 [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)。
 - FDE 保留只读访问与契约约定的支持通道，并设置到期时间。
 - 移交后若发现需要回滚的重大缺陷，回滚走上线回滚计划。回滚所需的临时权限由客户承接人审批后开通，事后按上文的回收要求执行。
 
@@ -79,12 +79,12 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [监控与追踪总览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md)：指标、日志与追踪的采集方式。
-- [AI 应用事件响应](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)：事件分级、升级与响应，移交后的事件处置以此为准。
-- [运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md)：观察期内发现质量问题后的重新评测方法。
-- [身份与 RBAC](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md)：权限回收时对照的角色与授权模型。
-- [企业 AI 应用的运行指标与 SLO](../运营优化与持续改进/fde-operating-slo.md)：观察期内对照的运行指标。
-- [用户反馈闭环：投诉转评测案例](../运营优化与持续改进/fde-feedback-loop.md)：观察期内用户反馈的处理方式。
+- [监控与追踪总览](https://docs.lunalight.top/article/foundry-observability-overview)：指标、日志与追踪的采集方式。
+- [AI 应用事件响应](https://docs.lunalight.top/article/ai-app-incident-response)：事件分级、升级与响应，移交后的事件处置以此为准。
+- [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)：观察期内发现质量问题后的重新评测方法。
+- [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)：权限回收时对照的角色与授权模型。
+- [企业 AI 应用的运行指标与 SLO](https://docs.lunalight.top/article/fde-operating-slo)：观察期内对照的运行指标。
+- [用户反馈闭环：投诉转评测案例](https://docs.lunalight.top/article/fde-feedback-loop)：观察期内用户反馈的处理方式。
 
 ## 参考来源
 

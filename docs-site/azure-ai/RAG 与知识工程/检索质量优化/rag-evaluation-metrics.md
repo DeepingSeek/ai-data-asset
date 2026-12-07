@@ -66,8 +66,8 @@ Foundry 的文档检索评估器（`document_retrieval`）用人工标注的相�
 
 ## 相关页面
 
-- [评测指标与方法](../../评测与运行治理/应用与智能体评测/eval-metrics-methods.md)：生成侧评估器的组合方式。
-- [分块方案对比](../数据准备/rag-chunking-comparison.md)：分块参数的选型。
+- [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)：生成侧评估器的组合方式。
+- [分块方案对比](https://docs.lunalight.top/article/rag-chunking-comparison)：分块参数的选型。
 
 ## 限制
 

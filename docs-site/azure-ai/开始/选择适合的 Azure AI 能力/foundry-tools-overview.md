@@ -22,7 +22,7 @@ read_scope: 正文已读
 
 Foundry Tools 是微软云上的一组预构建 AI 服务。开发者通过 REST API 或客户端库调用，无需自己训练基础模型，即可把语音、翻译、语言理解、视觉、文档处理等能力接入应用。
 
-服务的选择路径见 [如何选择 Azure AI 服务](choose-azure-ai-service.md)。
+服务的选择路径见 [如何选择 Azure AI 服务](https://docs.lunalight.top/article/choose-azure-ai-service)。
 
 ## 服务地图
 
@@ -30,16 +30,16 @@ Foundry Tools 是微软云上的一组预构建 AI 服务。开发者通过 REST
 
 | 服务 | 能力概述 | 站内页面 |
 | --- | --- | --- |
-| Speech | 语音转文本、文本转语音、语音翻译、说话人识别 | [语音服务概览](../../专用%20AI%20服务/语音、翻译与语言/语音服务/speech-overview.md) |
-| Translator | 神经机器翻译，覆盖多种语言与方言 | [翻译服务概览](../../专用%20AI%20服务/语音、翻译与语言/翻译服务/translator-overview.md) |
-| Language | 自然语言理解与文本分析 | [语言服务概览](../../专用%20AI%20服务/语音、翻译与语言/语言服务/language-overview.md) |
-| Vision | 分析图片与视频中的内容 | [视觉概览](../../专用%20AI%20服务/视觉与其他服务/vision-overview.md) |
-| Custom Vision | 已公告计划退役；官方鼓励现有客户规划迁移 | [视觉概览](../../专用%20AI%20服务/视觉与其他服务/vision-overview.md) |
-| Immersive Reader | 帮助用户阅读与理解文本 | [视觉概览](../../专用%20AI%20服务/视觉与其他服务/vision-overview.md) |
-| Document Intelligence | 把文档转为结构化、可用于业务流程的数据 | [文档智能概览](../../专用%20AI%20服务/文档与内容理解/document-intelligence-overview.md) |
-| Content Understanding | 分析多种媒体内容类型 | [内容理解概览](../../专用%20AI%20服务/文档与内容理解/content-understanding-overview.md) |
-| Content Safety | 检测不希望出现的内容 | [内容安全概览](../../评测与运行治理/安全与护栏/内容安全/content-safety-overview.md) |
-| Foundry IQ（Azure AI Search） | 连接企业数据的全托管检索服务，支持全文、向量、混合检索，用于 RAG | [检索与排序](../../RAG%20与知识工程/Azure%20AI%20Search/检索与排序/search-retrieval-types.md) |
+| Speech | 语音转文本、文本转语音、语音翻译、说话人识别 | [语音服务概览](https://docs.lunalight.top/article/speech-overview) |
+| Translator | 神经机器翻译，覆盖多种语言与方言 | [翻译服务概览](https://docs.lunalight.top/article/translator-overview) |
+| Language | 自然语言理解与文本分析 | [语言服务概览](https://docs.lunalight.top/article/language-overview) |
+| Vision | 分析图片与视频中的内容 | [视觉概览](https://docs.lunalight.top/article/vision-overview) |
+| Custom Vision | 已公告计划退役；官方鼓励现有客户规划迁移 | [视觉概览](https://docs.lunalight.top/article/vision-overview) |
+| Immersive Reader | 帮助用户阅读与理解文本 | [视觉概览](https://docs.lunalight.top/article/vision-overview) |
+| Document Intelligence | 把文档转为结构化、可用于业务流程的数据 | [文档智能概览](https://docs.lunalight.top/article/document-intelligence-overview) |
+| Content Understanding | 分析多种媒体内容类型 | [内容理解概览](https://docs.lunalight.top/article/content-understanding-overview) |
+| Content Safety | 检测不希望出现的内容 | [内容安全概览](https://docs.lunalight.top/article/content-safety-overview) |
+| Foundry IQ（Azure AI Search） | 连接企业数据的全托管检索服务，支持全文、向量、混合检索，用于 RAG | [检索与排序](https://docs.lunalight.top/article/search-retrieval-types) |
 
 Custom Vision 已公告计划退役，官方鼓励现有客户规划迁移。经典图像分类与物体检测可评估 Azure Machine Learning AutoML；生成式视觉可评估 Foundry 模型或 Content Understanding。迁移方向见 [Custom Vision 概述](https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/overview)。
 
@@ -71,7 +71,7 @@ Image Analysis API 已宣布将退役，官方建议按场景规划迁移。替�
 
 ## 限制
 
-计费、免费层、TPS 上限、区域与语言支持的说明集中在 [如何选择 Azure AI 服务](choose-azure-ai-service.md) 的“限制”一节。具体数值以服务定价页与各服务官方页面为准。
+计费、免费层、TPS 上限、区域与语言支持的说明集中在 [如何选择 Azure AI 服务](https://docs.lunalight.top/article/choose-azure-ai-service) 的“限制”一节。具体数值以服务定价页与各服务官方页面为准。
 
 ## 参考来源
 

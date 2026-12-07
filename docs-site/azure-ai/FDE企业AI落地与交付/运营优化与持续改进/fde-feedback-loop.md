@@ -34,8 +34,8 @@ read_scope: 仅元数据
    5. 体验问题：语气、速度、格式等。前四类进入评测案例，第五类转入产品或支持流程。
 3. 复现。用会话编号取回请求与检索结果，确认问题能否在当前版本上重现。无法复现的反馈标记为“无法复现”并保留，写明缺失的信息。
 4. 脱敏。删除个人信息、客户机密和密钥，保留问题的结构与条件。脱敏后的内容交入库审核人确认，原始会话不直接进入评测集。
-5. 转为评测案例。按[评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)的字段要求填写：输入问题、上下文或检索条件、期望结果或评判标准、类别标签，以及来源反馈编号。
-6. 入库回归集。入库审核人通过后，案例加入回归集并记录新版本号。若该类问题与提示词、模型或知识库变化有关，按[变化后的回归评测](fde-change-regression.md)执行回归。
+5. 转为评测案例。按[评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)的字段要求填写：输入问题、上下文或检索条件、期望结果或评判标准、类别标签，以及来源反馈编号。
+6. 入库回归集。入库审核人通过后，案例加入回归集并记录新版本号。若该类问题与提示词、模型或知识库变化有关，按[变化后的回归评测](https://docs.lunalight.top/article/fde-change-regression)执行回归。
 7. 关闭反馈。反馈记录写入案例编号、回归集版本与修复结论。需要回复的用户，由支持人员在关闭后回复处理结果。
 
 ## 环节与责任
@@ -68,7 +68,7 @@ read_scope: 仅元数据
 
 - 误入库的案例：从回归集移除，在变更记录中写明原因和回归集版本。
 - 含个人信息的原始会话：脱敏完成后删除原始副本，只保留反馈编号与脱敏后的案例。删除时遵守团队的日志留存规则。
-- 大量同类投诉集中出现：先按[AI 应用事件处置](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)判断是否属于事件，再决定是否入库。
+- 大量同类投诉集中出现：先按[AI 应用事件处置](https://docs.lunalight.top/article/ai-app-incident-response)判断是否属于事件，再决定是否入库。
 
 ## 限制
 
@@ -78,11 +78,11 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)：评测案例的字段、样本来源与质量要求。
-- [人工评测操作规程](../../评测与运行治理/应用与智能体评测/eval-human-review-sop.md)：入库审核时标注与处理分歧的做法。
-- [变化后的回归评测](fde-change-regression.md)：反馈入库后，按变化类型运行回归。
-- [运行指标与 SLO](fde-operating-slo.md)：有据率、安全触发率等指标下降时，反馈是其中一个信号来源。
-- [企业 AI 应用生产就绪检查清单](../生产就绪与上线/fde-production-readiness-checklist.md)：数据边界与脱敏在上线前的检查要求。
+- [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)：评测案例的字段、样本来源与质量要求。
+- [人工评测操作规程](https://docs.lunalight.top/article/eval-human-review-sop)：入库审核时标注与处理分歧的做法。
+- [变化后的回归评测](https://docs.lunalight.top/article/fde-change-regression)：反馈入库后，按变化类型运行回归。
+- [运行指标与 SLO](https://docs.lunalight.top/article/fde-operating-slo)：有据率、安全触发率等指标下降时，反馈是其中一个信号来源。
+- [企业 AI 应用生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)：数据边界与脱敏在上线前的检查要求。
 
 ## 参考来源
 

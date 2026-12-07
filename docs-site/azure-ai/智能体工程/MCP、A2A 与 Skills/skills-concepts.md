@@ -37,7 +37,7 @@ Skill 是打包好的、可复用的专门能力，通常包含指令、脚本�
 
 - Foundry Agent Service 的三类智能体（prompt agent、语音 prompt agent 与 hosted agent）都支持 Skill。见 [Foundry 智能体概览](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)。
 - prompt agent 的定义中包含 Skills，用于打包智能体可使用的指令、脚本与资源。见 [Prompt agent 概念](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/prompt-agents)。
-- 编码助手使用的 Skill 是开发期的另一类用法，指导编码助手完成开发工作。Foundry 的编码助手 Skill 见 [Foundry 编码助手 Skill](../../Microsoft%20Foundry%20与模型开发/资源与开发工具/foundry-coding-assistant-skill.md)。
+- 编码助手使用的 Skill 是开发期的另一类用法，指导编码助手完成开发工作。Foundry 的编码助手 Skill 见 [Foundry 编码助手 Skill](https://docs.lunalight.top/article/foundry-coding-assistant-skill)。
 
 ## 设计要点
 

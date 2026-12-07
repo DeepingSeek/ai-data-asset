@@ -69,12 +69,12 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [企业 AI 项目的阶段、里程碑与交付物](fde-phases-milestones.md)：契约在阶段 2 出口 Gate 中的位置。
-- [需求变更与范围控制](fde-change-control.md)：契约生效后范围变化的提出、评估、批准与记录。
-- [AI 项目的成功指标与验收标准](../方案验证与价值评估/fde-success-metrics-acceptance.md)：验收条款中主指标与测试集的选择方法。
-- [上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)：上线评审时对照契约的回滚与验收条款。
-- [移交、Hypercare 与持续运营](fde-handover-hypercare.md)：移交范围与观察期期限在契约中的写法。
-- [企业 AI 应用生产就绪检查清单](../生产就绪与上线/fde-production-readiness-checklist.md)：上线前检查项与契约条款的对照。
+- [企业 AI 项目的阶段、里程碑与交付物](https://docs.lunalight.top/article/fde-phases-milestones)：契约在阶段 2 出口 Gate 中的位置。
+- [需求变更与范围控制](https://docs.lunalight.top/article/fde-change-control)：契约生效后范围变化的提出、评估、批准与记录。
+- [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)：验收条款中主指标与测试集的选择方法。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：上线评审时对照契约的回滚与验收条款。
+- [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)：移交范围与观察期期限在契约中的写法。
+- [企业 AI 应用生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)：上线前检查项与契约条款的对照。
 
 ## 参考来源
 

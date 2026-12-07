@@ -85,7 +85,7 @@ read_scope: 仅元数据
 1. 为六类客户侧角色写明人选，并注明每人所属的客户组织部门。
 2. 为每个 RACI 活动确认一个 A。同一人承担两个角色时，在启动记录中写明。
 3. 写明上线决策人，并与上线评审记录保持一致。
-4. 把各方的否决点写入[交付契约](fde-delivery-contract.md)的条款。
+4. 把各方的否决点写入[交付契约](https://docs.lunalight.top/article/fde-delivery-contract)的条款。
 
 ## 限制
 
@@ -96,13 +96,13 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [FDE 与相邻角色的职责边界](../FDE%20方法与角色/fde-roles-boundary.md)：客户侧六类角色的定义，以及各阶段的第一责任人。
-- [阶段、里程碑与交付物](fde-phases-milestones.md)：每个阶段的 Gate 与签字节点，对应本表的批准行。
-- [移交、Hypercare 与持续运营](fde-handover-hypercare.md)：移交签收的 H1 至 H10 完成标准，对应本表的移交签收行。
-- [上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)：评审的召集、决策人与结论的记录方式。
-- [RAID 日志](fde-raid-log.md)：风险、假设、问题与依赖的责任人登记方式。
-- [交付物清单与证据包](fde-deliverables-evidence-pack.md)：每项交付物的责任角色与证据形式。
-- [Demo、PoC、Pilot 与 Production](../方案验证与价值评估/fde-demo-poc-pilot-production.md)：各阶段的退出条件，是批准人签字的依据。
+- [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)：客户侧六类角色的定义，以及各阶段的第一责任人。
+- [阶段、里程碑与交付物](https://docs.lunalight.top/article/fde-phases-milestones)：每个阶段的 Gate 与签字节点，对应本表的批准行。
+- [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)：移交签收的 H1 至 H10 完成标准，对应本表的移交签收行。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：评审的召集、决策人与结论的记录方式。
+- [RAID 日志](https://docs.lunalight.top/article/fde-raid-log)：风险、假设、问题与依赖的责任人登记方式。
+- [交付物清单与证据包](https://docs.lunalight.top/article/fde-deliverables-evidence-pack)：每项交付物的责任角色与证据形式。
+- [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)：各阶段的退出条件，是批准人签字的依据。
 
 ## 参考来源
 

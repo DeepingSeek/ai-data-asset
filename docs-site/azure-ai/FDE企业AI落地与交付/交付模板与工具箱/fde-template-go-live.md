@@ -29,11 +29,11 @@ read_scope: 仅元数据
 
 ## 模板一：生产就绪评审表
 
-下表列出[生产就绪检查清单](../生产就绪与上线/fde-production-readiness-checklist.md)的十四项，判定细节与证据要求以清单为准。项目启动时，团队把每项定为必须项或建议项，并在类别列填写。清单建议把身份认证、最小权限、数据边界、内容安全、上线门禁与回滚方案定为必须项。
+下表列出[生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)的十四项，判定细节与证据要求以清单为准。项目启动时，团队把每项定为必须项或建议项，并在类别列填写。清单建议把身份认证、最小权限、数据边界、内容安全、上线门禁与回滚方案定为必须项。
 
 每项结果只能填“通过”或“未通过”。证据缺失按未通过处理。必须项未通过时不进入上线结论，修复后重新检查；建议项未通过时，上线评审可以接受，但需写明风险、接受人、范围与复审日期。
 
-五道上线门禁（回归评测、人工复核、安全与护栏、上线记录、上线后监控）的顺序与判定见[上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)。上线记录中的门槛、评测版本与复核结论须在决定前登记完成；决策结果由决策人在作出决定时登记。
+五道上线门禁（回归评测、人工复核、安全与护栏、上线记录、上线后监控）的顺序与判定见[上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)。上线记录中的门槛、评测版本与复核结论须在决定前登记完成；决策结果由决策人在作出决定时登记。
 
 | 检查项 | 通过标准（摘要） | 证据 | 类别（启动时填写） | 结果 | 责任角色 |
 | --- | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ read_scope: 仅元数据
 | 13 回滚方案 | 模型部署、提示词、索引与工具定义均可回退到上一版本，回滚步骤已演练 | 回滚计划；版本清单；回滚演练记录 |  |  | 应用负责人、运维负责人 |
 | 14 用户支持 | 支持渠道、工单分级、升级路径与知识库已建立，支持人员完成培训 | 支持流程图；工单分级表；培训记录 |  |  | 实施工程师、运维负责人 |
 
-红队测试与内容过滤的判定方法见 [红队测试](../../评测与运行治理/应用与智能体评测/eval-red-teaming.md) 与 [内容安全概览](../../评测与运行治理/安全与护栏/内容安全/content-safety-overview.md)。网络隔离的产品配置见 [网络隔离](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-network-isolation.md)。
+红队测试与内容过滤的判定方法见 [红队测试](https://docs.lunalight.top/article/eval-red-teaming) 与 [内容安全概览](https://docs.lunalight.top/article/content-safety-overview)。网络隔离的产品配置见 [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)。
 
 ## 模板二：上线与回滚计划
 
@@ -107,7 +107,7 @@ read_scope: 仅元数据
 | 实施工程师 | 生产环境 | 上线窗口内受控写，仅限上线与回滚操作 | 运维负责人 | 上线窗口 | 窗口结束后回收，回收留记录 |
 | 安全审计员 | 日志与审计记录 | 只读 | 安全负责人 | 在岗期间 | 职责变更 |
 
-角色名称使用客户环境中的实际名称。权限矩阵不记录凭据本身。FDE 的生产写权限起止日期与[移交、Hypercare 与持续运营](../交付规划与项目治理/fde-handover-hypercare.md)的回收条款一致。角色与授权模型的说明见 [身份与 RBAC](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md)。
+角色名称使用客户环境中的实际名称。权限矩阵不记录凭据本身。FDE 的生产写权限起止日期与[移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)的回收条款一致。角色与授权模型的说明见 [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)。
 
 ## 模板四：移交清单
 
@@ -126,7 +126,7 @@ read_scope: 仅元数据
 
 任一项未通过时，签收单注明未通过项与补救日期。观察期内发现的未关闭问题记入观察期缺陷清单，按严重程度排序处理。
 
-移交的步骤与完成标准见 [移交、Hypercare 与持续运营](../交付规划与项目治理/fde-handover-hypercare.md)。事件分级与升级见 [AI 应用事件响应](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)。
+移交的步骤与完成标准见 [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)。事件分级与升级见 [AI 应用事件响应](https://docs.lunalight.top/article/ai-app-incident-response)。
 
 ## 模板五：交付包目录规范
 
@@ -176,11 +176,11 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)：评审流程、证据与审批，本模板是其附件。
-- [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)：五道上线门禁的判定规则，生产就绪评审引用其结论。
-- [Landing Zone 与 CAF](../../架构与选型/Landing%20Zone%20与区域/arch-landing-zone-caf.md)：环境隔离与基础设施的参考框架。
-- [移交、Hypercare 与持续运营](../交付规划与项目治理/fde-handover-hypercare.md)：移交清单的完成标准与观察期要求。
-- [成本估算方法](../../架构与选型/成本与容量/cost-estimation-method.md)：预算栏的估算依据。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：评审流程、证据与审批，本模板是其附件。
+- [上线门禁](https://docs.lunalight.top/article/eval-release-gates)：五道上线门禁的判定规则，生产就绪评审引用其结论。
+- [Landing Zone 与 CAF](https://docs.lunalight.top/article/arch-landing-zone-caf)：环境隔离与基础设施的参考框架。
+- [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)：移交清单的完成标准与观察期要求。
+- [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：预算栏的估算依据。
 
 ## 参考来源
 

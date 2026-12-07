@@ -16,7 +16,7 @@ read_scope: 正文已读
 
 # 分块方案对比
 
-先按文档结构和查询目标选择分块方案，再用自有样本比较检索效果。Azure AI Search 的内置切分方式与参数见[分块与向量化操作](rag-chunking-vectorization.md)。
+先按文档结构和查询目标选择分块方案，再用自有样本比较检索效果。Azure AI Search 的内置切分方式与参数见[分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization)。
 
 ## 解决的典型问题
 
@@ -99,7 +99,7 @@ read_scope: 正文已读
 
 ## Azure AI Search 中的内置支持
 
-- **固定大小**：Text Split 技能按字符切分。参数（切分模式、最大长度、重叠等）见[分块与向量化操作](rag-chunking-vectorization.md)。
+- **固定大小**：Text Split 技能按字符切分。参数（切分模式、最大长度、重叠等）见[分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization)。
 - **可变大小**：可用 Content Understanding 技能，或 Text Split 按句切分。
 - **语义分块**：可用 Content Understanding 技能并输出 Markdown。语义分块的接口与可用状态见[官方分块说明](https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents)。它不启用语义排序，图像描述需另行配置。
 - **组合**：没有内置支持，需要自行实现。
@@ -113,7 +113,7 @@ read_scope: 正文已读
 
 ## 检索效果评测
 
-分块方案需要用自有文档和测试查询检验检索结果，不宜只看块数或示例参数。块的检索评测、记录方法和指标见[RAG 评测指标](../检索质量优化/rag-evaluation-metrics.md)。
+分块方案需要用自有文档和测试查询检验检索结果，不宜只看块数或示例参数。块的检索评测、记录方法和指标见[RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)。
 
 ## 架构图
 
@@ -123,14 +123,14 @@ read_scope: 正文已读
 
 ## 相关页面
 
-- [分块与向量化操作](rag-chunking-vectorization.md)
-- [RAG 参考架构](../RAG%20架构/rag-reference-architecture.md)
+- [分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization)
+- [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)
 
 ## 限制
 
 - 成本只是相对评级，不含具体金额。模型与服务的计费见各服务的官方定价页。
 - 产品名称与版本会随官方更新变化，最新信息见[RAG 分块阶段](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-chunking-phase)。
-- 块大小与重叠参数的设置见[分块与向量化操作](rag-chunking-vectorization.md)。
+- 块大小与重叠参数的设置见[分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization)。
 - token 计量的接口范围与可用状态见[分块文档](https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents)。
 - 官方示例只是单一样本，参数变化对块数的影响不宜直接套用到其他语料。重叠比例需按样本检查，不宜套用示例值。
 

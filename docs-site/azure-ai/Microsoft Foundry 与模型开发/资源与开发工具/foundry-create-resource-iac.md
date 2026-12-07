@@ -231,7 +231,7 @@ az deployment group what-if --resource-group <资源组> --template-file main.bi
 az deployment group create --resource-group <资源组> --template-file main.bicep --parameters aiFoundryName=<资源名> aiProjectName=<项目名> location=<目标区域>
 ```
 
-![图：IaC 部署中预检、执行与失败处理的顺序（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-create-resource-iac-01.png)
+![图：IaC 部署中预检、执行与失败处理的顺序](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-create-resource-iac-01.png)
 
 `az deployment group validate` 只检查模板是否有效。默认的校验级别（Provider）还会检查部署主体对模板中资源的权限。Template 级别只做静态校验，不检查权限。
 
@@ -345,9 +345,9 @@ az group delete --name <资源组>
 
 ## 相关页面
 
-- [平台概览与能力地图](../平台概览/foundry-platform-overview.md)
-- [从 Azure OpenAI 资源升级到 Foundry](aoai-upgrade-to-foundry.md)
-- [部署类型与数据处理范围](../模型选择与部署/foundry-deployment-types.md)
+- [平台概览与能力地图](https://docs.lunalight.top/article/foundry-platform-overview)
+- [从 Azure OpenAI 资源升级到 Foundry](https://docs.lunalight.top/article/aoai-upgrade-to-foundry)
+- [部署类型与数据处理范围](https://docs.lunalight.top/article/foundry-deployment-types)
 
 ## 参考来源
 

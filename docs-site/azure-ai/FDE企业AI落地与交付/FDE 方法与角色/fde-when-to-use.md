@@ -31,13 +31,13 @@ read_scope: 仅元数据
 | 标准产品配置即可满足 | 现场工程投入超过配置带来的收益 | 实施工程师按标准配置指南完成 |
 | 客户没有明确的决策人，或没有数据接入权限 | 无法定义验收标准，也无法开展现场集成 | 先完成现状评估，确认决策人与数据权限后再判断 |
 | 需求只是培训或一次性咨询 | 不产生需要长期运行的系统 | 培训或咨询服务，不以 FDE 项目形式开展 |
-| 场景本身不需要生成式 AI、RAG 或 Agent | 规则系统或检索即可解决 | 见[什么时候不应该使用生成式 AI、RAG 或 Agent](../../FDE企业AI落地与交付/需求发现与场景定义/fde-when-not-ai.md)的判断条件 |
+| 场景本身不需要生成式 AI、RAG 或 Agent | 规则系统或检索即可解决 | 见[什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)的判断条件 |
 
 ## 权衡
 
 | 维度 | 收益 | 风险 | 控制方法 |
 | --- | --- | --- | --- |
-| 投入周期 | 复杂场景能在真实环境中尽早验证 | 周期容易膨胀，PoC 变成长期定制项目 | 用时间盒与退出条件约束，见 [PoC 的范围控制与时间盒](../../FDE企业AI落地与交付/方案验证与价值评估/fde-poc-scope-timebox.md) |
+| 投入周期 | 复杂场景能在真实环境中尽早验证 | 周期容易膨胀，PoC 变成长期定制项目 | 用时间盒与退出条件约束，见 [PoC 的范围控制与时间盒](https://docs.lunalight.top/article/fde-poc-scope-timebox) |
 | 复用程度 | 现场问题沉淀后，下一个项目的起点更高 | 每个客户一套代码，难以维护 | 区分核心产品、交付层与客户定制代码 |
 | 依赖个人经验 | 关键问题能被快速定位和解决 | 经验集中在少数人身上，人员变动后交付停滞 | 每个阶段留下交接物与证据包 |
 
@@ -47,7 +47,7 @@ read_scope: 仅元数据
 
 按三步判断。每一步的“否”都对应一种交付方式，不必一律启动 FDE 项目。
 
-![图：判断是否启动 FDE 项目的三步决策路径（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-when-to-use-01.png)
+![图：判断是否启动 FDE 项目的三步决策路径](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-when-to-use-01.png)
 
 | 步骤 | 问题 | 回答为“是” | 回答为“否” |
 | --- | --- | --- | --- |
@@ -61,11 +61,11 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [FDE 是什么：前线部署工程师的工作边界](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-what-is-fde.md)：FDE 的定义与部署差距。
-- [FDE 与相邻角色的职责边界](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-roles-boundary.md)：确定 FDE 介入后各角色的分工。
-- [AI 项目启动前的现状评估清单](../../FDE企业AI落地与交付/需求发现与场景定义/fde-readiness-assessment.md)：启动前确认数据、权限与决策人的检查项。
-- [什么时候不应该使用生成式 AI、RAG 或 Agent](../../FDE企业AI落地与交付/需求发现与场景定义/fde-when-not-ai.md)：场景本身不适合 AI 的判断条件。
-- [PoC 的范围控制与时间盒](../../FDE企业AI落地与交付/方案验证与价值评估/fde-poc-scope-timebox.md)：控制投入周期的方法。
+- [FDE 是什么：前线部署工程师的工作边界](https://docs.lunalight.top/article/fde-what-is-fde)：FDE 的定义与部署差距。
+- [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)：确定 FDE 介入后各角色的分工。
+- [AI 项目启动前的现状评估清单](https://docs.lunalight.top/article/fde-readiness-assessment)：启动前确认数据、权限与决策人的检查项。
+- [什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)：场景本身不适合 AI 的判断条件。
+- [PoC 的范围控制与时间盒](https://docs.lunalight.top/article/fde-poc-scope-timebox)：控制投入周期的方法。
 
 ## 参考来源
 

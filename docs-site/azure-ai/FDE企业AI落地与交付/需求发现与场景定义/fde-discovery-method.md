@@ -37,7 +37,7 @@ read_scope: 仅元数据
 | 约束 | 时限、合规、数据驻留、审计、语言、复核要求 | 每条约束都能被检查 | 只写“要安全” |
 | 结果 | 成功时哪个指标发生什么变化，由谁测量 | 有基线值，或有取得基线值的方法 | 只写“满意度提高” |
 
-3. **写场景定义。** 把六要素合并为固定格式的场景定义，作为后续评分与 PoC 的输入。模板见[发现阶段模板包](../../FDE企业AI落地与交付/交付模板与工具箱/fde-template-discovery.md)。
+3. **写场景定义。** 把六要素合并为固定格式的场景定义，作为后续评分与 PoC 的输入。模板见[发现阶段模板包](https://docs.lunalight.top/article/fde-template-discovery)。
 
 | 字段 | 内容要求 |
 | --- | --- |
@@ -52,7 +52,7 @@ read_scope: 仅元数据
 
 4. **业务负责人确认。** 业务负责人以书面方式确认场景定义，邮件或工单均可。确认的内容是流程事实、任务边界和成功定义。确认后的版本作为基线，之后的变化走变更流程。
 
-5. **进入场景评分。** 将确认后的场景定义交给六维评分，决定进入 PoC、先补数据、暂缓或改用其他方案。评分前用[什么时候不应该使用生成式 AI、RAG 或 Agent](fde-when-not-ai.md)的判断条件先过一遍，再进入[场景筛选与评分](fde-use-case-scoring.md)。
+5. **进入场景评分。** 将确认后的场景定义交给六维评分，决定进入 PoC、先补数据、暂缓或改用其他方案。评分前用[什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)的判断条件先过一遍，再进入[场景筛选与评分](https://docs.lunalight.top/article/fde-use-case-scoring)。
 
 ## 验证
 
@@ -88,16 +88,16 @@ read_scope: 仅元数据
 
 - 六要素与“先看流程、再谈 AI”的顺序是本栏目采用的工作方法，不是行业标准。
 - 观察时长与访谈人数取决于客户的组织规模与流程复杂度，这里不给固定数字。
-- 这里不讨论具体 Azure 产品的功能与配置。涉及服务选型时，以官方页面为准，参见[选择适合的 Azure AI 能力](../../开始/选择适合的%20Azure%20AI%20能力/choose-azure-ai-service.md)。
+- 这里不讨论具体 Azure 产品的功能与配置。涉及服务选型时，以官方页面为准，参见[选择适合的 Azure AI 能力](https://docs.lunalight.top/article/choose-azure-ai-service)。
 
 ## 相关页面
 
-- [选择适合的 Azure AI 能力](../../开始/选择适合的%20Azure%20AI%20能力/choose-azure-ai-service.md)：场景定义之后，判断需求落在哪类能力上。
-- [企业知识问答场景](../../场景与案例/企业知识问答/scenario-enterprise-knowledge-assistant.md)：同类场景的已有写法，可对照六要素填写。
-- [企业参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md)：场景确定后进入架构评审时使用。
-- [场景筛选与评分](fde-use-case-scoring.md)：本栏目的后续步骤。
-- [什么时候不应该使用生成式 AI、RAG 或 Agent](fde-when-not-ai.md)：本栏目的后续步骤。
-- [AI 项目启动前的现状评估清单](fde-readiness-assessment.md)：本栏目的后续步骤。
+- [选择适合的 Azure AI 能力](https://docs.lunalight.top/article/choose-azure-ai-service)：场景定义之后，判断需求落在哪类能力上。
+- [企业知识问答场景](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)：同类场景的已有写法，可对照六要素填写。
+- [企业参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)：场景确定后进入架构评审时使用。
+- [场景筛选与评分](https://docs.lunalight.top/article/fde-use-case-scoring)：本栏目的后续步骤。
+- [什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)：本栏目的后续步骤。
+- [AI 项目启动前的现状评估清单](https://docs.lunalight.top/article/fde-readiness-assessment)：本栏目的后续步骤。
 
 ## 参考来源
 

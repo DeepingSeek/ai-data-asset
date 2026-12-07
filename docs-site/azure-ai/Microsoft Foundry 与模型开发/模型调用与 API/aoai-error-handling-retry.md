@@ -115,13 +115,13 @@ if __name__ == "__main__":
 
 本表列出 HTTP 状态码与 SDK 异常的对应关系；Azure 特有的错误体代码不在表中。
 
-![图：请求失败后的处理路径，区分可重试错误与直接抛出的错误（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-error-handling-retry-01.png)
+![图：请求失败后的处理路径，区分可重试错误与直接抛出的错误](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-error-handling-retry-01.png)
 
 ## 排错
 
 | 现象 | 可能原因 | 处理 |
 | --- | --- | --- |
-| 429，消息为 "Rate limit is exceeded" 类 | 请求超出部署的 TPM 或 RPM | 退避重试。在 [配额与速率限制](../模型选择与部署/aoai-quotas-rate-limits.md) 中检查部署的 TPM 分配。 |
+| 429，消息为 "Rate limit is exceeded" 类 | 请求超出部署的 TPM 或 RPM | 退避重试。在 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) 中检查部署的 TPM 分配。 |
 | 429，消息为 "System is experiencing high demand" 类 | 后端容量紧张，通常是暂时的 | 按 `retry-after-ms` 的时长等待后重试。持续出现时，评估预留部署类型。 |
 | 429，响应头 `x-ratelimit-limit-tokens` 低于部署配置的 TPM | 标准部署的限额被系统临时下调 | 退避重试。官方页面说明这种调整通常在几小时内恢复。 |
 | 重试次数用完后仍是 429 | 重试间隔过短。失败的请求也计入速率限制 | 增大 `BASE_DELAY_SECONDS`，或降低并发。 |
@@ -136,7 +136,7 @@ if __name__ == "__main__":
 - 具体异常类以所用 SDK 版本为准。`openai.RateLimitError`、`openai.APITimeoutError` 与 `openai.APIConnectionError` 的名称来自官方 SDK 文档。
 - 示例采用 Azure OpenAI v1 API。长时间运行的应用可使用 Entra ID token provider，SDK 会自动获取和刷新令牌。
 - 退避参数（基础时长、上限、尝试次数）是示例取值，不是官方推荐值。
-- 速率限制规则、等级和配额数值见 [配额与速率限制](../模型选择与部署/aoai-quotas-rate-limits.md)，并以官方页面为准。
+- 速率限制规则、等级和配额数值见 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)，并以官方页面为准。
 
 ## 参考来源
 

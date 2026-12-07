@@ -56,9 +56,9 @@ read_scope: 正文已读
 | 需求 | 更合适的方向 |
 | --- | --- |
 | 图片标签、描述、物体识别 | 评估 Foundry 多模态模型或 Content Understanding；既有 Image Analysis 应规划迁移 |
-| 图片或文档中的 OCR 文字 | [文档智能](../文档与内容理解/document-intelligence-overview.md) |
-| 图片内容审核 | 按审核需求评估[内容安全](../../评测与运行治理/安全与护栏/内容安全/content-safety-overview.md)；迁移指南未明确指定审核替代服务 |
-| 结构化提取票据、表单 | [文档智能](../文档与内容理解/document-intelligence-overview.md) |
+| 图片或文档中的 OCR 文字 | [文档智能](https://docs.lunalight.top/article/document-intelligence-overview) |
+| 图片内容审核 | 按审核需求评估[内容安全](https://docs.lunalight.top/article/content-safety-overview)；迁移指南未明确指定审核替代服务 |
+| 结构化提取票据、表单 | [文档智能](https://docs.lunalight.top/article/document-intelligence-overview) |
 
 ### 成人内容口径
 

@@ -25,11 +25,11 @@ FDE 指进入客户现场、把模型能力变成客户可以稳定依赖的业�
 
 两者之间的距离就是部署差距。FDE 的工作是测量这段距离，再用客户能接受的方式缩小它：补数据、补权限、补评测、补流程，或者收缩范围。
 
-![图：演示与企业场景之间的部署差距，以及 FDE 测量并缩小这段距离的方式（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-what-is-fde-01.png)
+![图：演示与企业场景之间的部署差距，以及 FDE 测量并缩小这段距离的方式](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-what-is-fde-01.png)
 
 ## 适用与不适用
 
-FDE 模式适用于客户侧的数据、权限和系统决定结果的场景，不适用于标准配置就能完成的需求。完整判断条件见 [什么时候适合 FDE 模式，什么时候不适合](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-when-to-use.md)。
+FDE 模式适用于客户侧的数据、权限和系统决定结果的场景，不适用于标准配置就能完成的需求。完整判断条件见 [什么时候适合 FDE 模式，什么时候不适合](https://docs.lunalight.top/article/fde-when-to-use)。
 
 | 情形 | 判断 | 更合适的交付方式 |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ FDE 投入的是现场时间。它能在一个客户身上把部署差距压到�
 | 设计已定稿，剩下的是按方案部署、移交与运维 | 实施工程师 | FDE 参与 Go/No-Go 评审与移交 |
 | 同类需求反复出现，做法已经稳定 | 产品或平台团队 | FDE 转为提供案例、评测集和回流材料 |
 
-角色之间的分工见 [FDE 与相邻角色的职责边界](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-roles-boundary.md)。
+角色之间的分工见 [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)。
 
 ## 限制
 
@@ -66,10 +66,10 @@ FDE 投入的是现场时间。它能在一个客户身上把部署差距压到�
 
 ## 相关页面
 
-- [什么时候适合 FDE 模式，什么时候不适合](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-when-to-use.md)：适用与不适用条件的完整判断。
-- [FDE 与相邻角色的职责边界](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-roles-boundary.md)：各角色在六个阶段中的分工与交接物。
-- [需求发现方法](../../FDE企业AI落地与交付/需求发现与场景定义/fde-discovery-method.md)：从模糊需求到可交付场景的发现过程。
-- [Demo、PoC、Pilot 与 Production](../../FDE企业AI落地与交付/方案验证与价值评估/fde-demo-poc-pilot-production.md)：四个阶段的目标与退出条件。
+- [什么时候适合 FDE 模式，什么时候不适合](https://docs.lunalight.top/article/fde-when-to-use)：适用与不适用条件的完整判断。
+- [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)：各角色在六个阶段中的分工与交接物。
+- [需求发现方法](https://docs.lunalight.top/article/fde-discovery-method)：从模糊需求到可交付场景的发现过程。
+- [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)：四个阶段的目标与退出条件。
 
 ## 参考来源
 

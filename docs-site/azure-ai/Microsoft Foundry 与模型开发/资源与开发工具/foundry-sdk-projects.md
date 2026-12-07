@@ -81,7 +81,7 @@ read_scope: 正文已读
 | 工具 | 适用场景 | 与 SDK 的关系 |
 | --- | --- | --- |
 | Foundry 门户 | 可视化创建 agent，运行评测并查看结果 | 同一项目资源的图形入口 |
-| [VS Code 扩展](foundry-vscode-extension.md) | 在编辑器中浏览资源、调试和部署 | 扩展的操作最终落到 SDK 或门户能力 |
+| [VS Code 扩展](https://docs.lunalight.top/article/foundry-vscode-extension) | 在编辑器中浏览资源、调试和部署 | 扩展的操作最终落到 SDK 或门户能力 |
 | Microsoft Agent Framework | 代码优先的多 agent 编排 | foundry 包依赖 Foundry SDK |
 
 ## 限制

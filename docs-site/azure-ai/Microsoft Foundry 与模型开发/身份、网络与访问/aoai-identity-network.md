@@ -21,7 +21,7 @@ read_scope: 正文已读
 
 未升级到 Foundry 的 Azure OpenAI 资源要用 Microsoft Entra ID 调用推理，需要先生成自定义子域名，再把推理角色分配给调用方。密钥认证可以在确认所有调用方都改用 Entra ID 后关闭。
 
-网络上，把资源的默认操作设为 Deny 并添加允许的网络，可以限制公共访问。启用专用终结点后，客户端改用自定义子域名访问。这里只写 Azure OpenAI 资源特有的步骤与差异。项目、智能体的角色矩阵见 [身份与 RBAC](foundry-identity-rbac.md)，Foundry 资源的专用终结点见 [网络隔离](foundry-network-isolation.md)。
+网络上，把资源的默认操作设为 Deny 并添加允许的网络，可以限制公共访问。启用专用终结点后，客户端改用自定义子域名访问。这里只写 Azure OpenAI 资源特有的步骤与差异。项目、智能体的角色矩阵见 [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)，Foundry 资源的专用终结点见 [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)。
 
 ## 前提
 
@@ -31,7 +31,7 @@ read_scope: 正文已读
 | 分配角色的权限 | Owner、User Access Administrator 等可以分配角色的角色 |
 | 网络 | 使用专用终结点时，需要虚拟网络和子网 |
 
-升级步骤见 [从 Azure OpenAI 资源升级到 Foundry](../资源与开发工具/aoai-upgrade-to-foundry.md)。升级后的差异见下文。
+升级步骤见 [从 Azure OpenAI 资源升级到 Foundry](https://docs.lunalight.top/article/aoai-upgrade-to-foundry)。升级后的差异见下文。
 
 ## 步骤（身份）
 

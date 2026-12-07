@@ -17,7 +17,7 @@ read_scope: 仅元数据
 
 # Agent 上线前的工具权限、人工确认与审计评审
 
-这份清单用于 Agent 版本进入上线评审前的专项检查，覆盖工具权限、写入类动作的人工确认、审计记录，以及超时与注入场景的处理。每一项都需要书面证据，口头说明按未通过处理。结论作为 [上线评审与 Go/No-Go](fde-go-live-review.md) 的输入。机制的说明见相关页面，这里只列评审项。
+这份清单用于 Agent 版本进入上线评审前的专项检查，覆盖工具权限、写入类动作的人工确认、审计记录，以及超时与注入场景的处理。每一项都需要书面证据，口头说明按未通过处理。结论作为 [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review) 的输入。机制的说明见相关页面，这里只列评审项。
 
 ## 前提
 
@@ -111,13 +111,13 @@ T1、T3、C1、C3、A1、R1 与 R4 为必须项，未通过时不进入上线结
 
 ## 相关页面
 
-- [上线评审与 Go/No-Go](fde-go-live-review.md)：五道门禁的顺序，以及有条件上线的规则。
-- [企业 AI 应用生产就绪检查清单](fde-production-readiness-checklist.md)：身份、最小权限、内容安全与回滚等通用条目。
-- [工具滥用防护](../../智能体工程/可靠性与安全边界/security-tool-abuse-protection.md)：工具盘点、最小权限、人工确认与撤回的机制。
-- [智能体运行的可靠性](../../智能体工程/可靠性与安全边界/agents-reliability-runbook.md)：超时、重试、幂等与迭代上限的机制。
-- [Prompt Injection 与防护](../../智能体工程/可靠性与安全边界/security-prompt-injection.md)：间接注入的来源与分层防护。
-- [上线门禁与回归](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)：回归评测与人工复核的通过标准。
-- [Foundry 护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)：护栏配置的入口。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：五道门禁的顺序，以及有条件上线的规则。
+- [企业 AI 应用生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)：身份、最小权限、内容安全与回滚等通用条目。
+- [工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)：工具盘点、最小权限、人工确认与撤回的机制。
+- [智能体运行的可靠性](https://docs.lunalight.top/article/agents-reliability-runbook)：超时、重试、幂等与迭代上限的机制。
+- [Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)：间接注入的来源与分层防护。
+- [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)：回归评测与人工复核的通过标准。
+- [Foundry 护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)：护栏配置的入口。
 
 ## 参考来源
 

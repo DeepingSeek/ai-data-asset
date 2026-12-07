@@ -27,9 +27,9 @@ volatility: high
 
 ## 边界
 
-运行时的检测与拦截见 [内容安全概览](../内容安全/content-safety-overview.md) 与 [护栏策略](foundry-guardrail-policy.md)，本页只讨论原则、责任与复审。
+运行时的检测与拦截见 [内容安全概览](https://docs.lunalight.top/article/content-safety-overview) 与 [护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)，本页只讨论原则、责任与复审。
 
-![图：负责任 AI 治理的三层分工，包括原则与责任、应用侧流程、运行时护栏，误拦样本回流样本集（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/responsible-ai-governance-01.png)
+![图：负责任 AI 治理的三层分工，包括原则与责任、应用侧流程、运行时护栏，误拦样本回流样本集](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/responsible-ai-governance-01.png)
 
 ## 数据流
 
@@ -76,8 +76,8 @@ volatility: high
 
 ## 相关页面
 
-- 风险清单与 Azure 控制映射：[OWASP LLM Top 10 对照](security-owasp-llm-top10.md)
-- 治理与运维基线：[安全基线](arch-security-baseline.md)
+- 风险清单与 Azure 控制映射：[OWASP LLM Top 10 对照](https://docs.lunalight.top/article/security-owasp-llm-top10)
+- 治理与运维基线：[安全基线](https://docs.lunalight.top/article/arch-security-baseline)
 
 ## 限制
 

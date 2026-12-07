@@ -54,7 +54,7 @@ sources:
 
 以下脚本按 (a) 到 (f) 的顺序组织。每段代码都依赖前面的公共初始化。运行前安装依赖：`pip install azure-search-documents azure-identity openai`。
 
-![图：最小 RAG 示例的写入索引与查询回答两段流程，标出搜索索引、嵌入部署与对话部署三个组件（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/rag-minimal-end-to-end-01.png)
+![图：最小 RAG 示例的写入索引与查询回答两段流程，标出搜索索引、嵌入部署与对话部署三个组件](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/rag-minimal-end-to-end-01.png)
 
 ### 公共初始化
 
@@ -222,19 +222,19 @@ if __name__ == "__main__":
 
 ## 限制
 
-- 示例不做权限过滤。按用户或组限制可见内容的做法见[安全过滤](../Azure%20AI%20Search/权限与网络/search-security-filter.md)。
+- 示例不做权限过滤。按用户或组限制可见内容的做法见[安全过滤](https://docs.lunalight.top/article/search-security-filter)。
 - 示例不做增量更新。文档变更后的重新切分、重新向量化与删除，本页不处理。
 - 示例不做生产级错误处理，没有重试、限流退避和日志。
-- 切分只按字符数进行，不考虑段落与标题。切分策略的比较见[分块与向量化](../数据准备/rag-chunking-vectorization.md)。
+- 切分只按字符数进行，不考虑段落与标题。切分策略的比较见[分块与向量化](https://docs.lunalight.top/article/rag-chunking-vectorization)。
 - 语义排序的启用条件与配置方式，以[语义排序快速开始](https://learn.microsoft.com/en-us/azure/search/search-get-started-semantic)为准。
 
 ## 相关页面
 
-- [分块与向量化](../数据准备/rag-chunking-vectorization.md)
-- [语义排序](../Azure%20AI%20Search/检索与排序/search-semantic-ranker.md)
-- [检索类型](../Azure%20AI%20Search/检索与排序/search-retrieval-types.md)
-- [RAG 评测指标](../检索质量优化/rag-evaluation-metrics.md)
-- [RAG 参考架构](../RAG%20架构/rag-reference-architecture.md)
+- [分块与向量化](https://docs.lunalight.top/article/rag-chunking-vectorization)
+- [语义排序](https://docs.lunalight.top/article/search-semantic-ranker)
+- [检索类型](https://docs.lunalight.top/article/search-retrieval-types)
+- [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)
+- [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)
 
 ## 参考来源
 

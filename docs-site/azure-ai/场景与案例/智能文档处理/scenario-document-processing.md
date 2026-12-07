@@ -51,7 +51,7 @@ read_scope: 正文已读（架构参考页、内容理解计费说明与概述�
 不适用于：
 
 - 标准单据且版式稳定，预置模型已覆盖所需字段。直接使用预置模型，见“关键决策与权衡”。
-- 只需要回答开放问题，不需要结构化字段。这类需求见[企业知识助手](../企业知识问答/scenario-enterprise-knowledge-assistant.md)。
+- 只需要回答开放问题，不需要结构化字段。这类需求见[企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)。
 - 要求全部自动入库，不接受人工复核。本流水线依赖复核处理低置信结果。
 
 ## 数据流
@@ -86,7 +86,7 @@ read_scope: 正文已读（架构参考页、内容理解计费说明与概述�
 - 质检员：从自动入库的结果中抽样审计。质检员不复核自己修正过的结果。
 - 场景负责人：定义阈值、抽检比例与验收上限，处理复核积压，并批准 schema 变更。
 
-![置信度分流与复核回流：达到阈值的结果自动入库并抽检，未达到的进入复核队列，修正结果回流到阈值校准（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-document-processing-01.png)
+![置信度分流与复核回流：达到阈值的结果自动入库并抽检，未达到的进入复核队列，修正结果回流到阈值校准](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-document-processing-01.png)
 
 抽检比例的确定方法：
 
@@ -125,7 +125,7 @@ read_scope: 正文已读（架构参考页、内容理解计费说明与概述�
 - 扫描页版面分析占 28.1%（480.00 美元）。扫描页比例每增加 10 个百分点（即 24,000 页），该项约增加 120 美元。
 - 把每页输入 token 从 5,000 降至 3,000（只送入与 schema 字段相关的文本，并用样本验证字段准确率），模型输入费用由 900.00 美元降至 540.00 美元（240,000 × 3,000 ÷ 1,000,000 × 0.75），月合计降至约 1,350 美元，减少约 21%。
 
-![文档处理的成本结构与驱动变量：五类成本项、驱动变量与月用量费用公式（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-document-processing-02.png)
+![文档处理的成本结构与驱动变量：五类成本项、驱动变量与月用量费用公式](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-document-processing-02.png)
 
 ## 失败模式与验收
 
@@ -151,12 +151,12 @@ read_scope: 正文已读（架构参考页、内容理解计费说明与概述�
 
 ## 相关页面
 
-- [文档智能概览](../../专用%20AI%20服务/文档与内容理解/document-intelligence-overview.md)：预置模型的适用单据与输入限制。
-- [内容理解概览](../../专用%20AI%20服务/文档与内容理解/content-understanding-overview.md)：分析器、置信度与来源定位。
-- [文档智能快速开始](../../专用%20AI%20服务/文档与内容理解/document-intelligence-quickstart.md)：预置发票模型的调用示例。
-- [内容理解快速开始](../../专用%20AI%20服务/文档与内容理解/content-understanding-quickstart.md)：用 REST 接口调用预置分析器。
-- [成本估算方法](../../架构与选型/成本与容量/cost-estimation-method.md)：成本模型的建立步骤与对账方法。
-- [Forgebook 配方集](../../MVP%20实验室与资源/示例仓库/samples-forgebook.md)：多模态配方，包含基于置信度的人工复核。
+- [文档智能概览](https://docs.lunalight.top/article/document-intelligence-overview)：预置模型的适用单据与输入限制。
+- [内容理解概览](https://docs.lunalight.top/article/content-understanding-overview)：分析器、置信度与来源定位。
+- [文档智能快速开始](https://docs.lunalight.top/article/document-intelligence-quickstart)：预置发票模型的调用示例。
+- [内容理解快速开始](https://docs.lunalight.top/article/content-understanding-quickstart)：用 REST 接口调用预置分析器。
+- [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：成本模型的建立步骤与对账方法。
+- [Forgebook 配方集](https://docs.lunalight.top/article/samples-forgebook)：多模态配方，包含基于置信度的人工复核。
 
 ## 参考来源
 

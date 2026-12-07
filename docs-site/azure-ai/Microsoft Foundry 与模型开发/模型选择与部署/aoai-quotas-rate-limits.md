@@ -78,17 +78,17 @@ Usage Tier 只适用于 Standard、Data Zone Standard 和 Global Standard 部署
 按顺序处理：
 
 1. 确认是限流问题。即使用量指标低于配额，也可能收到 429。原因见官方页面的说明。
-2. 在客户端加入重试与指数退避，避免突发流量一次打满配额。示例见 [处理错误与重试](../模型调用与%20API/aoai-error-handling-retry.md)。
+2. 在客户端加入重试与指数退避，避免突发流量一次打满配额。示例见 [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry)。
 3. 在 Azure 门户查看用量指标，判断是否接近当前等级的上限，据此调整负载或部署方式。
 4. 持续超限时，申请增加配额（Tier 0 订阅不能申请），或评估预留（Provisioned）类型。预留类型按 PTU 容量计算，不受用量等级约束。
 
-部署类型与配额池的关系见 [如何选择部署方式](foundry-choose-deployment.md)。
+部署类型与配额池的关系见 [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)。
 
 ## 限制
 
 - 配额数值、等级阈值与申请条件，以官方页面为准。
 - 有配额不代表容量可用。PTU 部署可能因容量不足而失败。
-- 同一模型在不同区域的配额分配规则因部署类型而异。区域与可用性见 [部署类型与区域范围](foundry-deployment-types.md)。
+- 同一模型在不同区域的配额分配规则因部署类型而异。区域与可用性见 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。
 
 ## 参考来源
 

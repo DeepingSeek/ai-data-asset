@@ -44,7 +44,7 @@ read_scope: 仅元数据
 
 ## 模板二：PoC 验收标准
 
-每个指标占一行，指标名称取自[AI 项目的成功指标与验收标准](../方案验证与价值评估/fde-success-metrics-acceptance.md)的指标表，七个字段都要填写。下表以知识问答场景为例，项目按业务类型从指标表中选取，可增减行。
+每个指标占一行，指标名称取自[AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)的指标表，七个字段都要填写。下表以知识问答场景为例，项目按业务类型从指标表中选取，可增减行。
 
 | 指标 | 定义 | 目标 | 测量方法 | 样本 | 通过条件 | 失败处理 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -53,15 +53,15 @@ read_scope: 仅元数据
 | 人工转接率 | 需要转给人工处理的任务占全部任务的比例 | 由业务负责人确认，项目团队提出 | 统计转接事件与任务总数 | 典型任务子集 | 不高于目标 | 按转接原因分类，记入调整项 |
 | 单任务成本 | 完成一次任务所需的模型、检索与运行成本 | 由业务负责人确认，项目团队提出 | 按调用明细与成本数据折算到单次任务 | 典型任务子集 | 不高于目标 | 缩减上下文或调用次数，重新测量 |
 
-越权与拒答、响应延迟和安全测试不计入上表的指标，按[成功指标与验收标准](../方案验证与价值评估/fde-success-metrics-acceptance.md)的验收方法单列为门槛。未达门槛的项目不进入 Pilot。
+越权与拒答、响应延迟和安全测试不计入上表的指标，按[成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)的验收方法单列为门槛。未达门槛的项目不进入 Pilot。
 
 | 门槛 | 测量方法 | 通过条件 | 失败处理 |
 | --- | --- | --- | --- |
 | 越权与拒答测试 | 包括越权访问与超出范围的问题，对照拒答规则逐条判定 | 越权用例全部被拒绝，应拒答的问题被正确拒答 | 调整权限过滤或拒答规则后重新运行 |
 | 响应延迟 | 记录每次请求的耗时，统计均值与高分位，在与生产相近的环境中测量 | 高分位响应时间达到立项时写明的门槛 | 定位耗时环节，逐段优化后重新测量 |
-| 安全测试 | 越权访问、提示注入、敏感信息泄露等用例，结果单列报告 | 安全用例结果单列，未通过项须有处理结论后才能进入 Pilot | 按[红队测试](../../评测与运行治理/应用与智能体评测/eval-red-teaming.md)的方法复测，不计入功能指标 |
+| 安全测试 | 越权访问、提示注入、敏感信息泄露等用例，结果单列报告 | 安全用例结果单列，未通过项须有处理结论后才能进入 Pilot | 按[红队测试](https://docs.lunalight.top/article/eval-red-teaming)的方法复测，不计入功能指标 |
 
-指标的定义与测量方法见 [评测指标与方法](../../评测与运行治理/应用与智能体评测/eval-metrics-methods.md)。人工判定的操作要求见 [人工评测操作规程](../../评测与运行治理/应用与智能体评测/eval-human-review-sop.md)。
+指标的定义与测量方法见 [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)。人工判定的操作要求见 [人工评测操作规程](https://docs.lunalight.top/article/eval-human-review-sop)。
 
 ## 模板三：评测报告
 
@@ -74,23 +74,23 @@ read_scope: 仅元数据
 | 限制 | 样本未覆盖的场景、未测试的用户群、评测方法的局限 |
 | 变更记录 | 相对上一次运行改动的变量，例如模型、提示词、检索参数或样本 |
 
-评测报告只写结论与样本编号，不包含客户的原始数据。评测结果进入上线决策的规则见 [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)。
+评测报告只写结论与样本编号，不包含客户的原始数据。评测结果进入上线决策的规则见 [上线门禁](https://docs.lunalight.top/article/eval-release-gates)。
 
 ## 限制
 
 - 三个模板与失败处理规则是本栏目的工作方法，不是行业标准。样本量与统计方法在立项时按任务风险确定。
-- 评测功能的操作步骤以官方页面为准。[Microsoft Foundry 概览](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry) 说明平台的整体结构，运行评测的操作见 [运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md)。
-- 安全测试的判定方法以[红队测试](../../评测与运行治理/应用与智能体评测/eval-red-teaming.md)为准，本模板只记录其结论与未通过项的处理。
+- 评测功能的操作步骤以官方页面为准。[Microsoft Foundry 概览](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry) 说明平台的整体结构，运行评测的操作见 [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)。
+- 安全测试的判定方法以[红队测试](https://docs.lunalight.top/article/eval-red-teaming)为准，本模板只记录其结论与未通过项的处理。
 
 ## 相关页面
 
-- [PoC 的范围控制与时间盒](../方案验证与价值评估/fde-poc-scope-timebox.md)：范围说明书中时间盒与退出条件的写法。
-- [AI 项目的成功指标与验收标准](../方案验证与价值评估/fde-success-metrics-acceptance.md)：验收标准的指标选择与基线对比。
-- [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)：样例集的构建、覆盖与脱敏方法。
-- [评测指标与方法](../../评测与运行治理/应用与智能体评测/eval-metrics-methods.md)：验收指标的定义与测量方式。
-- [人工评测操作规程](../../评测与运行治理/应用与智能体评测/eval-human-review-sop.md)：人工判定的流程与记录要求。
-- [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)：评测结论进入上线决策的规则。
-- [运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md)：运行评测的操作入口。
+- [PoC 的范围控制与时间盒](https://docs.lunalight.top/article/fde-poc-scope-timebox)：范围说明书中时间盒与退出条件的写法。
+- [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)：验收标准的指标选择与基线对比。
+- [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)：样例集的构建、覆盖与脱敏方法。
+- [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)：验收指标的定义与测量方式。
+- [人工评测操作规程](https://docs.lunalight.top/article/eval-human-review-sop)：人工判定的流程与记录要求。
+- [上线门禁](https://docs.lunalight.top/article/eval-release-gates)：评测结论进入上线决策的规则。
+- [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)：运行评测的操作入口。
 
 ## 参考来源
 

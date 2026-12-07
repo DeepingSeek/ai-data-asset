@@ -64,11 +64,11 @@ read_scope: 正文已读
 
 ## 站内对照
 
-- RAG 样例：[RAG 参考架构](../../RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md)、[全文、向量与混合检索](../../RAG%20与知识工程/Azure%20AI%20Search/检索与排序/search-retrieval-types.md)、[RAG 评测指标](../../RAG%20与知识工程/检索质量优化/rag-evaluation-metrics.md)。
-- 智能体样例：[工具调用与结构化输出](../../智能体工程/工具调用与结构化输出/agents-tool-calling.md)、[单 Agent 与多 Agent 选型](../../智能体工程/编排与多智能体/agents-single-vs-multi.md)、[Foundry 智能体教程](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-prompt-agent-tutorial.md)、[部署 hosted agent（azd）](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-hosted-agent-azd.md)。
-- 评测、SDK 与模型调用：[评测指标与方法](../../评测与运行治理/应用与智能体评测/eval-metrics-methods.md)、[运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md)、[SDK 与项目](../../Microsoft%20Foundry%20与模型开发/资源与开发工具/foundry-sdk-projects.md)、[第一次调用模型与创建 agent](../../开始/开发者入门路线/first-model-and-agent.md)。
-- 安全与红队：[Prompt Injection 与防护](../../智能体工程/可靠性与安全边界/security-prompt-injection.md)、[工具滥用防护](../../智能体工程/可靠性与安全边界/security-tool-abuse-protection.md)。
-- 单任务 notebook 配方见 [Forgebook 配方集](samples-forgebook.md)。
+- RAG 样例：[RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)、[全文、向量与混合检索](https://docs.lunalight.top/article/search-retrieval-types)、[RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)。
+- 智能体样例：[工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)、[单 Agent 与多 Agent 选型](https://docs.lunalight.top/article/agents-single-vs-multi)、[Foundry 智能体教程](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)、[部署 hosted agent（azd）](https://docs.lunalight.top/article/foundry-hosted-agent-azd)。
+- 评测、SDK 与模型调用：[评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)、[运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)、[SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects)、[第一次调用模型与创建 agent](https://docs.lunalight.top/article/first-model-and-agent)。
+- 安全与红队：[Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)、[工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)。
+- 单任务 notebook 配方见 [Forgebook 配方集](https://docs.lunalight.top/article/samples-forgebook)。
 
 ## 限制
 

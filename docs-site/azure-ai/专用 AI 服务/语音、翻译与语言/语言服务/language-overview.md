@@ -16,7 +16,7 @@ read_scope: 正文已读
 
 # 语言服务概览
 
-要从文本中识别个人信息、判断语言或抽取实体，选择语言服务中对应的功能。音频转写与音频语言识别使用[语音服务](../语音服务/speech-overview.md)。
+要从文本中识别个人信息、判断语言或抽取实体，选择语言服务中对应的功能。音频转写与音频语言识别使用[语音服务](https://docs.lunalight.top/article/speech-overview)。
 
 ## 适用与不适用
 
@@ -27,8 +27,8 @@ read_scope: 正文已读
 
 不适用：
 
-- 输入是音频。语音转写与音频语言识别见[语音服务概览](../语音服务/speech-overview.md)。
-- 需要翻译文本或文档。见[翻译服务概览](../翻译服务/translator-overview.md)。
+- 输入是音频。语音转写与音频语言识别见[语音服务概览](https://docs.lunalight.top/article/speech-overview)。
+- 需要翻译文本或文档。见[翻译服务概览](https://docs.lunalight.top/article/translator-overview)。
 
 ## 权衡
 
@@ -53,7 +53,7 @@ read_scope: 正文已读
 
 ![来源：What is Azure Language in Foundry Tools](https://learn.microsoft.com/en-us/azure/ai-services/language-service/media/overview/text-pii.png)
 
-![图：语音转写的对话文本先经 PII 检测与脱敏，脱敏后再送入语言模型（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/language-overview-01.png)
+![图：语音转写的对话文本先经 PII 检测与脱敏，脱敏后再送入语言模型](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/language-overview-01.png)
 
 ## 边界：语言检测与语音语言识别
 
@@ -63,9 +63,9 @@ read_scope: 正文已读
 | --- | --- |
 | 分析文字的含义、实体、敏感信息 | Language |
 | 判断文本是哪种语言 | Language 的语言检测 |
-| 判断音频中说的是哪种语言 | Speech 的语言识别，见[语音服务概览](../语音服务/speech-overview.md) |
-| 翻译文本或文档 | Translator，见[翻译服务概览](../翻译服务/translator-overview.md) |
-| 处理音频、语音转写或语音合成 | Speech，见[语音服务概览](../语音服务/speech-overview.md) |
+| 判断音频中说的是哪种语言 | Speech 的语言识别，见[语音服务概览](https://docs.lunalight.top/article/speech-overview) |
+| 翻译文本或文档 | Translator，见[翻译服务概览](https://docs.lunalight.top/article/translator-overview) |
+| 处理音频、语音转写或语音合成 | Speech，见[语音服务概览](https://docs.lunalight.top/article/speech-overview) |
 
 ## 遗留能力与智能体工具
 
@@ -74,9 +74,9 @@ read_scope: 正文已读
 
 ## 参考实现入口
 
-- [语言服务快速开始](language-quickstart.md)：文本分析的上手步骤。
+- [语言服务快速开始](https://docs.lunalight.top/article/language-quickstart)：文本分析的上手步骤。
 - [对话 PII 脱敏操作指南](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/how-to/redact-conversation-pii)：对话文本的脱敏操作。
-- [客户服务通话的分析流水线](../../../场景与案例/客户服务分析/call-analysis-after-call.md)：转写、脱敏、模型分析的组合方式。
+- [客户服务通话的分析流水线](https://docs.lunalight.top/article/call-analysis-after-call)：转写、脱敏、模型分析的组合方式。
 
 ## 限制
 

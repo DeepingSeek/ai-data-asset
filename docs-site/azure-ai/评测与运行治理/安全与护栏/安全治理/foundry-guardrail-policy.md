@@ -54,7 +54,7 @@ volatility: high
 4. 把护栏分配给智能体。未分配自定义护栏的智能体继承底层模型部署的护栏；分配自定义护栏后，该护栏完全覆盖模型部署的护栏。
 5. 按“验证”一节测试。
 
-![图：智能体护栏的继承与覆盖分支，以及智能体可用的四个干预点（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-guardrail-policy-01.png)
+![图：智能体护栏的继承与覆盖分支，以及智能体可用的四个干预点](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-guardrail-policy-01.png)
 
 ## 验证
 
@@ -104,7 +104,7 @@ volatility: high
 
 ### 阻止级别与 Off 的审批
 
-内容危害类控制项的阻止级别为 Off、Low、Medium 或 High。各级别的拦截范围见 [阻止级别配置](../内容安全/content-safety-block-levels.md)。
+内容危害类控制项的阻止级别为 Off、Low、Medium 或 High。各级别的拦截范围见 [阻止级别配置](https://docs.lunalight.top/article/content-safety-block-levels)。
 
 内容危害类控制项在输出侧设为 Off，需要先获批：
 
@@ -121,7 +121,7 @@ volatility: high
 | --- | --- | --- | --- |
 | 干预点 | 控制项 | 用户输入、输出、工具调用、工具响应 | 工具调用与工具响应只适用于智能体 |
 | 动作 | 控制项 | Annotate、Annotate and block | Annotate 只返回检测结果、不过滤内容，只适用于模型；智能体只支持 Annotate and block |
-| 阻止级别 | 内容危害类风险 | Off、Low、Medium、High | 见 [阻止级别配置](../内容安全/content-safety-block-levels.md) |
+| 阻止级别 | 内容危害类风险 | Off、Low、Medium、High | 见 [阻止级别配置](https://docs.lunalight.top/article/content-safety-block-levels) |
 
 ## 默认值
 
@@ -136,10 +136,10 @@ volatility: high
 
 ## 相关页面
 
-- 内容安全能力与选型：[内容安全概览](../内容安全/content-safety-overview.md)
-- 同组治理页面：[负责任 AI 与内容安全治理](responsible-ai-governance.md)、[OWASP LLM Top 10 对照](security-owasp-llm-top10.md)、[安全基线](arch-security-baseline.md)
-- 提示注入的检测范围与边界：[Prompt Injection 与防护](../../../智能体工程/可靠性与安全边界/security-prompt-injection.md)
-- 工具盘点与最小权限：[工具滥用防护](../../../智能体工程/可靠性与安全边界/security-tool-abuse-protection.md)
+- 内容安全能力与选型：[内容安全概览](https://docs.lunalight.top/article/content-safety-overview)
+- 同组治理页面：[负责任 AI 与内容安全治理](https://docs.lunalight.top/article/responsible-ai-governance)、[OWASP LLM Top 10 对照](https://docs.lunalight.top/article/security-owasp-llm-top10)、[安全基线](https://docs.lunalight.top/article/arch-security-baseline)
+- 提示注入的检测范围与边界：[Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)
+- 工具盘点与最小权限：[工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)
 
 ## 限制
 

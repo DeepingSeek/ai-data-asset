@@ -45,7 +45,7 @@ read_scope: 正文已读
 | 打分 | 为每个文档给出 @search.rerankerScore，分数越高越相关 |
 | 输出 | 按分数降序返回重排结果、captions 与 answers |
 
-![图：语义排序在排名靠前的初始结果上做二次排序，输出重排结果，不补回未召回的内容（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-semantic-ranker-01.png)
+![图：语义排序在排名靠前的初始结果上做二次排序，输出重排结果，不补回未召回的内容](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-semantic-ranker-01.png)
 
 超出上限的内容会被忽略，因此语义配置中应把最重要的字段排在前面。
 
@@ -73,7 +73,7 @@ read_scope: 正文已读
 
 1. 确认区域与计费。服务所在区域需支持语义排序，区域清单见[区域支持](https://learn.microsoft.com/en-us/azure/search/search-region-support)。计费方案默认为免费计划，超出免费额度后需切换到标准计划，操作见[启用或禁用语义排序计费](https://learn.microsoft.com/en-us/azure/search/semantic-how-to-enable-disable)。
 2. 选择语义字段。一个标题字段（短字符串）、若干内容字段（自然语言段落）、可选的关键词字段。字段必须是可搜索、可返回的字符串，并按优先级排列。
-3. 在索引中添加语义配置。索引定义中的 `semantic` 节，最小结构见[索引字段设计](../索引与数据摄取/search-index-fields.md)。语义配置可随时新增或修改，无需重建索引。
+3. 在索引中添加语义配置。索引定义中的 `semantic` 节，最小结构见[索引字段设计](https://docs.lunalight.top/article/search-index-fields)。语义配置可随时新增或修改，无需重建索引。
 4. 设置查询。将 `queryType` 设为 `semantic` 并指定语义配置名。`queryType=semantic` 需要非空的纯文本或混合查询，不支持空查询、纯向量查询、简单语法、Lucene 语法或覆盖相关性分数的显式排序。需要摘录时请求 captions，需要答案时请求 answers。
 5. 验证。用一组已知答案的问题检查结果顺序与 @search.rerankerScore 是否合理，并确认 captions 为原文句子。
 
@@ -82,8 +82,8 @@ read_scope: 正文已读
 | 现象 | 可能原因 | 处理 |
 | --- | --- | --- |
 | 搜索请求返回错误，语义排序未运行 | 查询为空、使用不兼容的语法，或添加了覆盖相关性分数的显式排序 | 提供非空自然语言查询，移除显式排序，并检查请求模式，见[语义查询请求](https://learn.microsoft.com/en-us/azure/search/semantic-how-to-query-request) |
-| 重排后结果几乎不变，或正确文档仍不在结果中 | 初始结果没有召回相关文档。语义排序只重排已有结果，不会补回语料中未召回的内容 | 先检查召回，见[全文、向量与混合检索](search-retrieval-types.md)，再评估重排 |
-| 标题或摘录为空 | 语义配置没有合适的标题字段或内容字段，或字段不可搜索、不可返回 | 补充字段并满足属性要求，见[索引字段设计](../索引与数据摄取/search-index-fields.md) |
+| 重排后结果几乎不变，或正确文档仍不在结果中 | 初始结果没有召回相关文档。语义排序只重排已有结果，不会补回语料中未召回的内容 | 先检查召回，见[全文、向量与混合检索](https://docs.lunalight.top/article/search-retrieval-types)，再评估重排 |
+| 标题或摘录为空 | 语义配置没有合适的标题字段或内容字段，或字段不可搜索、不可返回 | 补充字段并满足属性要求，见[索引字段设计](https://docs.lunalight.top/article/search-index-fields) |
 | 答案缺失 | 查询不是问句，或文档中没有答案式文本。语义排序不会生成答案 | 接受无答案结果，或改进内容的表述 |
 | 关键信息没有参与排序 | 长文本被截断，关键字段排在后面 | 按优先级调整字段顺序，把最能概括内容的字段放在前面 |
 | 语义查询的费用高于预期 | 自动化脚本批量发起语义查询；只有搜索字符串非空的查询才计费 | 监控用量，只对需要语义排序的查询设置 queryType 为语义 |

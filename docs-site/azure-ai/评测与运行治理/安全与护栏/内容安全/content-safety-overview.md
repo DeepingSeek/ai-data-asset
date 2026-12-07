@@ -25,16 +25,16 @@ Azure AI Content Safety 检测文本与图像中的有害内容，并检测用�
 
 - 每类检测分别做什么，输入和输出是什么？见“能力表”。
 - 模型或智能体在 Foundry 中如何统一拦截？见“选择路径”。
-- 每个类别的拦截强度如何设置？见 [阻止级别配置](content-safety-block-levels.md)。
+- 每个类别的拦截强度如何设置？见 [阻止级别配置](https://docs.lunalight.top/article/content-safety-block-levels)。
 
 ## 选择路径
 
 | 需求 | 选择 | 说明 |
 | --- | --- | --- |
-| 模型或智能体托管在 Foundry 中，需要调用时自动检测 | Foundry 护栏 | 护栏的配置与分配见 [护栏策略](../安全治理/foundry-guardrail-policy.md) |
+| 模型或智能体托管在 Foundry 中，需要调用时自动检测 | Foundry 护栏 | 护栏的配置与分配见 [护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy) |
 | 模型或智能体不在 Foundry 中，或需要在模型调用之外检测文本与图像 | 内容安全 API 与 Content Safety Studio | 按调用检测 |
-| 需要从文档或多模态内容中抽取结构化字段 | 内容理解 | 抽取并整理字段；护栏可能限制字段生成，见 [内容理解概览](../../../专用%20AI%20服务/文档与内容理解/content-understanding-overview.md) |
-| 需要判断回答是否基于材料，或评测整体质量 | 评测 | 有据性相关的评测方法见 [应用与智能体评测](../../应用与智能体评测/eval-metrics-methods.md) |
+| 需要从文档或多模态内容中抽取结构化字段 | 内容理解 | 抽取并整理字段；护栏可能限制字段生成，见 [内容理解概览](https://docs.lunalight.top/article/content-understanding-overview) |
+| 需要判断回答是否基于材料，或评测整体质量 | 评测 | 有据性相关的评测方法见 [应用与智能体评测](https://docs.lunalight.top/article/eval-metrics-methods) |
 
 ## 能力表
 
@@ -48,7 +48,7 @@ Azure AI Content Safety 检测文本与图像中的有害内容，并检测用�
 | 自定义检测 | Custom categories（standard） | 训练自定义类别，检测文本是否匹配 | 文本 | 是否匹配 |
 | 自定义检测 | Custom categories（rapid） | 快速定义新出现的有害内容模式 | 文本与图像 | 是否匹配 |
 
-文档攻击（间接攻击）可通过 [Prompt Shields API](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) 检测，也可在 Foundry 护栏中配置。API 返回检测结果，由应用决定如何处理；Foundry 的文档攻击检测默认关闭，配置方式见 [护栏策略](../安全治理/foundry-guardrail-policy.md)。
+文档攻击（间接攻击）可通过 [Prompt Shields API](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) 检测，也可在 Foundry 护栏中配置。API 返回检测结果，由应用决定如何处理；Foundry 的文档攻击检测默认关闭，配置方式见 [护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)。
 
 ## 管理工具
 
@@ -70,9 +70,9 @@ Azure AI Content Safety 检测文本与图像中的有害内容，并检测用�
 
 ## 相关页面
 
-- 护栏中的控制项与分配：[护栏策略](../安全治理/foundry-guardrail-policy.md)
-- 阻止级别的判断方法：[阻止级别配置](content-safety-block-levels.md)
-- 第一次调用：[内容安全快速开始](content-safety-quickstart.md)
+- 护栏中的控制项与分配：[护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)
+- 阻止级别的判断方法：[阻止级别配置](https://docs.lunalight.top/article/content-safety-block-levels)
+- 第一次调用：[内容安全快速开始](https://docs.lunalight.top/article/content-safety-quickstart)
 
 ## 参考来源
 

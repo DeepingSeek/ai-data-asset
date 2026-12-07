@@ -30,7 +30,7 @@ read_scope: 正文已读
 
 部署前分别确认目标区域和部署类型提供模型，并检查订阅配额及可用容量。成功创建资源不代表目标模型一定可以部署。
 
-![图：部署前三项检查：区域与部署类型是否提供模型、配额范围、目标区域当前容量，订阅配额不能单独判定可部署（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/azure-ai-models-region-quota-pricing-entries-01.png)
+![图：部署前三项检查：区域与部署类型是否提供模型、配额范围、目标区域当前容量，订阅配额不能单独判定可部署](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/azure-ai-models-region-quota-pricing-entries-01.png)
 
 ## 入口总表
 
@@ -44,18 +44,18 @@ read_scope: 正文已读
 | [配额层级查询（REST API）](https://learn.microsoft.com/en-us/rest/api/microsoftfoundry/accountmanagement/quota-tiers/get) | 订阅当前层级、升级资格与升级策略 | 平台团队、自动化运维 | 不提供逐模型用量查询 |
 | [旧版配额申请表](https://aka.ms/oai/stuquotarequest) | 门户无法提交申请时的备用入口 | 实施、运维 | 申请规则见下文“政策概述” |
 
-站内相关说明：部署类型与区域范围见 [部署类型与区域范围](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md)；选择部署方式见 [选择部署](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-choose-deployment.md)；估算成本时参考 [成本估算方法](../../架构与选型/成本与容量/cost-estimation-method.md)。
+站内相关说明：部署类型与区域范围见 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)；选择部署方式见 [选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)；估算成本时参考 [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)。
 
 ## 必须标出的坑
 
 - 配额范围随模型是否纳入订阅级管理而异。已纳入的模型可在门户 Quota 页的 Scope 列查看：Global Standard 的同一模型与版本跨区域共享订阅配额池，Data Zone Standard 在各数据区域内共享；其他模型可能按区域管理。
-- Global、Data Zone 和 Regional 不能只按价格比较。三者的数据处理范围、延迟波动与合规影响不同，选择方法见 [选择部署](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-choose-deployment.md)。
+- Global、Data Zone 和 Regional 不能只按价格比较。三者的数据处理范围、延迟波动与合规影响不同，选择方法见 [选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)。
 
 ## 政策概述
 
 配额层级会结合订阅用量等条件自动调整。符合条件的订阅可在 Foundry 门户申请增加配额；申请不保证批准，官方配额页说明请求按接收顺序处理，并优先考虑正在使用现有配额的客户。Free Tier（Tier 0）订阅不符合增加配额的资格。
 
-配额申请规则以 [Foundry Models 配额与限制](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/quotas-limits) 与 [Azure OpenAI 配额与限制](https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits) 为准。排查配额相关异常，见 [Azure AI 项目排障工具链](../../评测与运行治理/上线与事件处置/azure-ai-troubleshooting-toolchain.md)。
+配额申请规则以 [Foundry Models 配额与限制](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/quotas-limits) 与 [Azure OpenAI 配额与限制](https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits) 为准。排查配额相关异常，见 [Azure AI 项目排障工具链](https://docs.lunalight.top/article/azure-ai-troubleshooting-toolchain)。
 
 ## 限制
 

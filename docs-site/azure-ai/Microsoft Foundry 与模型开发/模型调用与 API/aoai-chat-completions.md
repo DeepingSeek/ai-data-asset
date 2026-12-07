@@ -19,7 +19,7 @@ read_scope: 正文已读
 
 用一个 Python 脚本，通过 Chat Completions 接口发送一组 `messages`，并打印模型回复的文本。Chat Completions 按角色（system、user、assistant）组织对话，回复内容位于 `choices` 列表中。
 
-新应用可从 [Responses API](aoai-responses-api.md) 开始；本页演示 Chat Completions。首次调用示例见 [用 Responses API 完成第一次模型调用](aoai-first-call.md)。
+新应用可从 [Responses API](https://docs.lunalight.top/article/aoai-responses-api) 开始；本页演示 Chat Completions。首次调用示例见 [用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)。
 
 ## 前提
 
@@ -99,21 +99,21 @@ for question in ["Who founded Microsoft?", "When was the company founded?"]:
 | 新功能 | 部分较新的功能不在该接口中提供 | 支持较新的功能 |
 | 官方建议 | 已有应用的维护 | 新应用优先 |
 
-工具调用的写法见 [函数调用](aoai-function-calling.md)。
+工具调用的写法见 [函数调用](https://docs.lunalight.top/article/aoai-function-calling)。
 
 ## 排错
 
 | 现象 | 处理 |
 | --- | --- |
 | 401 | 认证失败。Entra ID 方式：重新执行 `az login`，确认令牌的作用域为 `https://ai.azure.com/.default`。密钥方式：确认环境变量 `AZURE_OPENAI_API_KEY` 已设置且有效。 |
-| 403 | 当前身份缺少 `Cognitive Services User` 角色。在该资源上分配此角色。角色信息见 [身份与 RBAC](../身份、网络与访问/foundry-identity-rbac.md)。 |
+| 403 | 当前身份缺少 `Cognitive Services User` 角色。在该资源上分配此角色。角色信息见 [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)。 |
 | 404 | 检查 `model` 是否为门户中的部署名，以及 `base_url` 是否以 `/openai/v1/` 结尾。 |
-| 429 | 调用超过速率或配额。在应用中加入退避重试。配额规则见 [配额与速率限制](../模型选择与部署/aoai-quotas-rate-limits.md)。 |
+| 429 | 调用超过速率或配额。在应用中加入退避重试。配额规则见 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)。 |
 | 参数报错 | 推理模型不支持 `temperature` 等参数，输出上限改用 `max_completion_tokens`。 |
 
 ## 清理
 
-脚本不创建资源，运行后无需清理。部署和资源的计费方式见 [计费与成本](../模型选择与部署/aoai-billing-cost.md)。
+脚本不创建资源，运行后无需清理。部署和资源的计费方式见 [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)。
 
 ## 限制
 

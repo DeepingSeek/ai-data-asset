@@ -35,7 +35,7 @@ Foundry 资源（account，Azure 中的资源对象）是管理、安全和监�
 
 角色可以分配在三个范围：资源、项目和智能体。资源范围定义管理边界，项目范围组织工作并控制访问，智能体范围目前只用于智能体端点访问。
 
-![图：资源、项目与智能体的范围关系，智能体范围的角色不隔离项目文件（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-resource-project-deployment-01.png)
+![图：资源、项目与智能体的范围关系，智能体范围的角色不隔离项目文件](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-resource-project-deployment-01.png)
 
 同一资源下的项目会继承资源范围的角色分配。调用方需要彼此隔离的项目文件时，应使用独立项目作为信任边界，因为智能体范围的角色不隔离项目文件。
 
@@ -81,13 +81,13 @@ Foundry 资源（account，Azure 中的资源对象）是管理、安全和监�
 
 ## 相关页面
 
-- [平台概览与能力地图](foundry-platform-overview.md)
-- [SDK 与项目](../资源与开发工具/foundry-sdk-projects.md)
-- [身份、RBAC 与策略](../身份、网络与访问/foundry-identity-rbac.md)
-- [网络隔离](../身份、网络与访问/foundry-network-isolation.md)
-- [部署类型与数据处理范围](../模型选择与部署/foundry-deployment-types.md)
-- [数据、隐私与内容过滤](../身份、网络与访问/foundry-data-privacy-filtering.md)
-- [新特性与动态](foundry-updates-timeline.md)
+- [平台概览与能力地图](https://docs.lunalight.top/article/foundry-platform-overview)
+- [SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects)
+- [身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)
+- [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)
+- [部署类型与数据处理范围](https://docs.lunalight.top/article/foundry-deployment-types)
+- [数据、隐私与内容过滤](https://docs.lunalight.top/article/foundry-data-privacy-filtering)
+- [新特性与动态](https://docs.lunalight.top/article/foundry-updates-timeline)
 
 ## 参考来源
 

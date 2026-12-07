@@ -21,16 +21,16 @@ read_scope: 正文已读
 
 | 页面 | 关系 |
 | --- | --- |
-| [评测数据集准备](eval-dataset-preparation.md) | 样本的来源与版本由该页说明。本规程引用样例集版本，并把人工发现的失败样本回写到样例集。 |
-| [评测指标与方法](eval-metrics-methods.md) | 指标的分类与选择由该页说明。本规程说明如何用人工结论检验指标是否与判断一致。 |
-| [上线门禁与回归](eval-release-gates.md) | 人工复核是上线门禁的第二道。门禁对人工复核结论的要求见该页。 |
+| [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation) | 样本的来源与版本由该页说明。本规程引用样例集版本，并把人工发现的失败样本回写到样例集。 |
+| [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods) | 指标的分类与选择由该页说明。本规程说明如何用人工结论检验指标是否与判断一致。 |
+| [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) | 人工复核是上线门禁的第二道。门禁对人工复核结论的要求见该页。 |
 
 ## 前提
 
 | 项目 | 要求 |
 | --- | --- |
 | 样例集 | 已有带版本号的样例集，样本已脱敏 |
-| 评测运行 | 已有待复核的评测运行，能读取逐行结果（查询、回复、评分与评分说明），见[运行评测](foundry-run-evaluation.md) |
+| 评测运行 | 已有待复核的评测运行，能读取逐行结果（查询、回复、评分与评分说明），见[运行评测](https://docs.lunalight.top/article/foundry-run-evaluation) |
 | 人员 | 至少两名标注员与一名裁决人。裁决人不参与该样本的标注 |
 | 记录表 | 能按样本记录标注结论、依据与版本的表格或系统 |
 
@@ -80,9 +80,9 @@ read_scope: 正文已读
 
 7. **回写**
 
-   人工发现的失败样本入样例集，来源标注为人工评测。评测器或样例集修改后，回到[上线门禁与回归](eval-release-gates.md)的回归流程重新运行。
+   人工发现的失败样本入样例集，来源标注为人工评测。评测器或样例集修改后，回到[上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)的回归流程重新运行。
 
-![图：人工评测的抽样、双人标注、分歧裁决与评审模型校准流程，含分歧与校准两个回环（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/eval-human-review-sop-01.png)
+![图：人工评测的抽样、双人标注、分歧裁决与评审模型校准流程，含分歧与校准两个回环](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/eval-human-review-sop-01.png)
 
 ## 验证
 
@@ -97,7 +97,7 @@ read_scope: 正文已读
 | --- | --- | --- |
 | 双人标注的一致程度低 | 判定条件含糊，或示例不足 | 修订指南，补充边界示例，重新标注一批样本 |
 | 评审模型与人工结论持续偏离某一类样本 | 准则没有覆盖该类的判定条件，或评审模型输出不稳定 | 调整准则或提示，并对同一样本多次运行观察 |
-| 同一评测多次结果差异大 | 评审模型输出有非确定性，或样本量不足 | 增加样本，以趋势判断；门禁处理见[上线门禁与回归](eval-release-gates.md) |
+| 同一评测多次结果差异大 | 评审模型输出有非确定性，或样本量不足 | 增加样本，以趋势判断；门禁处理见[上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) |
 | 裁决结论反复出现在同一类样本上 | 裁决标准没有写入指南 | 把裁决结论写入指南，作为后续判定依据 |
 | 人工结论无法对应到评测行 | 记录缺少样本标识或运行标识 | 补全字段，入库前检查每条记录的标识 |
 
@@ -109,10 +109,10 @@ read_scope: 正文已读
 
 ## 相关页面
 
-- [评测数据集准备](eval-dataset-preparation.md)
-- [评测指标与方法](eval-metrics-methods.md)
-- [上线门禁与回归](eval-release-gates.md)
-- [红队测试](eval-red-teaming.md)
+- [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)
+- [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)
+- [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)
+- [红队测试](https://docs.lunalight.top/article/eval-red-teaming)
 
 ## 限制
 

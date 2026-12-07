@@ -22,7 +22,7 @@ Azure Content Understanding（属于 Foundry Tools）使用生成式 AI 处理�
 
 - 文档、图像、音频与视频如何变成业务流程可用的字段？见“核心组件”。
 - 不写复杂提示词，能否稳定抽取字段？见“核心组件”中的字段抽取。
-- 如何判断结果是否可信？见“核心组件”中的置信度与源定位。复核流程见[文档处理场景](../../场景与案例/智能文档处理/scenario-document-processing.md)。
+- 如何判断结果是否可信？见“核心组件”中的置信度与源定位。复核流程见[文档处理场景](https://docs.lunalight.top/article/scenario-document-processing)。
 
 Content Understanding 通过 schema 定义字段，抽取、分类或生成字段值。文档分析器可配置字段置信度与源定位，帮助复核结果。
 
@@ -35,7 +35,7 @@ Content Understanding 通过 schema 定义字段，抽取、分类或生成字�
 | 内容抽取（Content extraction） | 将输入转为规范化文本与元数据，包括 OCR、版面元素、表格、公式；音频与视频还包括语音转写 |
 | 切分（Segmentation） | 按逻辑把文档或视频切为段落或场景，通过分析器 schema 中的 `enableSegment` 配置 |
 | 字段抽取（Field extraction） | 三种方式：Extract（按原文抽取，仅文档）、Classify（从预定义类别中分类）、Generate（生成内容，如摘要） |
-| 置信度（Confidence scores） | 字段级置信度，含义与解读见[文档智能概览](document-intelligence-overview.md) |
+| 置信度（Confidence scores） | 字段级置信度，含义与解读见[文档智能概览](https://docs.lunalight.top/article/document-intelligence-overview) |
 | 源定位（Grounding） | 标出每个值在源内容中的位置 |
 | 输出（Structured output） | Markdown（用于检索）或符合 schema 的 JSON（用于自动化与分析） |
 
@@ -45,13 +45,13 @@ Content Understanding 通过 schema 定义字段，抽取、分类或生成字�
 
 ## 与文档智能的分工
 
-文档智能的预置与自定义模型选型，见[文档智能概览](document-intelligence-overview.md)。智能文档处理的数据流与人工复核流程见[智能文档处理场景](../../场景与案例/智能文档处理/scenario-document-processing.md)。
+文档智能的预置与自定义模型选型，见[文档智能概览](https://docs.lunalight.top/article/document-intelligence-overview)。智能文档处理的数据流与人工复核流程见[智能文档处理场景](https://docs.lunalight.top/article/scenario-document-processing)。
 
 ## 门户与入口
 
 - Microsoft Foundry 门户：用于构建包含 Content Understanding 工具的智能体工作流。
 - Content Understanding Studio：面向从 Document Intelligence 迁移的用户，提供分析器调优与基于标注的改进。
-- 使用 Python SDK 分析示例文档，见[内容理解快速开始](content-understanding-quickstart.md)；REST API 等入口见[官方快速开始](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/quickstart/use-rest-api)。
+- 使用 Python SDK 分析示例文档，见[内容理解快速开始](https://docs.lunalight.top/article/content-understanding-quickstart)；REST API 等入口见[官方快速开始](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/quickstart/use-rest-api)。
 
 ## 责任 AI 与护栏
 
@@ -59,9 +59,9 @@ Content Understanding 使用分配给 Foundry 模型部署的护栏。根据动�
 
 文档抽取内容可以保留，同时字段值被抑制。此时分析可能以 `Succeeded` 状态返回警告，但部分字段为空或缺失。自动化使用结果前，检查警告、操作状态和错误对象。
 
-阻止级别的选择应按样本评测误拦与漏过，见[阻止级别配置](../../评测与运行治理/安全与护栏/内容安全/content-safety-block-levels.md)；护栏的创建与分配见[护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)。
+阻止级别的选择应按样本评测误拦与漏过，见[阻止级别配置](https://docs.lunalight.top/article/content-safety-block-levels)；护栏的创建与分配见[护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)。
 
-![图：内容理解护栏检测的三种结果分支，以及下游需要检查的警告、操作状态与错误对象（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/content-understanding-overview-01.png)
+![图：内容理解护栏检测的三种结果分支，以及下游需要检查的警告、操作状态与错误对象](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/content-understanding-overview-01.png)
 
 ## 常见问题
 

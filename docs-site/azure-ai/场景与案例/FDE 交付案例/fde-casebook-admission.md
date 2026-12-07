@@ -19,11 +19,11 @@ read_scope: 仅元数据
 | --- | --- | --- | --- |
 | 来源 | 真实项目经脱敏处理，或有可公开核验的来源，读者能找到原始出处 | 案例作者提供来源，栏目维护者核验 | 不收录 |
 | 字段齐全 | 包含场景、条件、方案、结果四个字段，缺一个即退回补齐 | 案例作者 | 退回补齐，补齐前不收录 |
-| 结果可测 | 结果写出可测指标、对照的基线与观测周期，指标口径参照[评测指标与方法](../../评测与运行治理/应用与智能体评测/eval-metrics-methods.md) | 案例作者 | 只写“效果良好”之类描述的，退回修改 |
+| 结果可测 | 结果写出可测指标、对照的基线与观测周期，指标口径参照[评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods) | 案例作者 | 只写“效果良好”之类描述的，退回修改 |
 
-案例的结果字段采用[成功指标与验收标准](../../FDE企业AI落地与交付/方案验证与价值评估/fde-success-metrics-acceptance.md)中的指标与验收口径，并写明项目所处的阶段。
+案例的结果字段采用[成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)中的指标与验收口径，并写明项目所处的阶段。
 
-![图：案例收录判断，原始出处可核验、四个字段齐全与结果可测须同时满足，不满足时分别不收录、退回补齐或退回修改（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-casebook-admission-01.png)
+![图：案例收录判断，原始出处可核验、四个字段齐全与结果可测须同时满足，不满足时分别不收录、退回补齐或退回修改](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-casebook-admission-01.png)
 
 ## 处理规则
 
@@ -68,16 +68,16 @@ read_scope: 仅元数据
 ## 限制
 
 - 本栏目的字段、准入与脱敏规则为栏目自定的工作方法，不构成行业标准。
-- 案例中涉及的 Azure 产品功能、限制与接口以官方页面为准。产品细节可参照站内的[运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md)等对应说明，本栏目不逐项核对产品细节。
+- 案例中涉及的 Azure 产品功能、限制与接口以官方页面为准。产品细节可参照站内的[运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)等对应说明，本栏目不逐项核对产品细节。
 - 脱敏后的案例通常无法由外部独立复现。读者应把案例结论当作单个项目的经验，不当作对其他项目的保证。
 - 收录条件只定义准入门槛。满足条件的案例仍需逐篇审核，收录不代表案例结论适用于所有行业。
 
 ## 相关页面
 
-- [四类场景的选型对比](../../场景与案例/场景对比/scenario-comparison.md)：判断案例属于哪一类场景时使用。案例的场景字段应与该页划分的输入形态一致。
-- [评测指标与方法](../../评测与运行治理/应用与智能体评测/eval-metrics-methods.md)：结果字段中可测指标的定义口径。
-- [FDE 是什么：前线部署工程师的工作边界](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-what-is-fde.md)：案例所处的交付方法与角色定义。
-- [运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md)：案例涉及评测工具时的产品说明入口。
+- [四类场景的选型对比](https://docs.lunalight.top/article/scenario-comparison)：判断案例属于哪一类场景时使用。案例的场景字段应与该页划分的输入形态一致。
+- [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)：结果字段中可测指标的定义口径。
+- [FDE 是什么：前线部署工程师的工作边界](https://docs.lunalight.top/article/fde-what-is-fde)：案例所处的交付方法与角色定义。
+- [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)：案例涉及评测工具时的产品说明入口。
 
 ## 参考来源
 

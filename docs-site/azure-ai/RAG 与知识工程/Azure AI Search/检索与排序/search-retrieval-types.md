@@ -31,7 +31,7 @@ read_scope: 正文已读
 | 向量检索 | 对嵌入向量做近邻搜索，常见的两种方式是 HNSW 与穷举 KNN（eKNN） |
 | 嵌入（embedding） | 由嵌入模型生成的数值向量，存放在向量字段中 |
 | 混合检索 | 同一请求同时包含 search 与 vectorQueries，两路并行执行，再用倒数排名融合（RRF）合并为一个结果集 |
-| 语义排序 | 对已有结果做二次重排，见[语义排序](search-semantic-ranker.md) |
+| 语义排序 | 对已有结果做二次重排，见[语义排序](https://docs.lunalight.top/article/search-semantic-ranker) |
 
 ## 何时选哪种
 
@@ -43,9 +43,9 @@ read_scope: 正文已读
 4. 查询必须按某个字段显式排序：混合检索中显式排序会覆盖相关性排序，需要单独验证排序结果是否仍符合预期。
 5. 没有嵌入模型，或不能承担嵌入调用的成本：只用全文检索。
 
-![图：按嵌入模型可用性、问题类型与用户提问方式，选择全文、向量或混合检索的判断路径（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-retrieval-types-01.png)
+![图：按嵌入模型可用性、问题类型与用户提问方式，选择全文、向量或混合检索的判断路径](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-retrieval-types-01.png)
 
-选型后的效果比较与指标定义，见[RAG 评测指标](../../检索质量优化/rag-evaluation-metrics.md)。
+选型后的效果比较与指标定义，见[RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)。
 
 ## 三种检索对比
 

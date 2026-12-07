@@ -66,12 +66,12 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [交付契约：范围、SLO、数据边界、验收与回滚](fde-delivery-contract.md)：变更批准后被修改的条款来源。
-- [企业 AI PoC 的范围控制与时间盒](../方案验证与价值评估/fde-poc-scope-timebox.md)：PoC 阶段的范围与时间盒做法。
-- [企业 AI 项目的阶段、里程碑与交付物](fde-phases-milestones.md)：各阶段出口 Gate 与变更的关系。
-- [上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)：上线前对照变更记录与评测结论。
-- [移交、Hypercare 与持续运营](fde-handover-hypercare.md)：移交后的需求变更由客户承接人与支持渠道处理。
-- [运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md)：变更后复跑评测的操作方法。
+- [交付契约：范围、SLO、数据边界、验收与回滚](https://docs.lunalight.top/article/fde-delivery-contract)：变更批准后被修改的条款来源。
+- [企业 AI PoC 的范围控制与时间盒](https://docs.lunalight.top/article/fde-poc-scope-timebox)：PoC 阶段的范围与时间盒做法。
+- [企业 AI 项目的阶段、里程碑与交付物](https://docs.lunalight.top/article/fde-phases-milestones)：各阶段出口 Gate 与变更的关系。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：上线前对照变更记录与评测结论。
+- [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)：移交后的需求变更由客户承接人与支持渠道处理。
+- [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)：变更后复跑评测的操作方法。
 
 ## 参考来源
 

@@ -18,7 +18,7 @@ read_scope: 正文已读
 
 # Azure AI 平台排障工具链
 
-Azure AI 资源出现连接失败、返回错误或部署失败时，按服务健康、诊断数据、错误类别的顺序排查，仍无法定位时提交支持请求；应用层问题（回答质量、工具调用、智能体行为）见 [AI 应用事件处置与回滚](ai-app-incident-response.md)。
+Azure AI 资源出现连接失败、返回错误或部署失败时，按服务健康、诊断数据、错误类别的顺序排查，仍无法定位时提交支持请求；应用层问题（回答质量、工具调用、智能体行为）见 [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response)。
 
 ## 前提
 
@@ -35,14 +35,14 @@ Azure AI 资源出现连接失败、返回错误或部署失败时，按服务�
    | 现象 | 常见类别 | 处理 |
    | --- | --- | --- |
    | 返回 5xx、超时或延迟突增 | 服务端或网络 | 见“错误排查” |
-   | 返回限流错误（429） | 配额或速率限制 | [配额与速率限制](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md) |
-   | 返回 4xx（参数、权限、路径错误） | 调用方配置 | [处理错误与重试](../../Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-error-handling-retry.md) |
+   | 返回限流错误（429） | 配额或速率限制 | [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) |
+   | 返回 4xx（参数、权限、路径错误） | 调用方配置 | [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry) |
    | 部署失败，或目标区域没有可选模型 | 配额、区域或部署类型 | 见“错误排查” |
 
 4. **仍无法定位**：整理信息后，按“升级提交”提交支持请求。
-5. **社区线索（可选）**：用 Q&A 或搜索引擎查询同类现象。Q&A 的回答是社区内容，需对照官方文档确认。入口见 [Azure AI 官方检索与状态入口](../../MVP%20实验室与资源/官方与社区入口/azure-ai-official-search-entries.md)。
+5. **社区线索（可选）**：用 Q&A 或搜索引擎查询同类现象。Q&A 的回答是社区内容，需对照官方文档确认。入口见 [Azure AI 官方检索与状态入口](https://docs.lunalight.top/article/azure-ai-official-search-entries)。
 
-![图：排障三步与按错误类别的分支，4xx 修正后做最小请求验证，问题未消失则保存时间线并提交支持请求（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/azure-ai-troubleshooting-toolchain-01.png)
+![图：排障三步与按错误类别的分支，4xx 修正后做最小请求验证，问题未消失则保存时间线并提交支持请求](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/azure-ai-troubleshooting-toolchain-01.png)
 
 ## 服务健康
 
@@ -64,9 +64,9 @@ Azure 状态页按区域展示 Azure 服务的状态，仅用于大范围事件�
 
 ## 日志与指标
 
-- **平台指标**：在门户中查看用量与延迟的趋势。指标名称与维度，以及指标告警的创建方式，见 [配额与速率限制](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md) 中的“用量与配额监控”一节。
+- **平台指标**：在门户中查看用量与延迟的趋势。指标名称与维度，以及指标告警的创建方式，见 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) 中的“用量与配额监控”一节。
 - **资源日志**：通过诊断设置发送到 Log Analytics 工作区后，用日志查询按时间段筛选错误。
-- **应用层 trace**：智能体或应用的调用链记录在连接的 Application Insights 中，查看方法见 [追踪与监控](../追踪与监控/foundry-tracing-monitoring.md)。
+- **应用层 trace**：智能体或应用的调用链记录在连接的 Application Insights 中，查看方法见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)。
 
 ## 错误排查
 
@@ -74,7 +74,7 @@ Azure 状态页按区域展示 Azure 服务的状态，仅用于大范围事件�
 | --- | --- | --- |
 | 5xx 或超时集中在某一时段 | 服务健康与诊断日志 | 有相关事件时记录事件信息；没有事件时提交支持请求 |
 | 4xx 持续出现 | 错误正文中的参数、权限或路径提示 | 修正后用最小请求重试 |
-| 限流错误（429） | 配额与用量指标 | 见 [配额与速率限制](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md) |
+| 限流错误（429） | 配额与用量指标 | 见 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) |
 | 部署失败或模型不可选 | 订阅的可用配额，以及模型对区域与部署类型的支持 | 换区域或部署类型，或申请配额。并非所有模型都支持所有部署类型 |
 
 ## 验证
@@ -111,7 +111,7 @@ Azure 状态页按区域展示 Azure 服务的状态，仅用于大范围事件�
 | 信息 | 为什么需要 | 注意 |
 | --- | --- | --- |
 | 订阅 ID、资源名称、区域 | 让工程师定位到正确的资源 | 只提供必要的标识，不写个人信息 |
-| 模型名称、版本、部署类型、部署名称 | 部署类型决定数据处理范围与行为，见 [部署类型](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md) | 无 |
+| 模型名称、版本、部署类型、部署名称 | 部署类型决定数据处理范围与行为，见 [部署类型](https://docs.lunalight.top/article/foundry-deployment-types) | 无 |
 | 发生时间（含时区）与频率 | 便于定位问题发生的时段 | 记录第一次出现和最近一次出现的时间 |
 | 完整的错误信息（状态码、错误正文） | 便于判断是配额、参数还是服务端问题 | 删除密钥、令牌等敏感信息后再提供 |
 | 最小可复现请求 | 便于工程师复现问题 | 只保留复现所需的参数 |

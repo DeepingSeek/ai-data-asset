@@ -31,9 +31,9 @@ read_scope: 正文已读
 
 | 项目 | 要求 |
 | --- | --- |
-| 评测能力 | 已能在 Foundry 中运行评测，见 [运行评测](foundry-run-evaluation.md) |
+| 评测能力 | 已能在 Foundry 中运行评测，见 [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation) |
 | 回归集 | 已有版本化的测试数据集（CSV 或 JSONL） |
-| 监控 | 已连接 Application Insights，能查看 trace 与仪表板，见 [追踪与监控](../追踪与监控/foundry-tracing-monitoring.md) |
+| 监控 | 已连接 Application Insights，能查看 trace 与仪表板，见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring) |
 | 门禁记录 | 团队已留存门禁记录，用于记录门槛、评测版本、复核结论与决策 |
 
 ## 通过标准
@@ -61,13 +61,13 @@ read_scope: 正文已读
 | 版本 | 每个样例集带版本号与变更说明。评测结果记录所用版本，以便追溯每次结论来自哪一版数据。 |
 | 样本量 | 由团队定义，并在门禁记录中写明覆盖的场景与风险类别。 |
 
-字段映射要求见 [运行评测](foundry-run-evaluation.md) 的步骤 6。
+字段映射要求见 [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation) 的步骤 6。
 
 删除样本时记录原因。失败样本不因某次评测未通过而删除，修复后保留，用于验证修复结果。维护节奏由团队定义并记录。
 
 ## 人工评测
 
-人工复核的工作规程、双人标注、分歧裁决与 judge 校准步骤见[人工评测操作规程](eval-human-review-sop.md)。本节只定义门禁要求。
+人工复核的工作规程、双人标注、分歧裁决与 judge 校准步骤见[人工评测操作规程](https://docs.lunalight.top/article/eval-human-review-sop)。本节只定义门禁要求。
 
 | 环节 | 通过条件 |
 | --- | --- |
@@ -83,11 +83,11 @@ read_scope: 正文已读
 | --- | --- | --- | --- |
 | 1. 回归评测 | 回归集评测完成，并通过“通过标准”中的各项检查 | 应用负责人 | 修复后重跑回归集 |
 | 2. 人工复核 | 抽样复核完成，没有未解决的分歧 | 评测负责人 | 补充复核，或修复后重跑 |
-| 3. 安全与护栏 | 内容安全与护栏配置完成，风险类评测无未处置的失败样本，见 [内容安全概览](../安全与护栏/内容安全/content-safety-overview.md) | 安全负责人 | 修复护栏配置后重跑风险类评测 |
+| 3. 安全与护栏 | 内容安全与护栏配置完成，风险类评测无未处置的失败样本，见 [内容安全概览](https://docs.lunalight.top/article/content-safety-overview) | 安全负责人 | 修复护栏配置后重跑风险类评测 |
 | 4. 上线记录 | 门槛、评测版本、复核结论与决策人已登记 | 应用负责人 | 不上线 |
-| 5. 上线后监控 | 持续评测与告警已设置，仪表板可以看到数据，见 [追踪与监控](../追踪与监控/foundry-tracing-monitoring.md) | 运维负责人 | 不上线 |
+| 5. 上线后监控 | 持续评测与告警已设置，仪表板可以看到数据，见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring) | 运维负责人 | 不上线 |
 
-![图：上线门禁的五道顺序检查，任一门禁未通过则不上线，并按该门禁的处理方式修复后重跑，通过后形成上线、有条件上线或不上线的决策（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/eval-release-gates-01.png)
+![图：上线门禁的五道顺序检查，任一门禁未通过则不上线，并按该门禁的处理方式修复后重跑，通过后形成上线、有条件上线或不上线的决策](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/eval-release-gates-01.png)
 
 ## 验证
 
@@ -102,11 +102,11 @@ read_scope: 正文已读
 | 评测部分完成 | 部分评测器失败 | 查看错误信息，修复字段映射或配额后重跑 |
 | 回归集通过，线上仍然失败 | 回归集未覆盖真实场景 | 把线上失败样本加入回归集后重跑 |
 
-评测超时与运行慢的排错见 [运行评测](foundry-run-evaluation.md) 的“排错”。
+评测超时与运行慢的排错见 [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation) 的“排错”。
 
 ## 回滚与上线决策
 
-回滚后必须重新跑回归集，确认结果回到基线。回滚的触发、定位与处置步骤见 [AI 应用事件处置与回滚](../上线与事件处置/ai-app-incident-response.md)。
+回滚后必须重新跑回归集，确认结果回到基线。回滚的触发、定位与处置步骤见 [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response)。
 
 上线决策根据门禁结果作出，并在上线记录中登记决策人。
 

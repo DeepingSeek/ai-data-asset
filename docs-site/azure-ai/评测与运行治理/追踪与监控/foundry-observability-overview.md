@@ -19,13 +19,13 @@ read_scope: 正文已读
 
 要观测 Foundry 中的 AI 应用，需要看三类数据：评测给输出的质量与安全性打分，监控记录上线后的运行指标和质量趋势，追踪记录一次运行中每一步的输入、输出与工具调用。追踪与监控数据存放在连接的 Application Insights 资源中，评测结果在 Foundry 的 Evaluations 页面和 agent 的 Monitor 标签中查看。
 
-相关页面：[追踪与监控](foundry-tracing-monitoring.md)、[Agent 评测方法](../应用与智能体评测/eval-agent-methods.md)（生命周期三阶段）
+相关页面：[追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)、[Agent 评测方法](https://docs.lunalight.top/article/eval-agent-methods)（生命周期三阶段）
 
 ## 解决的典型问题
 
 - 怎样度量模型输出的质量、依据性与安全性？见“观测对象”。
-- 一次 agent 运行出错，问题出在哪一步？见“数据流”中的追踪，排查步骤见 [追踪与监控](foundry-tracing-monitoring.md)。
-- 上线后质量漂移，怎样及时发现？生命周期三阶段见 [Agent 评测方法](../应用与智能体评测/eval-agent-methods.md)，监控与告警见“数据流”。
+- 一次 agent 运行出错，问题出在哪一步？见“数据流”中的追踪，排查步骤见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)。
+- 上线后质量漂移，怎样及时发现？生命周期三阶段见 [Agent 评测方法](https://docs.lunalight.top/article/eval-agent-methods)，监控与告警见“数据流”。
 
 ## 观测对象
 
@@ -43,16 +43,16 @@ read_scope: 正文已读
 | 应用或 agent | 用户请求、模型调用、工具调用 | span（基于 OpenTelemetry） | 托管 agent 使用服务端追踪，无需改代码；自有应用需做客户端插桩。Agent 在 Foundry 之外运行时，可注册为外部 agent，把 trace 发送到同一个 Application Insights 资源，注册步骤见 [监控 agent 仪表板](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/how-to-monitor-agents-dashboard) |
 | Application Insights | span、运行指标、token 与延迟数据 | Traces 页与仪表板数据 | 追踪与监控数据存放于连接的资源中 |
 | 评测 | 数据集、模拟或真实会话、按 agent 与时间范围选取的 trace | evaluator 分数与解释 | 按 trace 评测时，从连接的 Application Insights 取数；AI 辅助 evaluator 调用判分模型 |
-| 监控与告警 | 运行指标与评测分数 | 仪表板图表、告警通知 | 告警阈值由团队定义，见 [上线门禁与回归](../应用与智能体评测/eval-release-gates.md) |
+| 监控与告警 | 运行指标与评测分数 | 仪表板图表、告警通知 | 告警阈值由团队定义，见 [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) |
 
-![图：托管智能体与自有应用的追踪数据汇入同一 Application Insights 资源，再流向追踪仪表板、监控告警与按 trace 的评测（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-observability-overview-01.png)
+![图：托管智能体与自有应用的追踪数据汇入同一 Application Insights 资源，再流向追踪仪表板、监控告警与按 trace 的评测](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-observability-overview-01.png)
 
 ## 关键决策
 
 | 决策 | 选择 | 代价 |
 | --- | --- | --- |
 | 评测、监控、追踪是否分开配置 | 分开配置，各自回答不同问题 | 需要维护三类配置和三个查看入口，跨类别排查时要靠版本字段与时间范围关联 |
-| 遥测放在哪里 | 追踪、监控与按 trace 的评测共用连接的 Application Insights 资源 | 保留期与费用随该资源的配置；查询这些数据需要对该资源的相应角色（见[追踪与监控](foundry-tracing-monitoring.md)的前提） |
+| 遥测放在哪里 | 追踪、监控与按 trace 的评测共用连接的 Application Insights 资源 | 保留期与费用随该资源的配置；查询这些数据需要对该资源的相应角色（见[追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)的前提） |
 | 版本字段 | 在 trace 与评测记录中写入提示词版本、模型部署名与应用版本 | 应用代码要在每次调用时写入这些字段；上线前未写入的历史数据无法按版本拆分 |
 | 插桩方式 | 托管 agent 用服务端追踪，自有应用的业务逻辑另做客户端插桩 | 托管 agent 免改代码，但服务端追踪看不到自有应用中的逻辑；客户端插桩要维护依赖包与配置 |
 
@@ -64,7 +64,7 @@ read_scope: 正文已读
 | 告警只看平均值 | 平均延迟正常，但少数最慢的请求（尾部延迟）已经影响用户，告警不触发 | 对延迟设置尾部分位数告警，并按 agent 分别统计 |
 | 只评测线上流量 | 线上流量每天不同，分数波动无法区分是模型变化还是流量变化 | 用固定测试集做版本对比，线上采样用于发现新问题 |
 
-排错步骤（看不到 trace、授权错误、仪表板为空等）见 [追踪与监控](foundry-tracing-monitoring.md) 的“排错”一节。
+排错步骤（看不到 trace、授权错误、仪表板为空等）见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring) 的“排错”一节。
 
 ## 与相邻能力的关系
 

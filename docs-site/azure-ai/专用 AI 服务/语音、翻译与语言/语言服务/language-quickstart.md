@@ -63,7 +63,7 @@ Language:  French
 | 个人信息检测 | [PII 检测快速开始](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/quickstart) |
 | 对话语言理解 | [Quickstart: conversational language understanding](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/quickstart) |
 
-其他功能见[语言服务概览](language-overview.md)，完整功能列表见[官方概览页](https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview)。
+其他功能见[语言服务概览](https://docs.lunalight.top/article/language-overview)，完整功能列表见[官方概览页](https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview)。
 
 ## 常见问题
 

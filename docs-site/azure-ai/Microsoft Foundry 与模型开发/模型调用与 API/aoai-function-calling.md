@@ -17,7 +17,7 @@ read_scope: 正文已读
 
 Azure OpenAI 的函数调用有两种写法：Chat Completions 和 Responses。本页对照两者的请求格式与结果回传方式，并给出可运行的最小示例。
 
-函数调用的通用概念、工具设计和安全要求，见 [工具调用与结构化输出](../../智能体工程/工具调用与结构化输出/agents-tool-calling.md)。
+函数调用的通用概念、工具设计和安全要求，见 [工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)。
 
 ## 前提
 
@@ -37,7 +37,7 @@ Azure OpenAI 的函数调用有两种写法：Chat Completions 和 Responses。�
 
 Chat Completions 的 `functions` 和 `function_call` 参数已弃用，改用 `tools` 和 `tool_choice`。`tool_choice` 可设为 `auto`（默认）、`none`，或指定某个函数名强制调用。
 
-![图：函数调用的往返过程，从带 tools 的请求到按 id 回传结果（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-function-calling-01.png)
+![图：函数调用的往返过程，从带 tools 的请求到按 id 回传结果](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-function-calling-01.png)
 
 ## 最小示例：Chat Completions
 
@@ -154,7 +154,7 @@ print(final.output_text)
 
 - 支持函数调用的模型、API 和部署类型因模型与版本而异，以模型详情为准。
 - 工具和函数描述有长度上限，具体数值以官方页面为准。
-- 与结构化输出一起使用（strict 模式）时，需要关闭并行调用，见 [结构化输出](aoai-structured-outputs.md)。
+- 与结构化输出一起使用（strict 模式）时，需要关闭并行调用，见 [结构化输出](https://docs.lunalight.top/article/aoai-structured-outputs)。
 
 ## 参考来源
 

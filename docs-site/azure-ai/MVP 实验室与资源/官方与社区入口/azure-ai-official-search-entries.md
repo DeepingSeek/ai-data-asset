@@ -51,7 +51,7 @@ read_scope: 正文已读
 
 - 搜索产品资料时，同时尝试当前名称和旧名称，例如 Microsoft Foundry、Azure AI Foundry、Azure OpenAI、Cognitive Services。
 - 配额、区域和价格需在产品页面和 Azure 门户中确认。Q&A 回答属于社区内容，不能代替官方依据。
-- 配额、区域与定价的查询方法见 [模型、区域与配额入口](azure-ai-models-region-quota-pricing-entries.md)。
+- 配额、区域与定价的查询方法见 [模型、区域与配额入口](https://docs.lunalight.top/article/azure-ai-models-region-quota-pricing-entries)。
 
 ## 提问渠道
 
@@ -67,7 +67,7 @@ read_scope: 正文已读
 | 需求 | 渠道 |
 | --- | --- |
 | 确认现象是否普遍，查看他人遇到的类似问题 | [Microsoft Q&A 问题列表](https://learn.microsoft.com/en-us/answers/questions/)、搜索引擎加 `site:learn.microsoft.com/answers` |
-| 需要正式处理、留存记录、配额调整或服务异常排查 | 门户内的支持请求（需要订阅上的相应角色，技术支持需要支持计划），流程见 [排障工具链](../../评测与运行治理/上线与事件处置/azure-ai-troubleshooting-toolchain.md) |
+| 需要正式处理、留存记录、配额调整或服务异常排查 | 门户内的支持请求（需要订阅上的相应角色，技术支持需要支持计划），流程见 [排障工具链](https://docs.lunalight.top/article/azure-ai-troubleshooting-toolchain) |
 | 报告 SDK 缺陷或确认 SDK 行为 | [azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) 仓库的 Issue，提交前先搜索已有 issue |
 | 报告样例的运行问题或文档不一致 | 对应样例仓库的 Issue，例如 [azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo)；样例通过 GitHub Issues 提供支持，不是 Microsoft 支持 |
 | 安全漏洞 | 按对应仓库公布的安全报告渠道处理 |

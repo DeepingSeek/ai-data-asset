@@ -78,7 +78,7 @@ read_scope: 仅元数据
 | 降级期间写入的缓存结果 | 清除，或确认有效期已设置 | 运维负责人 | 缓存清单已处理 |
 | 旧版本的部署资源 | 保留到观察期结束，再按数据保留规则删除 | 运维负责人 | 资源清单与保留规则一致 |
 
-回滚之后的观察期与移交安排见 [移交、Hypercare 与持续运营](../交付规划与项目治理/fde-handover-hypercare.md)。
+回滚之后的观察期与移交安排见 [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)。
 
 ## 限制
 
@@ -88,12 +88,12 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [上线评审与 Go/No-Go](fde-go-live-review.md)：发布前的评审结论、门禁顺序与有条件上线的规则并以其结论为前提。
-- [移交、Hypercare 与持续运营](../交付规划与项目治理/fde-handover-hypercare.md)：回滚或发布后的观察期、移交签收与权限回收。
-- [AI 应用事件处置与回滚](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)：灰度期间出现事件时的分级与处置流程。
-- [上线门禁与回归](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)：回滚后重新跑回归集的要求。
-- [可观测性概览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md)：灰度期间指标与告警的数据来源。
-- [智能体运行的可靠性](../../智能体工程/可靠性与安全边界/agents-reliability-runbook.md)：Agent 的超时、降级与熔断机制。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：发布前的评审结论、门禁顺序与有条件上线的规则并以其结论为前提。
+- [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)：回滚或发布后的观察期、移交签收与权限回收。
+- [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response)：灰度期间出现事件时的分级与处置流程。
+- [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)：回滚后重新跑回归集的要求。
+- [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)：灰度期间指标与告警的数据来源。
+- [智能体运行的可靠性](https://docs.lunalight.top/article/agents-reliability-runbook)：Agent 的超时、降级与熔断机制。
 
 ## 参考来源
 

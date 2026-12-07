@@ -15,7 +15,7 @@ read_scope: 仅元数据
 
 # 企业 AI 应用的运行指标与 SLO
 
-上线后，团队用八项运行指标判断 AI 应用是否按交付要求运行：可用性、P95 延迟、任务完成率、有据率、工具成功率、安全触发率、降级率和单任务成本。每项指标写明定义、测量口径和归属角色。目标值由团队在[交付契约](../交付规划与项目治理/fde-delivery-contract.md)中设定，并登记为 SLO（服务水平目标，Service Level Objective）。
+上线后，团队用八项运行指标判断 AI 应用是否按交付要求运行：可用性、P95 延迟、任务完成率、有据率、工具成功率、安全触发率、降级率和单任务成本。每项指标写明定义、测量口径和归属角色。目标值由团队在[交付契约](https://docs.lunalight.top/article/fde-delivery-contract)中设定，并登记为 SLO（服务水平目标，Service Level Objective）。
 
 ## 指标清单
 
@@ -62,12 +62,12 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [Foundry 可观测性概览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md)：指标、日志与追踪的采集入口。
-- [追踪与监控](../../评测与运行治理/追踪与监控/foundry-tracing-monitoring.md)：请求级追踪，用于定位延迟和工具调用的失败环节。
-- [AI 应用事件处置](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)：指标异常后的事件分类与升级。
-- [评测指标与方法](../../评测与运行治理/应用与智能体评测/eval-metrics-methods.md)：有据率与任务完成率的评测口径。
-- [企业 AI 应用生产就绪检查清单](../生产就绪与上线/fde-production-readiness-checklist.md)：日志告警与成本预算两项的上线前检查要求。
-- [AI 项目的成功指标与验收标准](../方案验证与价值评估/fde-success-metrics-acceptance.md)：上线前的验收指标，验收指标与运行指标应使用同一组定义。
+- [Foundry 可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)：指标、日志与追踪的采集入口。
+- [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)：请求级追踪，用于定位延迟和工具调用的失败环节。
+- [AI 应用事件处置](https://docs.lunalight.top/article/ai-app-incident-response)：指标异常后的事件分类与升级。
+- [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)：有据率与任务完成率的评测口径。
+- [企业 AI 应用生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)：日志告警与成本预算两项的上线前检查要求。
+- [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)：上线前的验收指标，验收指标与运行指标应使用同一组定义。
 
 ## 参考来源
 

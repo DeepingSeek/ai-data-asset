@@ -50,14 +50,14 @@ read_scope: 仅元数据
 3. **检查索引（适用于检索未命中的样本）。** 直接在索引中查找目标段落，确认：
    - 段落存在，且内容字段与向量字段都已写入。
    - 查询使用的嵌入模型与建立索引时一致。两者不一致时，向量检索的结果失去可比性。
-   - 最近一次变更后，索引已完成重建或刷新。字段定义的修改通常需要重建索引，原因见 [索引字段设计](../../RAG%20与知识工程/Azure%20AI%20Search/索引与数据摄取/search-index-fields.md)。
+   - 最近一次变更后，索引已完成重建或刷新。字段定义的修改通常需要重建索引，原因见 [索引字段设计](https://docs.lunalight.top/article/search-index-fields)。
 
 4. **判断检索是否命中。** 查看候选结果，确认来源段落是否进入前 K 个结果。未命中时，按以下顺序找原因：
    - 查询用词与段落差异大，关键词与语义都没有匹配到段落。
    - 权限过滤排除了段落。用失败样本的调用身份重新检索，比较结果。
    - 段落排序靠后，超出了 top-k 的截取范围。
 
-   检索方式（全文、向量、混合检索与语义排序）的选型见 [检索类型](../../RAG%20与知识工程/Azure%20AI%20Search/检索与排序/search-retrieval-types.md)。用同一标注集逐组运行评估，比较 NDCG 与 Fidelity。标注集中未判定的文档会计入 Holes 指标，应先补标，再比较不同参数的结果。
+   检索方式（全文、向量、混合检索与语义排序）的选型见 [检索类型](https://docs.lunalight.top/article/search-retrieval-types)。用同一标注集逐组运行评估，比较 NDCG 与 Fidelity。标注集中未判定的文档会计入 Holes 指标，应先补标，再比较不同参数的结果。
 
 5. **检查生成（仅限检索命中但答案错的样本）。** 对照上下文与答案：
    - 答案包含材料之外的内容。提示词没有要求依据材料作答，或没有允许回答“材料中未找到”。
@@ -105,15 +105,15 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [企业 RAG PoC：从样本文档到可验证答案](../方案验证与价值评估/fde-rag-poc.md)：测试集的字段，以及检索命中与答案成功的分开判定。
-- [AI 项目的成功指标与验收标准](../方案验证与价值评估/fde-success-metrics-acceptance.md)：检索命中率与回答有据率的目标设定。
-- [Prompt、模型、知识库变化后的回归评测](fde-change-regression.md)：变更后用固定测试集重跑的做法。
-- [RAG 参考架构](../../RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md)：数据、索引、检索与生成各层的组件边界。
-- [分块方案对比](../../RAG%20与知识工程/数据准备/rag-chunking-comparison.md)：切分把答案拆散时的参数选型。
-- [安全过滤](../../RAG%20与知识工程/Azure%20AI%20Search/权限与网络/search-security-filter.md)：按调用身份过滤检索结果的实现步骤。
-- [RAG 质量评测指标](../../RAG%20与知识工程/检索质量优化/rag-evaluation-metrics.md)：利用率、完整性、NDCG 与 Fidelity 的定义和组合诊断。
-- [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)：失败样本脱敏后纳入测试集的方法。
-- [AI 应用事件处置与回滚](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)：线上质量下降时的止血与回滚流程。
+- [企业 RAG PoC：从样本文档到可验证答案](https://docs.lunalight.top/article/fde-rag-poc)：测试集的字段，以及检索命中与答案成功的分开判定。
+- [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)：检索命中率与回答有据率的目标设定。
+- [Prompt、模型、知识库变化后的回归评测](https://docs.lunalight.top/article/fde-change-regression)：变更后用固定测试集重跑的做法。
+- [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)：数据、索引、检索与生成各层的组件边界。
+- [分块方案对比](https://docs.lunalight.top/article/rag-chunking-comparison)：切分把答案拆散时的参数选型。
+- [安全过滤](https://docs.lunalight.top/article/search-security-filter)：按调用身份过滤检索结果的实现步骤。
+- [RAG 质量评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)：利用率、完整性、NDCG 与 Fidelity 的定义和组合诊断。
+- [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)：失败样本脱敏后纳入测试集的方法。
+- [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response)：线上质量下降时的止血与回滚流程。
 
 ## 参考来源
 

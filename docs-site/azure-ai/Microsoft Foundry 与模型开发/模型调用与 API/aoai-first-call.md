@@ -22,8 +22,8 @@ read_scope: 正文已读
 - 记下资源名称，端点形如 `https://<资源名称>.openai.azure.com/openai/v1/`。
 - 本机装有 Python，并安装 SDK 与认证库：`pip install openai azure-identity`。
 - 使用 Entra ID 认证时，当前登录账户需要具备访问该资源的角色，具体角色名称以官方页面为准。
-- Entra ID 认证的角色分工与分配方法见 [身份与 RBAC](../身份、网络与访问/foundry-identity-rbac.md)。
-- 还没有部署模型？先看 [入门：三步跑通](../../开始/开发者入门路线/first-model-and-agent.md)。
+- Entra ID 认证的角色分工与分配方法见 [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)。
+- 还没有部署模型？先看 [入门：三步跑通](https://docs.lunalight.top/article/first-model-and-agent)。
 
 ## 步骤
 
@@ -80,15 +80,15 @@ client = OpenAI(
 | --- | --- |
 | 认证失败 | Entra ID：检查账户的角色分配，以及令牌作用域 `https://ai.azure.com/.default`。密钥：检查环境变量 `AZURE_OPENAI_API_KEY` 是否设置且有效。 |
 | 找不到端点或部署 | 核对 `base_url` 中的资源名称，以及 `model` 中的部署名。 |
-| 模型在当前区域不可用 | 不是每个模型都能在每个区域使用。见 [部署类型与区域范围](../模型选择与部署/foundry-deployment-types.md)。 |
-| 返回 429 | 增加重试与退避。配额规则见 [配额与速率限制](../模型选择与部署/aoai-quotas-rate-limits.md)。 |
-| 请求被内容过滤拦截 | 过滤结果字段的读取方式见 [Responses API](aoai-responses-api.md)。 |
+| 模型在当前区域不可用 | 不是每个模型都能在每个区域使用。见 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。 |
+| 返回 429 | 增加重试与退避。配额规则见 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)。 |
+| 请求被内容过滤拦截 | 过滤结果字段的读取方式见 [Responses API](https://docs.lunalight.top/article/aoai-responses-api)。 |
 
 ## 清理
 
 - 删除单条响应数据：`client.responses.delete("<response_id>")`。
 - 响应在服务端保存一段时间，保留期限以官方页面为准。
-- 删除部署或资源对计费的影响，见 [计费与成本](../模型选择与部署/aoai-billing-cost.md)。
+- 删除部署或资源对计费的影响，见 [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)。
 
 ## 限制
 

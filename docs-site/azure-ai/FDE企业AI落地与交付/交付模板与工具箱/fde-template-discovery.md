@@ -37,7 +37,7 @@ read_scope: 仅元数据
 | 输入数据 | 来源系统、字段或文档范围、访问负责人 |
 | 输出与动作等级 | 输出形式；每个动作标注等级：只读、建议、人工确认后执行、自动执行，自动执行的步骤单独标出 |
 | 约束 | 合规、时限、语言、人工复核要求，每条都能被检查 |
-| 成功指标与基线 | 指标名称（取自[成功指标与验收标准](../方案验证与价值评估/fde-success-metrics-acceptance.md)的指标表）、当前基线、测量方式；基线取自现状，不由 AI 估计 |
+| 成功指标与基线 | 指标名称（取自[成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)的指标表）、当前基线、测量方式；基线取自现状，不由 AI 估计 |
 | 明确不做的事 | 至少一条被排除的请求 |
 
 业务负责人书面确认场景定义。确认版本即为基线，之后的变化走变更流程。
@@ -75,7 +75,7 @@ read_scope: 仅元数据
 
 ## 模板三：场景评分表
 
-六个维度各打 1 至 5 分，维度名称与 1 分、5 分锚点以[企业 AI 场景筛选：价值、可行性与风险评分](../需求发现与场景定义/fde-use-case-scoring.md)为准，2 至 4 分按两端之间取值并写下判断依据。
+六个维度各打 1 至 5 分，维度名称与 1 分、5 分锚点以[企业 AI 场景筛选：价值、可行性与风险评分](https://docs.lunalight.top/article/fde-use-case-scoring)为准，2 至 4 分按两端之间取值并写下判断依据。
 
 | 维度 | 得分 | 依据 |
 | --- | --- | --- |
@@ -88,11 +88,11 @@ read_scope: 仅元数据
 
 合规风险是门槛项，不参与加权。合规风险未过门槛的场景暂缓，先完成安全与合规评审并重新评分，不设审批例外。
 
-进入 PoC（概念验证）的各维度最低分与总分区间在立项前写明，按[场景筛选与评分](../需求发现与场景定义/fde-use-case-scoring.md)的选择路径判定，不在看到分数后再定。评分由两人独立完成，分差超过立项时约定的分差阈值的维度逐条讨论，讨论结论写入评分记录。
+进入 PoC（概念验证）的各维度最低分与总分区间在立项前写明，按[场景筛选与评分](https://docs.lunalight.top/article/fde-use-case-scoring)的选择路径判定，不在看到分数后再定。评分由两人独立完成，分差超过立项时约定的分差阈值的维度逐条讨论，讨论结论写入评分记录。
 
 ## 模板四：现状评估表
 
-评估项与[现状评估清单](../需求发现与场景定义/fde-readiness-assessment.md)的十项一致。结果填写“就绪”“需补齐”或“暂缓”。
+评估项与[现状评估清单](https://docs.lunalight.top/article/fde-readiness-assessment)的十项一致。结果填写“就绪”“需补齐”或“暂缓”。
 
 需补齐的项写入风险登记，指定负责人并设定补齐截止节点；暂缓的项不进入 PoC，上报业务负责人，由其决定补齐、缩小范围或终止。评估在启动前完成一次，进入 Pilot（试点）前只复查“需补齐”的项。
 
@@ -111,17 +111,17 @@ read_scope: 仅元数据
 
 ## 限制
 
-- 访谈问题是本栏目的工作方法，不是行业标准。进入 PoC 的分数门槛由团队在立项前定义，评分规则以[场景筛选与评分](../需求发现与场景定义/fde-use-case-scoring.md)为准。
+- 访谈问题是本栏目的工作方法，不是行业标准。进入 PoC 的分数门槛由团队在立项前定义，评分规则以[场景筛选与评分](https://docs.lunalight.top/article/fde-use-case-scoring)为准。
 - 现状评估中的产品能力以官方页面为准。[Microsoft Foundry 概览](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry) 说明平台的整体结构，各产品的细节请查阅对应的官方页面。
 - 模板不包含行业合规条款。法规要求由安全负责人组织法务人员确认。
 
 ## 相关页面
 
-- [选择适合的 Azure AI 能力](../../开始/选择适合的%20Azure%20AI%20能力/choose-azure-ai-service.md)：判断候选场景应使用哪类服务。
-- [场景对比](../../场景与案例/场景对比/scenario-comparison.md)：已有场景的选型入口，用于对照候选场景。
-- [需求发现方法](../需求发现与场景定义/fde-discovery-method.md)：场景定义模板与访谈问题的使用语境。
-- [企业 AI 场景筛选：价值、可行性与风险评分](../需求发现与场景定义/fde-use-case-scoring.md)：场景评分表的完整判定规则。
-- [成本估算方法](../../架构与选型/成本与容量/cost-estimation-method.md)：预算一栏的估算依据。
+- [选择适合的 Azure AI 能力](https://docs.lunalight.top/article/choose-azure-ai-service)：判断候选场景应使用哪类服务。
+- [场景对比](https://docs.lunalight.top/article/scenario-comparison)：已有场景的选型入口，用于对照候选场景。
+- [需求发现方法](https://docs.lunalight.top/article/fde-discovery-method)：场景定义模板与访谈问题的使用语境。
+- [企业 AI 场景筛选：价值、可行性与风险评分](https://docs.lunalight.top/article/fde-use-case-scoring)：场景评分表的完整判定规则。
+- [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：预算一栏的估算依据。
 
 ## 参考来源
 

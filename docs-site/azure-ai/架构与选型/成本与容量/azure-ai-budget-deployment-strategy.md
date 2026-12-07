@@ -39,7 +39,7 @@ volatility: critical
 
 - 已采集需求：日活、峰值 RPM、平均输入与输出 token、时延目标（见“需求采集”）。
 - 已确定数据驻留要求：全球处理、数据区或地理区域。
-- 中国区项目的模型、部署类型与价格需单独核对，见[中国与全球区域差异](../Landing%20Zone%20与区域/arch-china-global-regions.md)。
+- 中国区项目的模型、部署类型与价格需单独核对，见[中国与全球区域差异](https://docs.lunalight.top/article/arch-china-global-regions)。
 
 ## 预算与影响成本的变量
 
@@ -88,16 +88,16 @@ volatility: critical
 
 ## 部署方式的选择
 
-多数工作负载可先评估 Global Standard。只有数据驻留、预留吞吐或异步批处理等需求明确时，才评估其他部署类型。可用选项因模型和区域而异。详细选型规则见[如何选择部署方式](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-choose-deployment.md)。
+多数工作负载可先评估 Global Standard。只有数据驻留、预留吞吐或异步批处理等需求明确时，才评估其他部署类型。可用选项因模型和区域而异。详细选型规则见[如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)。
 - 数据驻留要求限定可选范围：全球类型可在任意 Azure 区域处理推理数据；数据区类型只在该数据区内处理；地理区域类型在指定 Azure 地理区域内处理（依据：[部署类型页面](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types)）。
 - 不要求实时返回的批量任务（如分类、批量摘要、文档处理）可以用 Batch。Batch 使用独立的排队 token 配额，避免影响在线负载。
 - [Priority Processing](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/priority-processing) 面向需要低延迟、同时希望保留按量付费灵活性的负载。PTU 面向需要固定容量和可预测吞吐的负载；是否适用以工作负载基准测试为依据。
 
-![图：部署类型的适用条件，先按驻留要求限定范围，再依据异步批处理、低延迟与预留吞吐需求评估（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/azure-ai-budget-deployment-strategy-01.png)
+![图：部署类型的适用条件，先按驻留要求限定范围，再依据异步批处理、低延迟与预留吞吐需求评估](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/azure-ai-budget-deployment-strategy-01.png)
 
 ## 按量付费还是 PTU
 
-PTU 的计费规则（按部署数量按小时计费，删除部署后停止）见[计费与成本](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-billing-cost.md)。因此，PTU 的盈亏必须按稳定负载比较，而不是按月度总量比较。
+PTU 的计费规则（按部署数量按小时计费，删除部署后停止）见[计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)。因此，PTU 的盈亏必须按稳定负载比较，而不是按月度总量比较。
 
 应继续按量付费的情况：
 
@@ -140,9 +140,9 @@ PTU 数量由 Foundry 门户中的容量计算器，或按[PTU 定容方法](htt
 - Batch 的排队 Token 限额
 - 数据区或区域的实际容量
 
-PTU 配额按订阅、区域与部署类型分别计算，配额不保证容量。区域容量不足时，PTU 部署会失败，需要替代区域或申请配额（依据：[PTU 页面](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput)）。按量类型的配额作用域与数值以[配额与速率限制](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md)为准。
+PTU 配额按订阅、区域与部署类型分别计算，配额不保证容量。区域容量不足时，PTU 部署会失败，需要替代区域或申请配额（依据：[PTU 页面](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput)）。按量类型的配额作用域与数值以[配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)为准。
 
-出现 429 时，先检查 TPM、RPM、重试与退避策略，以及容量分配，不要直接判定为服务故障或盲目扩容。429 的处理步骤见[配额与速率限制](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md)。
+出现 429 时，先检查 TPM、RPM、重试与退避策略，以及容量分配，不要直接判定为服务故障或盲目扩容。429 的处理步骤见[配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)。
 
 ### 容量维度
 
@@ -152,7 +152,7 @@ PTU 配额按订阅、区域与部署类型分别计算，配额不保证容量�
 | --- | --- | --- |
 | 配额与容量 | 配额不保证区域内有可分配容量 | 部署前核对容量，区域不足时准备替代区域或申请配额 |
 | 会话存储与保留期 | 随会话数与保留期增长 | 按保留天数估算，备份另行计算 |
-| 向量索引副本 | 影响检索延迟与可用性 | 副本数按[企业参考架构](../企业参考架构/arch-enterprise-ai-reference.md)的设置核对 |
+| 向量索引副本 | 影响检索延迟与可用性 | 副本数按[企业参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)的设置核对 |
 | 出口防火墙吞吐 | 限制外呼工具调用的上限 | 防火墙层级不同，吞吐上限不同，以官方页面为准 |
 | 模型区域可用性 | 决定能否按计划部署 | 逐区域确认模型与部署类型是否可用 |
 
@@ -263,12 +263,12 @@ PTU 配额按订阅、区域与部署类型分别计算，配额不保证容量�
 
 ## 相关页面
 
-- [成本估算方法](cost-estimation-method.md)：建立成本模型的通用操作步骤，含控制手段与常见误区。
-- [如何选择部署方式](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-choose-deployment.md)：为已选定的模型决定部署类型。
-- [部署类型](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md)：各部署类型的数据处理范围与计费方式。
-- [计费与成本](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-billing-cost.md)：按 Token 与 PTU 的计费规则。
-- [配额与速率限制](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md)：上线前的容量核对与 429 处理。
-- [企业知识问答场景](../../场景与案例/企业知识问答/scenario-enterprise-knowledge-assistant.md)：本页 RAG 成本假设所对应的典型场景。
+- [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：建立成本模型的通用操作步骤，含控制手段与常见误区。
+- [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)：为已选定的模型决定部署类型。
+- [部署类型](https://docs.lunalight.top/article/foundry-deployment-types)：各部署类型的数据处理范围与计费方式。
+- [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)：按 Token 与 PTU 的计费规则。
+- [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：上线前的容量核对与 429 处理。
+- [企业知识问答场景](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)：本页 RAG 成本假设所对应的典型场景。
 
 ## 限制
 

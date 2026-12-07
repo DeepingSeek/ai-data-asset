@@ -19,11 +19,11 @@ read_scope: 仅元数据
 
 ## 前提
 
-- 回归集已建立，覆盖主要场景和此前的失败案例，见[评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)。
+- 回归集已建立，覆盖主要场景和此前的失败案例，见[评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)。
 - 生产版本有完整记录：提示词版本、模型部署及其版本、索引版本、工具定义版本。
 - 生产版本在同一回归集上的评测结果已保存，作为基线。
 - 基线与候选版本使用相同的评测器、阈值和运行参数。
-- 变更已按[需求变更与范围控制](../交付规划与项目治理/fde-change-control.md)登记。
+- 变更已按[需求变更与范围控制](https://docs.lunalight.top/article/fde-change-control)登记。
 
 ## 触发矩阵
 
@@ -42,7 +42,7 @@ read_scope: 仅元数据
 2. 在相同的运行参数下分别运行生产版本和候选版本。
 3. 按场景、难度和风险等级分别汇总，不只看总分。
 4. 统计两类样本数：从通过变为失败的样本，以及从失败变为通过的样本。两个数字要同时看。
-5. 抽样复核退化的样本，确认是评测器误判还是真实退化，复核方法见[人工评测操作规程](../../评测与运行治理/应用与智能体评测/eval-human-review-sop.md)。
+5. 抽样复核退化的样本，确认是评测器误判还是真实退化，复核方法见[人工评测操作规程](https://docs.lunalight.top/article/eval-human-review-sop)。
 
 ## 退化的判定
 
@@ -58,7 +58,7 @@ read_scope: 仅元数据
 1. 归类退化样本，判断由哪一类变化导致：提示词、模型、知识库或工具定义。
 2. 若可以回退，恢复上一版本的提示词、部署或索引，重新运行回归，确认结果回到基线。
 3. 若需要修正，修改后按同一流程重跑全量回归，不沿用修改前的结果。
-4. 若接受退化，写明退化类别、影响范围、接受人和复审日期，并记入[上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)的审批材料。
+4. 若接受退化，写明退化类别、影响范围、接受人和复审日期，并记入[上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)的审批材料。
 
 ## 验证
 
@@ -73,7 +73,7 @@ read_scope: 仅元数据
 | 总分持平，某类样本明显下降 | 总分掩盖了类别退化 | 按类别汇总，检查该类别的样本 |
 | 知识库更新后有据率下降 | 新文档分块不合理，或旧引用失效 | 检查检索命中记录，核验引用 |
 | 工具定义变更后大量调用失败 | 工具描述与实际参数不一致 | 对照工具定义与实际调用参数，修正描述 |
-| 回归集全部通过，线上反馈变差 | 回归集未覆盖线上真实输入 | 把线上反馈补入回归集，见[用户反馈闭环](fde-feedback-loop.md) |
+| 回归集全部通过，线上反馈变差 | 回归集未覆盖线上真实输入 | 把线上反馈补入回归集，见[用户反馈闭环](https://docs.lunalight.top/article/fde-feedback-loop) |
 
 ## 回滚或清理
 
@@ -88,11 +88,11 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)：门禁指标与阈值的写法，判定规则应与其中的门禁指标一致。
-- [运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md)：在平台中运行评测并比较结果的操作入口。
-- [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)：回归集的样本来源、字段与版本管理。
-- [上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)：有条件通过或接受退化的结论进入上线评审的方式。
-- [用户反馈闭环](fde-feedback-loop.md)：线上投诉如何转为回归案例。
+- [上线门禁](https://docs.lunalight.top/article/eval-release-gates)：门禁指标与阈值的写法，判定规则应与其中的门禁指标一致。
+- [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)：在平台中运行评测并比较结果的操作入口。
+- [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)：回归集的样本来源、字段与版本管理。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：有条件通过或接受退化的结论进入上线评审的方式。
+- [用户反馈闭环](https://docs.lunalight.top/article/fde-feedback-loop)：线上投诉如何转为回归案例。
 
 ## 参考来源
 

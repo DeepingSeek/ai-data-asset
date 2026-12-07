@@ -27,7 +27,7 @@ read_scope: 正文已读
 | 概念 | 含义 | 要点 |
 | --- | --- | --- |
 | Evaluator（评估器） | 评分方法 | 有的是确定性计算，有的由 judge 模型打分并给出解释；可用内置或自定义 |
-| Tracing（追踪） | 记录 LLM 调用、工具调用、agent 决策与服务依赖 | 基于 OpenTelemetry；支持的框架见 [追踪与监控](../追踪与监控/foundry-tracing-monitoring.md) |
+| Tracing（追踪） | 记录 LLM 调用、工具调用、agent 决策与服务依赖 | 基于 OpenTelemetry；支持的框架见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring) |
 | Red teaming（红队测试） | 用模拟攻击探测安全与安全性漏洞 | AI red teaming agent 基于 PyRIT 框架；结果需人工复核后才能判定为真实风险 |
 | Continuous evaluation（持续评测） | 对生产流量按采样率评测 | 上线后使用 |
 | Scheduled evaluation（定期评测） | 用固定测试集定期评测，发现系统漂移 | 上线后使用 |
@@ -48,9 +48,9 @@ read_scope: 正文已读
 
 1. 准备输入：使用自带的评测数据集，或让 agent 对测试输入生成回复；也可以直接评测线上追踪（trace）。
 2. 采集执行过程：追踪记录 LLM 调用、工具调用、agent 决策与服务依赖。
-3. 选择评测层级：`turn` 逐个 agent 回复打分；`conversation` 对整段对话打分，只支持 messages 格式数据。层级取值与数据格式见 [评测指标与方法](eval-metrics-methods.md) 的“评测层级”。
+3. 选择评测层级：`turn` 逐个 agent 回复打分；`conversation` 对整段对话打分，只支持 messages 格式数据。层级取值与数据格式见 [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods) 的“评测层级”。
 4. 运行 evaluator：确定性评测器直接计算；AI 辅助评测器由 judge 模型打分，并给出解释。
-5. 汇总与比较：与上一版本的基线比较，比较方法见 [上线门禁与回归](eval-release-gates.md) 的“通过标准”。
+5. 汇总与比较：与上一版本的基线比较，比较方法见 [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) 的“通过标准”。
 6. 上线后回流：持续评测对生产流量按采样率评测，定期评测用固定测试集检测漂移；失败的线上会话补入样例集。
 
 ## 关键决策
@@ -84,13 +84,13 @@ read_scope: 正文已读
 | Tool Output Utilization | 是否正确理解并使用工具返回结果 |
 | Tool Call Success | 工具调用是否在技术层面成功执行 |
 
-![图：Agent 相关 evaluator 按观察范围分组，工具类只用于单轮，任务完成与满意度也支持整段对话（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/eval-agent-methods-01.png)
+![图：Agent 相关 evaluator 按观察范围分组，工具类只用于单轮，任务完成与满意度也支持整段对话](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/eval-agent-methods-01.png)
 
 Intent Resolution、Task Adherence 与工具类 evaluator 只用于单轮范围。Task Completion 与 Customer Satisfaction 同时支持整段对话。
 
 批量组合型 evaluator 把多项判断合并为一次 judge 调用：Output Quality 合并流畅度、连贯性、意图解析、任务遵循、有据性与任务完成；Tool Use Quality 合并五个工具类 evaluator。
 
-各类应用的 evaluator 组合（含 Agent 应用）见 [评测指标与方法](eval-metrics-methods.md) 的“按应用类型组合”。
+各类应用的 evaluator 组合（含 Agent 应用）见 [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods) 的“按应用类型组合”。
 
 ## 失败模式
 
@@ -98,8 +98,8 @@ Intent Resolution、Task Adherence 与工具类 evaluator 只用于单轮范围�
 | --- | --- | --- |
 | 评测器与任务不匹配 | 只用通用质量指标评测需要调用工具的任务，工具参数错误不会反映在分数上 | 补充工具类与任务类 evaluator，见“Agent 相关 evaluator” |
 | 评测层级用错 | 对需要整段对话才能判断的任务只做单轮评测；或对 query-and-response 数据设为 conversation | 按任务范围与数据格式选层级；conversation 需要 messages 格式 |
-| 评测数据与线上分布不一致 | 样例集多为单轮短问题，线上是多轮长对话，离线分数达标而线上失败 | 把线上失败会话补入样例集，见 [上线门禁与回归](eval-release-gates.md) 的“样例集准备” |
-| judge 模型偏差 | 评审模型对某类回答偏严或偏松，分数直接比较会得出错误结论 | 与人工抽检对照后再采信，见 [上线门禁与回归](eval-release-gates.md) 的“人工评测” |
+| 评测数据与线上分布不一致 | 样例集多为单轮短问题，线上是多轮长对话，离线分数达标而线上失败 | 把线上失败会话补入样例集，见 [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) 的“样例集准备” |
+| judge 模型偏差 | 评审模型对某类回答偏严或偏松，分数直接比较会得出错误结论 | 与人工抽检对照后再采信，见 [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) 的“人工评测” |
 
 ## 限制
 

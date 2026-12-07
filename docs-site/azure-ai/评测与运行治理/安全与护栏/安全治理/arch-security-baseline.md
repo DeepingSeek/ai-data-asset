@@ -29,7 +29,7 @@ volatility: high
 | 类别 | 应包含的内容 |
 | --- | --- |
 | 监管合规 | 按行业与地域要求评估工作负载；用 Microsoft Defender for Cloud 的监管合规面板发现不合规项 |
-| 架构组件 | 网络、身份、计算、数据的技术控制；参考平台基线并补齐缺失项。Azure Policy 与区域控制见 [Landing Zone 与 CAF](../../../架构与选型/Landing%20Zone%20与区域/arch-landing-zone-caf.md)，身份与访问见 [身份、RBAC 与策略](../../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md)，网络见 [网络隔离](../../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-network-isolation.md) |
+| 架构组件 | 网络、身份、计算、数据的技术控制；参考平台基线并补齐缺失项。Azure Policy 与区域控制见 [Landing Zone 与 CAF](https://docs.lunalight.top/article/arch-landing-zone-caf)，身份与访问见 [身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)，网络见 [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) |
 | 开发流程 | 系统分级、允许使用的资源类型、资源跟踪、策略强制；威胁建模、静态检查、漏洞扫描的频率 |
 | 运维 | 威胁检测与告警、事件响应流程、备份与恢复计划、数据泄露预案 |
 | 培训 | 基础安全培训与角色培训，演练参与情况纳入基线 |
@@ -52,7 +52,7 @@ volatility: high
 | 风险评估 | 每类资产的风险与优先级 |
 | 合规要求 | 法规与行业标准映射到资产 |
 | 配置标准 | 每类资产的安全配置，尽量模板化、自动化 |
-| 访问控制与认证 | 角色分配与认证要求，从最小权限起步；Foundry 中的角色见[身份、RBAC 与策略](../../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md) |
+| 访问控制与认证 | 角色分配与认证要求，从最小权限起步；Foundry 中的角色见[身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac) |
 | 补丁管理 | 各资源类型的版本与补丁节奏 |
 | 文档与沟通 | 配置、策略、流程文档，并通知相关方 |
 | 执行与问责 | 不合规的处理机制与责任人 |
@@ -68,16 +68,16 @@ volatility: high
 
 | 控制项 | 参考架构中的做法 | 细节 |
 | --- | --- | --- |
-| 身份与访问 | 托管标识按资源与项目拆分；连接尽量项目级并优先使用 Entra ID；最小权限角色，高风险工具调用要求审批 | [身份、RBAC 与策略](../../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md) |
-| 内容安全 | 为每个模型部署绑定内容过滤策略（护栏），自定义策略以代码管理 | [护栏策略](foundry-guardrail-policy.md)；[内容安全概览](../内容安全/content-safety-overview.md) |
+| 身份与访问 | 托管标识按资源与项目拆分；连接尽量项目级并优先使用 Entra ID；最小权限角色，高风险工具调用要求审批 | [身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac) |
+| 内容安全 | 为每个模型部署绑定内容过滤策略（护栏），自定义策略以代码管理 | [护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)；[内容安全概览](https://docs.lunalight.top/article/content-safety-overview) |
 | 会话归属校验 | 应用每次请求都校验会话归属，不信任客户端传入的会话 ID | 应用层控制，本页不展开 |
-| Azure Policy | 禁用本地认证，要求私有端点与 NSG，要求客户管理密钥，限制区域与资源类型 | [Landing Zone 与 CAF](../../../架构与选型/Landing%20Zone%20与区域/arch-landing-zone-caf.md) |
-| 网络隔离 | 私有端点与出站控制 | [网络隔离](../../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-network-isolation.md) |
+| Azure Policy | 禁用本地认证，要求私有端点与 NSG，要求客户管理密钥，限制区域与资源类型 | [Landing Zone 与 CAF](https://docs.lunalight.top/article/arch-landing-zone-caf) |
+| 网络隔离 | 私有端点与出站控制 | [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) |
 | Microsoft Purview | 可选；提供审计与敏感数据分类。应用层 DLP 拦截需另配 Purview Policy Middleware | 见参考架构的 Microsoft Purview 说明 |
 | WAF 调优 | 对聊天正文字段做排除，不整体关闭规则 | 应用网关层控制 |
 | DDoS 防护 | 建议在 Application Gateway 公网 IP 上启用 | 网络层控制 |
 
-![图：AI 工作负载的参考架构控制项，包括身份与访问、内容安全、会话归属校验、Azure Policy、网络隔离、Microsoft Purview、WAF 与 DDoS 防护（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-security-baseline-01.png)
+![图：AI 工作负载的参考架构控制项，包括身份与访问、内容安全、会话归属校验、Azure Policy、网络隔离、Microsoft Purview、WAF 与 DDoS 防护](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-security-baseline-01.png)
 
 ## 失败模式
 
@@ -94,8 +94,8 @@ volatility: high
 ## 相关页面
 
 - Foundry 安全基线参考架构：[Baseline Microsoft Foundry Chat](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat)
-- 负责任 AI 与内容安全治理：[负责任 AI 与内容安全治理](responsible-ai-governance.md)
-- 风险清单与 Azure 控制映射：[OWASP LLM Top 10 对照](security-owasp-llm-top10.md)
+- 负责任 AI 与内容安全治理：[负责任 AI 与内容安全治理](https://docs.lunalight.top/article/responsible-ai-governance)
+- 风险清单与 Azure 控制映射：[OWASP LLM Top 10 对照](https://docs.lunalight.top/article/security-owasp-llm-top10)
 
 ## 限制
 

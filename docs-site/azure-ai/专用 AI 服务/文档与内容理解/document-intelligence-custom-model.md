@@ -36,8 +36,8 @@ read_scope: 正文已读
 
 不适用：
 
-- 标准单据且预置模型的字段已满足要求。直接使用[文档智能快速开始](document-intelligence-quickstart.md)中的预置模型即可。
-- 需要生成式摘要，或输入为音频、视频。这类需求见[内容理解概览](content-understanding-overview.md)。
+- 标准单据且预置模型的字段已满足要求。直接使用[文档智能快速开始](https://docs.lunalight.top/article/document-intelligence-quickstart)中的预置模型即可。
+- 需要生成式摘要，或输入为音频、视频。这类需求见[内容理解概览](https://docs.lunalight.top/article/content-understanding-overview)。
 - 只需要开放式问答或跨文档推理。文档智能只负责字段与结构的抽取。
 
 ## 两种抽取模型
@@ -66,7 +66,7 @@ read_scope: 正文已读
 
 **选择方式**：单一抽取模型即可处理时，直接调用该模型。需要类型置信度检查、排除未知文档或分别处理文件中的多份文档时，考虑独立分类器。需要单次调用完成类型路由时，考虑组合模型；v4.0 组合流程不支持忽略文档类型。
 
-![图：自定义模型的选择：单一模型可用时直接调用，需要类型检查或分别处理多份文档时用独立分类器，需要单次路由时用组合模型（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/document-intelligence-custom-model-01.png)
+![图：自定义模型的选择：单一模型可用时直接调用，需要类型检查或分别处理多份文档时用独立分类器，需要单次路由时用组合模型](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/document-intelligence-custom-model-01.png)
 
 组合模型会对输入的所有页面执行分类，再按路由到抽取模型的页面计费。计费方式与版本差异见[组合模型页面](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/train/composed-models)。
 
@@ -103,7 +103,7 @@ read_scope: 正文已读
 
 置信度表示模型对某个字段预测正确的估计概率，并非所有字段都返回置信度。检查键值抽取时，也要检查文字识别结果的置信度；文字识别置信度不影响键值抽取置信度。自定义模型的字段、文字与表格置信度随模型类型和 API 版本而不同，解读方法见[官方置信度说明](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence)。
 
-复核阈值、抽检比例与复核流程，见[文档处理](../../场景与案例/智能文档处理/scenario-document-processing.md)。
+复核阈值、抽检比例与复核流程，见[文档处理](https://docs.lunalight.top/article/scenario-document-processing)。
 
 ## 限制
 

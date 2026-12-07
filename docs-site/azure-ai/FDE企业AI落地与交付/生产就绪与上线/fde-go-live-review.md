@@ -33,14 +33,14 @@ read_scope: 仅元数据
 | 回滚计划与演练记录 | 触发条件、执行人、回滚步骤、演练结果 | 应用负责人、运维负责人 |
 | 成本估算与预算告警 | 单任务成本基线、预算与超限动作 | 业务负责人 |
 | 用户支持与交接安排 | 支持渠道、升级路径、知识转移清单 | 实施工程师 |
-| 生产就绪检查结果 | 检查项的结论与未通过项的处理方式，见 [生产就绪检查清单](fde-production-readiness-checklist.md) | 应用负责人 |
+| 生产就绪检查结果 | 检查项的结论与未通过项的处理方式，见 [生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist) | 应用负责人 |
 
 ## 步骤
 
-![图：五道门禁按固定顺序核对，任一未通过即停在该门禁并判定不上线（例外见排错），结论三选一（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-go-live-review-01.png)
+![图：五道门禁按固定顺序核对，任一未通过即停在该门禁并判定不上线（例外见排错），结论三选一](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-go-live-review-01.png)
 
 1. 组织评审。应用负责人担任召集人，参会角色包括评测负责人、安全负责人、平台团队、运维负责人和业务负责人。决策人在评审前指定，并写入评审记录。证据包在评审前发给全体参会人。
-2. 按门禁顺序逐项核对。每道门禁由对应负责人说明证据并给出结论。门禁的通过标准在 [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md) 中定义，此处只说明评审流程。
+2. 按门禁顺序逐项核对。每道门禁由对应负责人说明证据并给出结论。门禁的通过标准在 [上线门禁](https://docs.lunalight.top/article/eval-release-gates) 中定义，此处只说明评审流程。
 
 | 顺序 | 门禁 | 评审时要看的证据 | 负责人 |
 | --- | --- | --- | --- |
@@ -73,7 +73,7 @@ read_scope: 仅元数据
 | 回滚可执行 | 回滚步骤在预生产或等效环境演练过，演练结果在证据包中 | 查看演练记录 |
 | 决策可追溯 | 结论、决策人、条件与复审日期在记录中一致，不存在只口头说明的结论 | 对照评审记录与证据包 |
 
-初次开放按灰度范围进行，扩大范围的条件写入上线记录。验证项未通过时，暂停扩大范围，并按 [AI 应用事件处置与回滚](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md) 处理。
+初次开放按灰度范围进行，扩大范围的条件写入上线记录。验证项未通过时，暂停扩大范围，并按 [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response) 处理。
 
 ## 排错
 
@@ -82,7 +82,7 @@ read_scope: 仅元数据
 | 门禁争议：评测结果接近门槛，业务方要求先上线 | 以门禁记录中预先定义的门槛为准，不在评审现场临时修改门槛。需要例外时，结论为有条件上线，或由决策人书面接受风险，并写明风险内容、影响范围和复审日期。安全与护栏门禁的例外须由安全负责人书面同意。 |
 | 证据不全：某项证据缺失，或只有口头说明 | 缺失证据按未通过处理。缺失的是建议项证据，可作为有条件上线的遗留项记录；缺失的是门禁或必须项证据，结论为不上线，补齐后重新评审。 |
 | 评审中发现新风险：例如新增数据源未经过数据边界检查 | 暂停结论，回到对应环节补做检查。风险等级和影响范围未评估前，不以“下次处理”记入遗留项。 |
-| 上线后质量下降，但评测结果为通过 | 按事件处置流程处理，并对照回归集是否覆盖该类问题。把新出现的失败样本脱敏后纳入回归集，见 [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)。 |
+| 上线后质量下降，但评测结果为通过 | 按事件处置流程处理，并对照回归集是否覆盖该类问题。把新出现的失败样本脱敏后纳入回归集，见 [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)。 |
 
 ## 回滚或清理
 
@@ -96,22 +96,22 @@ read_scope: 仅元数据
 ## 限制
 
 - 评审流程是本栏目采用的工作方法，不是行业标准。已有的变更委员会或合规审批可以与本流程合并，但不能替代其法律或合同要求。
-- 门禁的通过标准在 [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md) 中定义，此处不重复门槛数值。
+- 门禁的通过标准在 [上线门禁](https://docs.lunalight.top/article/eval-release-gates) 中定义，此处不重复门槛数值。
 - 监控、告警与发布的产品操作以官方页面为准，站内入口见相关页面。
-- 评审不替代事故响应。上线后出现的事件按 [AI 应用事件处置与回滚](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md) 处理。
+- 评审不替代事故响应。上线后出现的事件按 [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response) 处理。
 
 ## 相关页面
 
-- [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)：五道上线门禁的顺序与通过标准。
-- [人工评测操作规程](../../评测与运行治理/应用与智能体评测/eval-human-review-sop.md)：人工复核与裁决的工作规程。
-- [内容安全概览](../../评测与运行治理/安全与护栏/内容安全/content-safety-overview.md)：安全与护栏门禁的基础配置。
-- [可观测性概览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md)：上线后监控的数据来源。
-- [追踪与监控](../../评测与运行治理/追踪与监控/foundry-tracing-monitoring.md)：追踪与仪表板的配置入口。
-- [AI 应用事件处置与回滚](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)：上线后事件与回滚的处理流程。
-- [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)：回归集的来源与脱敏要求。
-- [生产就绪检查清单](fde-production-readiness-checklist.md)：上线评审前的检查项与证据要求。
-- [Agent 上线前的工具权限、人工确认与审计评审](fde-agent-prelaunch-review.md)：Agent 类系统的上线前评审清单。
-- [生产发布、灰度验证与回滚](fde-release-canary-rollback.md)：通过评审后的发布过程与回滚演练。
+- [上线门禁](https://docs.lunalight.top/article/eval-release-gates)：五道上线门禁的顺序与通过标准。
+- [人工评测操作规程](https://docs.lunalight.top/article/eval-human-review-sop)：人工复核与裁决的工作规程。
+- [内容安全概览](https://docs.lunalight.top/article/content-safety-overview)：安全与护栏门禁的基础配置。
+- [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)：上线后监控的数据来源。
+- [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)：追踪与仪表板的配置入口。
+- [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response)：上线后事件与回滚的处理流程。
+- [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)：回归集的来源与脱敏要求。
+- [生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)：上线评审前的检查项与证据要求。
+- [Agent 上线前的工具权限、人工确认与审计评审](https://docs.lunalight.top/article/fde-agent-prelaunch-review)：Agent 类系统的上线前评审清单。
+- [生产发布、灰度验证与回滚](https://docs.lunalight.top/article/fde-release-canary-rollback)：通过评审后的发布过程与回滚演练。
 
 ## 参考来源
 

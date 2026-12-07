@@ -14,7 +14,7 @@ read_scope: 正文已读
 
 # Foundry 编码助手 Skill
 
-Microsoft Foundry Skill（`microsoft-foundry`）为编码助手提供一组 Foundry 工作流指引。GitHub Copilot、Copilot CLI、Claude Code 等助手，借助它按统一的方式完成部署、评测、追踪分析和排错。它是开发期的工具，不属于智能体运行时的组件。运行时 Skills 的通用概念见 [Skills 概念](../../智能体工程/MCP、A2A%20与%20Skills/skills-concepts.md)。
+Microsoft Foundry Skill（`microsoft-foundry`）为编码助手提供一组 Foundry 工作流指引。GitHub Copilot、Copilot CLI、Claude Code 等助手，借助它按统一的方式完成部署、评测、追踪分析和排错。它是开发期的工具，不属于智能体运行时的组件。运行时 Skills 的通用概念见 [Skills 概念](https://docs.lunalight.top/article/skills-concepts)。
 
 ## 解决的典型问题
 
@@ -50,9 +50,9 @@ Microsoft Foundry Skill（`microsoft-foundry`）为编码助手提供一组 Foun
 4. 优先使用结构化的 Foundry 和 Azure MCP 工具。
 5. 只有无法解析时，才向用户追问缺失的值。
 
-![图：编码助手调用 Foundry 工具的顺序，开发者批准计划与命令后才执行（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-coding-assistant-skill-01.png)
+![图：编码助手调用 Foundry 工具的顺序，开发者批准计划与命令后才执行](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-coding-assistant-skill-01.png)
 
-Skill 支持两类智能体：prompt agent（由模型部署和提示词配置）和 hosted agent（容器化运行的自定义代码）。智能体类型的说明见 [Agent 类型对比](../Agent%20Service/foundry-agent-types.md)。
+Skill 支持两类智能体：prompt agent（由模型部署和提示词配置）和 hosted agent（容器化运行的自定义代码）。智能体类型的说明见 [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)。
 
 ## 能力范围
 

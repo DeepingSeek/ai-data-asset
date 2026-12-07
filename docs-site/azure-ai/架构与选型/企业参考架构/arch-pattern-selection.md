@@ -26,7 +26,7 @@ volatility: medium
 
 ## 适用与不适用
 
-本页用于立项阶段的架构层级选择，在估算成本与评估风险前使用。具体产品与 SDK 的选择见 [Agent 类型对比](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-agent-types.md) 与 [部署类型与区域范围](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md)。
+本页用于立项阶段的架构层级选择，在估算成本与评估风险前使用。具体产品与 SDK 的选择见 [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) 与 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。
 
 ## 复杂度分级
 
@@ -45,13 +45,13 @@ volatility: medium
 
 先判断单次调用或固定检索能否满足任务，再评估智能体层级：
 
-![图：从直接模型调用到多智能体编排，逐层升级的判断顺序（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-pattern-selection-01.png)
+![图：从直接模型调用到多智能体编排，逐层升级的判断顺序](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-pattern-selection-01.png)
 
 1. 提示词能完成的单步任务，使用直接模型调用。
-2. 问题能对应一次固定检索，用标准 RAG。参考 [RAG 参考架构](../../RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md)。
-3. 查询需要按需选择工具、数据源或多步检索，用单智能体。工具调用见 [工具调用与结构化输出](../../智能体工程/工具调用与结构化输出/agents-tool-calling.md)。
-4. 当单智能体因提示复杂、工具过多或安全边界要求而无法可靠完成时，再评估多智能体编排。该判断是架构取舍，不是产品能力承诺。模式选择见[单智能体与多智能体](../../智能体工程/编排与多智能体/agents-single-vs-multi.md)。
-5. 层级确定后，再决定实现方式：声明式智能体或托管智能体，见 [Agent 类型对比](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-agent-types.md)。
+2. 问题能对应一次固定检索，用标准 RAG。参考 [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)。
+3. 查询需要按需选择工具、数据源或多步检索，用单智能体。工具调用见 [工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)。
+4. 当单智能体因提示复杂、工具过多或安全边界要求而无法可靠完成时，再评估多智能体编排。该判断是架构取舍，不是产品能力承诺。模式选择见[单智能体与多智能体](https://docs.lunalight.top/article/agents-single-vs-multi)。
+5. 层级确定后，再决定实现方式：声明式智能体或托管智能体，见 [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)。
 
 ## 关键决策
 

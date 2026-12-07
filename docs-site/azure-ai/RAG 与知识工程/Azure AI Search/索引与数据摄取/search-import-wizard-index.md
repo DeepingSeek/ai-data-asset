@@ -15,7 +15,7 @@ read_scope: 正文已读
 
 # 用导入数据向导创建向量检索索引
 
-在 Azure 门户的“导入数据”向导中，从支持的数据源创建带分块与向量化的检索索引，并执行混合查询验证。向导使用内置分块设置；需要控制切分时，改用[分块与向量化操作](../../数据准备/rag-chunking-vectorization.md)，分块方法的选择见[分块方案对比](../../数据准备/rag-chunking-comparison.md)。
+在 Azure 门户的“导入数据”向导中，从支持的数据源创建带分块与向量化的检索索引，并执行混合查询验证。向导使用内置分块设置；需要控制切分时，改用[分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization)，分块方法的选择见[分块方案对比](https://docs.lunalight.top/article/rag-chunking-comparison)。
 
 ## 解决的典型问题
 
@@ -70,13 +70,13 @@ read_scope: 正文已读
 | 技能集 | 包含分块（Text Split 技能）与向量化（嵌入技能）；通过索引投影把分块映射到子索引 |
 | 索引器 | 驱动索引管道，并保存字段映射 |
 
-![图：导入向导生成的数据源、索引器、技能集与索引，从存储经分块与向量化写入索引（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-import-wizard-index-01.png)
+![图：导入向导生成的数据源、索引器、技能集与索引，从存储经分块与向量化写入索引](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-import-wizard-index-01.png)
 
 默认字段为 `chunk_id`（文档键）、`parent_id`、`chunk`、`title` 与文本向量字段 `text_vector`。需要额外字段时，在高级设置中添加；默认字段的属性不能修改。
 
 ## 分块
 
-向导内置分块，不提供参数配置入口。参数取值以[导入数据向导文档](https://learn.microsoft.com/en-us/azure/search/search-get-started-portal-import-vectors)为准。需要控制分块大小、重叠或切分方式时，改用[分块与向量化操作](../../数据准备/rag-chunking-vectorization.md)中的自建流程，并按[分块方案对比](../../数据准备/rag-chunking-comparison.md)选择方法。
+向导内置分块，不提供参数配置入口。参数取值以[导入数据向导文档](https://learn.microsoft.com/en-us/azure/search/search-get-started-portal-import-vectors)为准。需要控制分块大小、重叠或切分方式时，改用[分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization)中的自建流程，并按[分块方案对比](https://docs.lunalight.top/article/rag-chunking-comparison)选择方法。
 
 ## 排错
 

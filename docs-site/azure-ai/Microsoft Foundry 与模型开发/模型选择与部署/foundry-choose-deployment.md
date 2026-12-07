@@ -49,19 +49,19 @@ read_scope: 正文已读
 | 大批量、非实时的异步任务 | Global Batch 或 Data Zone Batch（需模型支持） |
 | 微调模型的临时评估 | Developer（无 SLA） |
 
-各类型的数据处理范围、计费方式和区域检查要点，见 [部署类型与区域范围](foundry-deployment-types.md)。
+各类型的数据处理范围、计费方式和区域检查要点，见 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。
 
 ## 配额超限时
 
 先确认所用部署类型的配额池范围，再决定怎么处理。
 
-![图：配额超限时先确认配额池范围，再按重试、申请与评估其他类型的顺序处理（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-choose-deployment-01.png)
+![图：配额超限时先确认配额池范围，再按重试、申请与评估其他类型的顺序处理](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-choose-deployment-01.png)
 
 - **Global Standard**：同一模型与版本的部署共享订阅内所有区域的配额池。换区域不会增加可用配额。
 - **Data Zone Standard**：配额池按数据区划分。换到另一个数据区会改变数据处理范围，不能当作配额问题的解决办法。
 - **Provisioned（预留）**：PTU 配额按订阅、区域和部署类型分别计算。换区域需要重新确认配额与容量。
 
-处理顺序：先按 [配额与速率限制](aoai-quotas-rate-limits.md) 中的 429 步骤做重试与用量检查；需要更多配额时提交申请；配额和容量都不满足时，再评估改用其他部署类型。
+处理顺序：先按 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) 中的 429 步骤做重试与用量检查；需要更多配额时提交申请；配额和容量都不满足时，再评估改用其他部署类型。
 
 ## 排错
 
@@ -86,9 +86,9 @@ read_scope: 正文已读
 
 ## 相关页面
 
-- [部署类型与区域范围](foundry-deployment-types.md)：各部署类型的数据处理范围、计费方式与区域检查要点。
-- [配额与速率限制](aoai-quotas-rate-limits.md)：配额池范围、等级与 429 处理。
-- [计费与成本](aoai-billing-cost.md)：按令牌计费与预留 PTU 计费的差异。
+- [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)：各部署类型的数据处理范围、计费方式与区域检查要点。
+- [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：配额池范围、等级与 429 处理。
+- [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)：按令牌计费与预留 PTU 计费的差异。
 
 ## 参考来源
 

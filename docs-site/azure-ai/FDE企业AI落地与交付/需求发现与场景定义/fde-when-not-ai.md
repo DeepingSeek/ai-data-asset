@@ -26,9 +26,9 @@ read_scope: 仅元数据
 | 情况 | 识别信号 | 替代方案 |
 | --- | --- | --- |
 | 规则系统可以精确完成 | 判断条件能写成明确分支；同一输入必须得到同一结果；业务方能写出判定表 | 判定表、规则引擎、工作流审批节点、表单校验。输出可审计，由业务负责人与实施工程师共同维护 |
-| 搜索或报表即可满足 | 用户要找文件、查记录、看指标；问题能用关键词、筛选条件或固定报表表达 | 企业搜索（如 Azure AI Search 的关键词查询与筛选）、BI 报表、固定查询页面。检索类型的能力范围见[检索类型](../../RAG%20与知识工程/Azure%20AI%20Search/检索与排序/search-retrieval-types.md) |
-| 数据尚未准备好 | 关键数据在纸质单据、个人表格或无主系统中；没有明确的访问权限；抽样后数据质量不合格 | 先做数据治理：指定数据负责人，统一字段，清洗历史数据，明确访问范围。完成后再进入[现状评估](fde-readiness-assessment.md) |
-| 高风险动作需要自动执行 | 动作会改变资金、合同、人事、患者或客户的正式记录，且错误难以撤销 | AI 只生成建议或草稿，执行由既有审批完成。必须让模型调用工具时，先按工具权限、人工确认与审计要求设计，参见[工具滥用防护](../../智能体工程/可靠性与安全边界/security-tool-abuse-protection.md) |
+| 搜索或报表即可满足 | 用户要找文件、查记录、看指标；问题能用关键词、筛选条件或固定报表表达 | 企业搜索（如 Azure AI Search 的关键词查询与筛选）、BI 报表、固定查询页面。检索类型的能力范围见[检索类型](https://docs.lunalight.top/article/search-retrieval-types) |
+| 数据尚未准备好 | 关键数据在纸质单据、个人表格或无主系统中；没有明确的访问权限；抽样后数据质量不合格 | 先做数据治理：指定数据负责人，统一字段，清洗历史数据，明确访问范围。完成后再进入[现状评估](https://docs.lunalight.top/article/fde-readiness-assessment) |
+| 高风险动作需要自动执行 | 动作会改变资金、合同、人事、患者或客户的正式记录，且错误难以撤销 | AI 只生成建议或草稿，执行由既有审批完成。必须让模型调用工具时，先按工具权限、人工确认与审计要求设计，参见[工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection) |
 | 无法建立可量化的质量验收标准 | 业务方说不清“好”的标准；无法为典型输入写出期望输出；评测样本取不到 | 先定义标准：选取典型样本，由业务专家给出期望结果，建立基线。标准建立前只做小范围的人工辅助试用，不宣称效果 |
 
 ## 权衡
@@ -54,9 +54,9 @@ read_scope: 仅元数据
 3. 数据有负责人、可访问、有样本：不满足时先做数据治理，暂停生成式方案。
 4. 输出会直接执行正式动作：只生成建议，保留人工确认，并完成工具权限与审计评审。
 5. 能写出可测量的验收标准与样本：不满足时先定义标准，不进入 PoC。
-6. 以上均不触发：进入[场景筛选与评分](fde-use-case-scoring.md)，再决定采用 RAG、生成或 Agent 的形态。
+6. 以上均不触发：进入[场景筛选与评分](https://docs.lunalight.top/article/fde-use-case-scoring)，再决定采用 RAG、生成或 Agent 的形态。
 
-![图：五道判断依次筛查场景，命中即采用替代方案，均未命中才进入场景筛选与评分（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-when-not-ai-01.png)
+![图：五道判断依次筛查场景，命中即采用替代方案，均未命中才进入场景筛选与评分](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-when-not-ai-01.png)
 
 多数真实场景是混合方案：规则处理确定的部分，搜索提供依据，生成式能力只处理剩余部分。
 
@@ -68,13 +68,13 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [检索类型](../../RAG%20与知识工程/Azure%20AI%20Search/检索与排序/search-retrieval-types.md)：搜索替代方案的能力范围。
-- [工具滥用防护](../../智能体工程/可靠性与安全边界/security-tool-abuse-protection.md)：高风险工具调用的防护要求。
-- [RAG 参考架构](../../RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md)：确认需要检索增强后使用。
-- [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)：验收标准的样本来源。
-- [需求发现方法](fde-discovery-method.md)：本栏目的前一步。
-- [场景筛选与评分](fde-use-case-scoring.md)：本栏目的后一步。
-- [AI 项目启动前的现状评估清单](fde-readiness-assessment.md)：本栏目的后一步。
+- [检索类型](https://docs.lunalight.top/article/search-retrieval-types)：搜索替代方案的能力范围。
+- [工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)：高风险工具调用的防护要求。
+- [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)：确认需要检索增强后使用。
+- [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)：验收标准的样本来源。
+- [需求发现方法](https://docs.lunalight.top/article/fde-discovery-method)：本栏目的前一步。
+- [场景筛选与评分](https://docs.lunalight.top/article/fde-use-case-scoring)：本栏目的后一步。
+- [AI 项目启动前的现状评估清单](https://docs.lunalight.top/article/fde-readiness-assessment)：本栏目的后一步。
 
 ## 参考来源
 

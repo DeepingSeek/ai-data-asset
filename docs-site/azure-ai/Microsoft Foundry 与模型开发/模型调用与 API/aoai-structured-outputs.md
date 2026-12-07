@@ -126,7 +126,7 @@ response = client.chat.completions.create(
 )
 ```
 
-完整的函数调用往返流程见 [函数调用](aoai-function-calling.md)。
+完整的函数调用往返流程见 [函数调用](https://docs.lunalight.top/article/aoai-function-calling)。
 
 ## 编写 schema 的规则
 

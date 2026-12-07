@@ -21,24 +21,24 @@ Foundry 把智能体、模型和工具放在同一个资源提供程序命名空
 
 | 我想…… | 去哪里 |
 | --- | --- |
-| 选择服务，或判断该用哪类 AI 能力 | [选择适合的 Azure AI 能力](../../开始/选择适合的%20Azure%20AI%20能力/choose-azure-ai-service.md) |
-| 第一次调用模型 | [用 Responses API 完成第一次模型调用](../模型调用与%20API/aoai-first-call.md) |
-| 用 Chat Completions 调用模型 | [用 Chat Completions 完成模型调用](../模型调用与%20API/aoai-chat-completions.md) |
-| 生成文本向量 | [用嵌入模型生成向量](../模型调用与%20API/aoai-embeddings.md) |
-| 选择模型，并了解版本的生命周期 | [模型选择与生命周期](../模型选择与部署/foundry-model-selection-lifecycle.md) |
-| 选择部署方式 | [如何选择部署方式](../模型选择与部署/foundry-choose-deployment.md) |
-| 处理 429 或配额不足 | [配额与速率限制](../模型选择与部署/aoai-quotas-rate-limits.md) |
-| 创建第一个提示词智能体 | [创建 prompt agent](../Agent%20Service/foundry-prompt-agent-tutorial.md) |
-| 选择智能体类型 | [Agent 类型对比](../Agent%20Service/foundry-agent-types.md) |
-| 把托管智能体部署到 Foundry | [部署 hosted agent（azd）](../Agent%20Service/foundry-hosted-agent-azd.md) |
-| 为智能体添加工具 | [为 agent 添加工具](../Agent%20Service/foundry-add-agent-tools.md)、[Toolbox 与工具](../Agent%20Service/foundry-toolbox.md) |
-| 用代码创建资源 | [用 IaC 创建 Foundry 资源](../资源与开发工具/foundry-create-resource-iac.md) |
-| 配置身份、角色与网络 | [身份与 RBAC](../身份、网络与访问/foundry-identity-rbac.md)、[网络隔离](../身份、网络与访问/foundry-network-isolation.md) |
-| 理解资源、项目与部署之间的关系 | [资源、项目与部署的关系](foundry-resource-project-deployment.md) |
-| 检查数据保留与内容过滤 | [数据、隐私与内容过滤](../身份、网络与访问/foundry-data-privacy-filtering.md) |
-| 查看近期的功能变化、升级与退役 | [新特性与动态](foundry-updates-timeline.md) |
-| 从 Azure OpenAI 资源升级 | [从 Azure OpenAI 资源升级到 Foundry](../资源与开发工具/aoai-upgrade-to-foundry.md) |
-| 上线前做评测与门禁 | [上线门禁与回归](../../评测与运行治理/应用与智能体评测/eval-release-gates.md) |
+| 选择服务，或判断该用哪类 AI 能力 | [选择适合的 Azure AI 能力](https://docs.lunalight.top/article/choose-azure-ai-service) |
+| 第一次调用模型 | [用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call) |
+| 用 Chat Completions 调用模型 | [用 Chat Completions 完成模型调用](https://docs.lunalight.top/article/aoai-chat-completions) |
+| 生成文本向量 | [用嵌入模型生成向量](https://docs.lunalight.top/article/aoai-embeddings) |
+| 选择模型，并了解版本的生命周期 | [模型选择与生命周期](https://docs.lunalight.top/article/foundry-model-selection-lifecycle) |
+| 选择部署方式 | [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment) |
+| 处理 429 或配额不足 | [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) |
+| 创建第一个提示词智能体 | [创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial) |
+| 选择智能体类型 | [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) |
+| 把托管智能体部署到 Foundry | [部署 hosted agent（azd）](https://docs.lunalight.top/article/foundry-hosted-agent-azd) |
+| 为智能体添加工具 | [为 agent 添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)、[Toolbox 与工具](https://docs.lunalight.top/article/foundry-toolbox) |
+| 用代码创建资源 | [用 IaC 创建 Foundry 资源](https://docs.lunalight.top/article/foundry-create-resource-iac) |
+| 配置身份、角色与网络 | [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)、[网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) |
+| 理解资源、项目与部署之间的关系 | [资源、项目与部署的关系](https://docs.lunalight.top/article/foundry-resource-project-deployment) |
+| 检查数据保留与内容过滤 | [数据、隐私与内容过滤](https://docs.lunalight.top/article/foundry-data-privacy-filtering) |
+| 查看近期的功能变化、升级与退役 | [新特性与动态](https://docs.lunalight.top/article/foundry-updates-timeline) |
+| 从 Azure OpenAI 资源升级 | [从 Azure OpenAI 资源升级到 Foundry](https://docs.lunalight.top/article/aoai-upgrade-to-foundry) |
+| 上线前做评测与门禁 | [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) |
 
 ## 本章的阅读顺序
 
@@ -61,12 +61,12 @@ Foundry 把智能体、模型和工具放在同一个资源提供程序命名空
 | 评测与运行治理 | 评测指标、追踪、内容安全与护栏策略 | 评测与运行治理 |
 | 架构与选型 | 企业参考架构、Landing Zone、成本与容量规划 | 架构与选型 |
 | 专用 AI 服务 | 语音、翻译、视觉、文档智能等预构建服务 | 专用 AI 服务 |
-| 新特性与动态 | 官方更新说明与功能变化，按时间倒序 | [新特性与动态](foundry-updates-timeline.md) |
+| 新特性与动态 | 官方更新说明与功能变化，按时间倒序 | [新特性与动态](https://docs.lunalight.top/article/foundry-updates-timeline) |
 | MVP 实验室与资源 | 样例仓库、学习路线与社区入口 | MVP 实验室与资源 |
 
 本章只讲 Foundry 的产品实现，即平台上怎样创建、配置和调用。通用方法与上面的章节互相链接，不在本章重复。
 
-![图：Foundry 智能体的三层组成，应用入口、智能体运行与数据与工具（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-agent-platform-v1-columns.png)
+![图：Foundry 智能体的三层组成，应用入口、智能体运行与数据与工具](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-agent-platform-v1-columns.png)
 
 ## 能力一览
 
@@ -82,30 +82,30 @@ Foundry 把智能体、模型和工具放在同一个资源提供程序命名空
 
 相关页面：
 
-- **智能体**：[Agent 类型对比](../Agent%20Service/foundry-agent-types.md)、[提示词智能体教程](../Agent%20Service/foundry-prompt-agent-tutorial.md)、[托管智能体部署](../Agent%20Service/foundry-hosted-agent-azd.md)、[语音智能体](../Agent%20Service/foundry-voice-agent.md)
-- **模型**：[选择部署](../模型选择与部署/foundry-choose-deployment.md)、[部署类型与数据处理范围](../模型选择与部署/foundry-deployment-types.md)
-- **模型调用与 API**：[Responses API](../模型调用与%20API/aoai-responses-api.md)、[函数调用](../模型调用与%20API/aoai-function-calling.md)、[结构化输出](../模型调用与%20API/aoai-structured-outputs.md)
-- **工具与知识**：[Toolbox](../Agent%20Service/foundry-toolbox.md)、[为智能体添加工具](../Agent%20Service/foundry-add-agent-tools.md)
-- **开发与资源**：[SDK 与项目](../资源与开发工具/foundry-sdk-projects.md)、[VS Code 扩展](../资源与开发工具/foundry-vscode-extension.md)、[用 IaC 创建资源](../资源与开发工具/foundry-create-resource-iac.md)
-- **身份与网络**：[身份、RBAC 与策略](../身份、网络与访问/foundry-identity-rbac.md)、[网络隔离](../身份、网络与访问/foundry-network-isolation.md)
-- **观测、评测与安全**：[可观测性概览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md)、[运行评测](../../评测与运行治理/应用与智能体评测/foundry-run-evaluation.md)、[内容安全概览](../../评测与运行治理/安全与护栏/内容安全/content-safety-overview.md)
+- **智能体**：[Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)、[提示词智能体教程](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)、[托管智能体部署](https://docs.lunalight.top/article/foundry-hosted-agent-azd)、[语音智能体](https://docs.lunalight.top/article/foundry-voice-agent)
+- **模型**：[选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)、[部署类型与数据处理范围](https://docs.lunalight.top/article/foundry-deployment-types)
+- **模型调用与 API**：[Responses API](https://docs.lunalight.top/article/aoai-responses-api)、[函数调用](https://docs.lunalight.top/article/aoai-function-calling)、[结构化输出](https://docs.lunalight.top/article/aoai-structured-outputs)
+- **工具与知识**：[Toolbox](https://docs.lunalight.top/article/foundry-toolbox)、[为智能体添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)
+- **开发与资源**：[SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects)、[VS Code 扩展](https://docs.lunalight.top/article/foundry-vscode-extension)、[用 IaC 创建资源](https://docs.lunalight.top/article/foundry-create-resource-iac)
+- **身份与网络**：[身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)、[网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)
+- **观测、评测与安全**：[可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)、[运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)、[内容安全概览](https://docs.lunalight.top/article/content-safety-overview)
 
 ## Azure OpenAI 在这里的位置
 
 Azure OpenAI 既是一个模型来源，也是一种资源类型。
 
-- **模型**：OpenAI 系列模型和其他提供方的模型一起列在模型目录中。部署类型决定推理数据的处理范围，见 [部署类型与数据处理范围](../模型选择与部署/foundry-deployment-types.md)。
+- **模型**：OpenAI 系列模型和其他提供方的模型一起列在模型目录中。部署类型决定推理数据的处理范围，见 [部署类型与数据处理范围](https://docs.lunalight.top/article/foundry-deployment-types)。
 - **API**：升级前后，批处理、微调和评测等 Azure OpenAI API 都可以继续使用。
-- **资源**：现有 Azure OpenAI 资源可以升级为 Foundry 资源，端点、API 密钥和既有状态保持不变。Foundry 资源包含 Azure OpenAI 资源的全部能力，并可以使用 Agent 服务和 Foundry Tools。升级步骤见 [从 Azure OpenAI 资源升级到 Foundry](../资源与开发工具/aoai-upgrade-to-foundry.md)。
+- **资源**：现有 Azure OpenAI 资源可以升级为 Foundry 资源，端点、API 密钥和既有状态保持不变。Foundry 资源包含 Azure OpenAI 资源的全部能力，并可以使用 Agent 服务和 Foundry Tools。升级步骤见 [从 Azure OpenAI 资源升级到 Foundry](https://docs.lunalight.top/article/aoai-upgrade-to-foundry)。
 
 ## 开发入口
 
 | 入口 | 适合做什么 |
 | --- | --- |
 | Foundry 门户 | 探索模型、调试提示词、无代码创建提示词智能体 |
-| SDK（Python、C#、JavaScript、Java） | 在应用代码中创建和调用智能体，各语言包见 [SDK 与项目](../资源与开发工具/foundry-sdk-projects.md) |
-| Azure Developer CLI（azd） | 生成项目骨架，本地运行、测试和部署托管智能体，见 [托管智能体部署](../Agent%20Service/foundry-hosted-agent-azd.md) |
-| VS Code 扩展 | 在编辑器中连接项目，调试和部署智能体，见 [VS Code 扩展](../资源与开发工具/foundry-vscode-extension.md) |
+| SDK（Python、C#、JavaScript、Java） | 在应用代码中创建和调用智能体，各语言包见 [SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects) |
+| Azure Developer CLI（azd） | 生成项目骨架，本地运行、测试和部署托管智能体，见 [托管智能体部署](https://docs.lunalight.top/article/foundry-hosted-agent-azd) |
+| VS Code 扩展 | 在编辑器中连接项目，调试和部署智能体，见 [VS Code 扩展](https://docs.lunalight.top/article/foundry-vscode-extension) |
 | 编码智能体与 MCP | 通过 Foundry Skill 或 MCP 服务器，让编码助手完成搭建 |
 
 ## 旧名称对照

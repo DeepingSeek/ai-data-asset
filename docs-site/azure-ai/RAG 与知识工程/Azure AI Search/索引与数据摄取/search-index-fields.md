@@ -65,7 +65,7 @@ read_scope: 正文已读
 | category | Edm.String | filterable，facetable | 结果页分类筛选 |
 | published_at | Edm.DateTimeOffset | filterable，sortable | 按时间过滤与排序 |
 
-敏感字段（例如文档的访问组标识）的设计与查询过滤，见[安全过滤](../权限与网络/search-security-filter.md)。
+敏感字段（例如文档的访问组标识）的设计与查询过滤，见[安全过滤](https://docs.lunalight.top/article/search-security-filter)。
 
 ## 向量与语义配置示例
 
@@ -108,7 +108,7 @@ read_scope: 正文已读
 - 向量字段必须可搜索，且不能设为可过滤、可分面或可排序。需要按元数据过滤时，为向量字段配一个可过滤的文本或数值字段。
 - 语义配置中的字段必须是可搜索、可返回的字符串字段，内容字段按优先级排列。
 - 索引定义通过 REST 的 PUT 请求提交，请求需附带 api-version 参数，取值见[REST 版本说明](https://learn.microsoft.com/en-us/azure/search/search-api-versions)。
-- 查询时使用 `queryType` 为语义，并指定 `semanticConfiguration`，查询设计见[语义排序](../检索与排序/search-semantic-ranker.md)。
+- 查询时使用 `queryType` 为语义，并指定 `semanticConfiguration`，查询设计见[语义排序](https://docs.lunalight.top/article/search-semantic-ranker)。
 
 ## 验证
 
@@ -123,7 +123,7 @@ read_scope: 正文已读
 | 排序报错 | 字段不可排序，或为集合类型 | 改用可排序的标量字段 |
 | 索引体积偏大 | 对不需要的字段开启了过滤、排序或分面 | 只保留查询需要的属性 |
 | 字符串字段长度报错 | 同时可过滤、排序或分面的字符串有长度上限 | 把长文本放入仅可搜索、可返回的字段 |
-| 敏感数据在结果中可见或可被间接推断 | 字段设计阶段未排除敏感内容 | 敏感内容不进入索引；访问控制见[安全过滤](../权限与网络/search-security-filter.md) |
+| 敏感数据在结果中可见或可被间接推断 | 字段设计阶段未排除敏感内容 | 敏感内容不进入索引；访问控制见[安全过滤](https://docs.lunalight.top/article/search-security-filter) |
 
 ## 限制
 

@@ -86,7 +86,7 @@ azd ai agent monitor --follow
 
 每次部署都会生成新的智能体版本，版本自动快照，可以回滚或比较。回滚和删除是两件事：回滚只改变端点指向的版本；删除会移除版本或资源，且不可恢复。
 
-![图：回滚只切换端点指向的版本；禁用端点可停止服务并保留智能体；删除版本或智能体不可恢复；azd down 用于清理环境（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-hosted-agent-azd-01.png)
+![图：回滚只切换端点指向的版本；禁用端点可停止服务并保留智能体；删除版本或智能体不可恢复；azd down 用于清理环境](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-hosted-agent-azd-01.png)
 
 ### 回滚到上一版本
 

@@ -38,19 +38,19 @@ read_scope: 仅元数据
 
 | 评估项 | 深入阅读 |
 | --- | --- |
-| 租户与订阅结构 | [Landing Zone 与区域](../../架构与选型/Landing%20Zone%20与区域/arch-landing-zone-caf.md) |
-| 区域选择约束 | [中国区与全球区域的差异](../../架构与选型/Landing%20Zone%20与区域/arch-china-global-regions.md) |
-| 身份体系 | [Foundry 身份与 RBAC](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md) |
-| 网络与出口 | [Foundry 网络隔离](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-network-isolation.md) |
-| 网络与出口 | [Search 网络与身份](../../RAG%20与知识工程/Azure%20AI%20Search/权限与网络/search-network-identity.md) |
-| 数据源与权限 | [Search 安全过滤](../../RAG%20与知识工程/Azure%20AI%20Search/权限与网络/search-security-filter.md) |
-| 安全策略 | [安全基线](../../评测与运行治理/安全与护栏/安全治理/arch-security-baseline.md) |
-| 安全策略 | [负责任 AI 治理](../../评测与运行治理/安全与护栏/安全治理/responsible-ai-governance.md) |
-| CI/CD | [用基础设施即代码创建资源](../../Microsoft%20Foundry%20与模型开发/资源与开发工具/foundry-create-resource-iac.md) |
-| 监控 | [可观测性概览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md) |
-| 监控 | [事故响应](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md) |
-| 预算与容量 | [成本估算方法](../../架构与选型/成本与容量/cost-estimation-method.md) |
-| 预算与容量 | [配额与速率限制](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md) |
+| 租户与订阅结构 | [Landing Zone 与区域](https://docs.lunalight.top/article/arch-landing-zone-caf) |
+| 区域选择约束 | [中国区与全球区域的差异](https://docs.lunalight.top/article/arch-china-global-regions) |
+| 身份体系 | [Foundry 身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac) |
+| 网络与出口 | [Foundry 网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) |
+| 网络与出口 | [Search 网络与身份](https://docs.lunalight.top/article/search-network-identity) |
+| 数据源与权限 | [Search 安全过滤](https://docs.lunalight.top/article/search-security-filter) |
+| 安全策略 | [安全基线](https://docs.lunalight.top/article/arch-security-baseline) |
+| 安全策略 | [负责任 AI 治理](https://docs.lunalight.top/article/responsible-ai-governance) |
+| CI/CD | [用基础设施即代码创建资源](https://docs.lunalight.top/article/foundry-create-resource-iac) |
+| 监控 | [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview) |
+| 监控 | [事故响应](https://docs.lunalight.top/article/ai-app-incident-response) |
+| 预算与容量 | [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method) |
+| 预算与容量 | [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) |
 
 ## 评估结果的使用方式
 
@@ -66,15 +66,15 @@ read_scope: 仅元数据
 
 - 评估项、三档结论与使用方式是本栏目采用的工作方法，不是行业标准。客户的行业与数据类型不同，评估项需要增删。
 - 区域可用性、配额、功能范围与服务要求会随官方服务变化，本清单不写具体结论。以官方页面为准，例如 [Azure OpenAI 配额与限制](https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits)。
-- 本清单用于启动前的现状判断，不替代上线评审。上线前的检查见[生产就绪检查清单](../../FDE企业AI落地与交付/生产就绪与上线/fde-production-readiness-checklist.md)。
+- 本清单用于启动前的现状判断，不替代上线评审。上线前的检查见[生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)。
 
 ## 相关页面
 
-- [Landing Zone 与区域](../../架构与选型/Landing%20Zone%20与区域/arch-landing-zone-caf.md)：站内的架构与区域细节。
-- [企业参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md)：站内的架构与区域细节。
-- [需求发现方法](fde-discovery-method.md)：本栏目的前一步。
-- [场景筛选与评分](fde-use-case-scoring.md)：本栏目的前一步。
-- [什么时候不应该使用生成式 AI、RAG 或 Agent](fde-when-not-ai.md)：本栏目的前一步。
+- [Landing Zone 与区域](https://docs.lunalight.top/article/arch-landing-zone-caf)：站内的架构与区域细节。
+- [企业参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)：站内的架构与区域细节。
+- [需求发现方法](https://docs.lunalight.top/article/fde-discovery-method)：本栏目的前一步。
+- [场景筛选与评分](https://docs.lunalight.top/article/fde-use-case-scoring)：本栏目的前一步。
+- [什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)：本栏目的前一步。
 
 ## 参考来源
 

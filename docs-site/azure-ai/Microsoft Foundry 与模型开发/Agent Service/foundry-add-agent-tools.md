@@ -16,7 +16,7 @@ read_scope: 正文已读
 
 # 为 agent 添加工具
 
-为 Foundry 智能体添加工具有两种途径。多个智能体共用一批工具时，使用 Toolbox。只给一个智能体加一个远程 MCP 服务器时，直接添加。函数调用的通用流程和安全要求，见 [工具调用与结构化输出](../../智能体工程/工具调用与结构化输出/agents-tool-calling.md)。
+为 Foundry 智能体添加工具有两种途径。多个智能体共用一批工具时，使用 Toolbox。只给一个智能体加一个远程 MCP 服务器时，直接添加。函数调用的通用流程和安全要求，见 [工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)。
 
 ## 前提
 
@@ -36,7 +36,7 @@ read_scope: 正文已读
 
 判断规则：工具要被多个智能体共用、需要集中治理时，用 Toolbox。只有一个智能体使用时，直接添加。函数调用在客户端执行，不能放入 Toolbox，应按智能体工程中的函数调用说明实现。
 
-![图：为智能体添加工具时，需要多个智能体共用、集中治理的用 Toolbox，只供单个智能体使用的直接添加远程 MCP 服务器；函数调用在客户端执行，不能放入 Toolbox（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-add-agent-tools-01.png)
+![图：为智能体添加工具时，需要多个智能体共用、集中治理的用 Toolbox，只供单个智能体使用的直接添加远程 MCP 服务器；函数调用在客户端执行，不能放入 Toolbox](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-add-agent-tools-01.png)
 
 ## 方式一：Toolbox（适合共用）
 
@@ -54,12 +54,12 @@ azd ai toolbox create <工具集名> --from-file ./toolbox.yaml
 azd ai toolbox show <工具集名> --output json
 ```
 
-`show` 的输出中包含所选版本的端点。新版本的测试和提升为默认版本的步骤，见 [Toolbox 与工具](foundry-toolbox.md)。
+`show` 的输出中包含所选版本的端点。新版本的测试和提升为默认版本的步骤，见 [Toolbox 与工具](https://docs.lunalight.top/article/foundry-toolbox)。
 
 ## 方式二：直接添加远程 MCP 服务器
 
 1. 明确要接入的服务器和所需的工具。只选必要的子集。
-2. 在智能体的工具配置中（门户的 Add Tools 目录）添加远程 MCP 服务器，填写端点。公有端点直接填写。私有端点需要私有网络和专用的 MCP 子网，见 [Agent 出站网络与防火墙](foundry-agent-network.md)。
+2. 在智能体的工具配置中（门户的 Add Tools 目录）添加远程 MCP 服务器，填写端点。公有端点直接填写。私有端点需要私有网络和专用的 MCP 子网，见 [Agent 出站网络与防火墙](https://docs.lunalight.top/article/foundry-agent-network)。
 3. 选择认证方式。凭据保存在项目连接中，不写入代码或文档。支持的认证类型见官方 MCP 页面。
 4. 只勾选允许智能体使用的工具。`allowed_tools` 为空列表时表示允许全部工具，而不是不允许任何工具。
 5. 对会写入、发送或删除数据的工具，把审批策略设为 `always`（`require_approval`）。收到 `mcp_approval_request` 后，核对服务器、工具和参数，再在同一会话中提交审批响应。自定义客户端需要实现这段交互。
@@ -112,12 +112,12 @@ azd ai connection create my-mcp-conn --kind remote-tool --target <MCP 服务器�
 - 只连接可信的 MCP 服务器。工具描述和返回结果都可能包含诱导模型执行非预期操作的文本，应视为不可信的输入。
 - 对写入、发送、删除等有实际影响的工具设置审批（`always`），批准前核对工具名和参数。
 - 凭据保存在平台的连接配置中，不写入代码或文档。
-- 通用检查项（可信服务器、最小工具子集、人工确认的原理）见 [MCP 连接概念](../../智能体工程/MCP、A2A%20与%20Skills/mcp-concepts.md)。
+- 通用检查项（可信服务器、最小工具子集、人工确认的原理）见 [MCP 连接概念](https://docs.lunalight.top/article/mcp-concepts)。
 
 ## 限制
 
 - 各工具的支持状态、区域和模型范围，以 [Toolbox 概述](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/toolbox-overview) 和 [MCP 工具页面](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/model-context-protocol) 为准。
-- 私有网络下各工具的支持状态，见 [Agent 出站网络与防火墙](foundry-agent-network.md)。
+- 私有网络下各工具的支持状态，见 [Agent 出站网络与防火墙](https://docs.lunalight.top/article/foundry-agent-network)。
 
 ## 参考来源
 

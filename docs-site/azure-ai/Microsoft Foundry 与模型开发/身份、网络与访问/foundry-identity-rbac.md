@@ -97,7 +97,7 @@ Azure OpenAI 资源的推理授权与 Foundry 角色并存。两类页面对推�
 
 项目和 agent 用 Foundry 角色。直接调用模型推理，按上面的页面核对角色。落地前，在资源的“访问控制 (IAM)”中核对目标角色的 Actions 与 DataActions。
 
-Entra ID 认证的调用示例见 [用 Responses API 完成第一次模型调用](../模型调用与%20API/aoai-first-call.md)。
+Entra ID 认证的调用示例见 [用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)。
 
 ## 边界表
 
@@ -109,8 +109,8 @@ Entra ID 认证的调用示例见 [用 Responses API 完成第一次模型调用
 | 项目托管身份到外部资源 | 项目访问 Storage、AI Search 等 | 在被访问资源上授予托管身份角色 | 见“托管身份” |
 | 配额与用量 | 查看订阅配额 | Cognitive Services Usages Reader，须在订阅范围分配 | 资源组、资源或项目范围的分配不生效 |
 | API 密钥 | 调用全部数据接口 | 不受角色限制 | 官方建议生产环境使用 Entra ID |
-| Azure Policy 护栏 | 模型部署是否符合安全规则 | 与角色不同，按配置结果做合规检查 | 见 [护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md) |
-| 日志与追踪 | 查询 Application Insights 与 Log Analytics 数据 | Foundry User 为最低角色，另需在 Application Insights 上分配 Azure Monitor Reader | 见 [追踪与监控](../../评测与运行治理/追踪与监控/foundry-tracing-monitoring.md) |
+| Azure Policy 护栏 | 模型部署是否符合安全规则 | 与角色不同，按配置结果做合规检查 | 见 [护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy) |
+| 日志与追踪 | 查询 Application Insights 与 Log Analytics 数据 | Foundry User 为最低角色，另需在 Application Insights 上分配 Azure Monitor Reader | 见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring) |
 
 ## 限制
 

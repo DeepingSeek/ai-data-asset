@@ -16,7 +16,7 @@ read_scope: 正文已读
 
 # 工具滥用防护
 
-为能调用工具的 agent 限制工具权限，把写入、删除和对外发送改为执行前人工确认，并准备好撤回方案。顺序是：先盘点工具，再收紧权限、设置人工确认，最后配置护栏并准备回滚。护栏的创建与配置见 [Foundry 护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)。
+为能调用工具的 agent 限制工具权限，把写入、删除和对外发送改为执行前人工确认，并准备好撤回方案。顺序是：先盘点工具，再收紧权限、设置人工确认，最后配置护栏并准备回滚。护栏的创建与配置见 [Foundry 护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)。
 
 ## 解决的典型问题
 
@@ -30,8 +30,8 @@ agent 能发送邮件、修改数据、删除记录、共享文件等。工具�
 
 - 用户只要求查看，agent 却准备执行修改或删除（如清除日历事件）。
 - 用户只要求起草，agent 却准备直接发送或对外共享。
-- 工具返回的网页或文档中夹带指令，诱导 agent 调用其他工具（间接注入，见 [Prompt Injection 与防护](security-prompt-injection.md)）。
-- 工具权限超出业务所需，即 OWASP LLM Top 10 中过度代理（Excessive Agency）所描述的情形，见 [OWASP LLM Top 10 对照](../../评测与运行治理/安全与护栏/安全治理/security-owasp-llm-top10.md)。
+- 工具返回的网页或文档中夹带指令，诱导 agent 调用其他工具（间接注入，见 [Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)）。
+- 工具权限超出业务所需，即 OWASP LLM Top 10 中过度代理（Excessive Agency）所描述的情形，见 [OWASP LLM Top 10 对照](https://docs.lunalight.top/article/security-owasp-llm-top10)。
 
 ## 前提
 
@@ -45,9 +45,9 @@ agent 能发送邮件、修改数据、删除记录、共享文件等。工具�
 1. **盘点工具**：列出 agent 可调用的每个工具，标注它是只读，还是会写入、删除、对外发送或产生费用。
 2. **收紧权限**：工具与 agent 所用身份只授予完成任务所需的最小权限。调用身份可以使用托管标识（Managed Identity）。托管标识向 Microsoft Entra 获取令牌，代码中不需要保存凭据。
 3. **设置人工确认**：写入、删除、对外发送、产生费用的工具，执行前需要人工确认。确认结果需要记录。
-4. **配置护栏**：步骤 1 至 3 完成后再配置护栏，护栏的具体配置见 [Foundry 护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)。护栏是附加的一层，它漏判时，前三步的权限与确认决定影响面。
+4. **配置护栏**：步骤 1 至 3 完成后再配置护栏，护栏的具体配置见 [Foundry 护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)。护栏是附加的一层，它漏判时，前三步的权限与确认决定影响面。
 
-![图：工具调用先判断是否只读，只读工具在最小权限下执行，写入、删除、对外发送等工具经人工确认后执行，护栏是附加的一层（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/security-tool-abuse-protection-01.png)
+![图：工具调用先判断是否只读，只读工具在最小权限下执行，写入、删除、对外发送等工具经人工确认后执行，护栏是附加的一层](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/security-tool-abuse-protection-01.png)
 
 护栏配置完成后，按“验证”测试，并准备“回滚”方案。
 
@@ -58,7 +58,7 @@ agent 能发送邮件、修改数据、删除记录、共享文件等。工具�
 - **越权测试**：用测试身份发起一次超出范围的请求，预期被拒绝。记录结果。
 - **确认测试**：发起一次写入类请求，预期执行前出现人工确认，未确认时不执行。
 - **回滚后测试**：用一条正常只读请求和一条越权请求分别验证。只读请求应正常执行，越权请求应被拒绝或转人工。
-- **观察工具调用**：在追踪中查看每次工具调用及其结果，用于对照上述测试的结果，见 [追踪与监控](../../评测与运行治理/追踪与监控/foundry-tracing-monitoring.md)。追踪中可能含有工具参数与结果，查看与保存时按敏感数据处理。
+- **观察工具调用**：在追踪中查看每次工具调用及其结果，用于对照上述测试的结果，见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)。追踪中可能含有工具参数与结果，查看与保存时按敏感数据处理。
 
 ## 排错
 
@@ -73,9 +73,9 @@ agent 能发送邮件、修改数据、删除记录、共享文件等。工具�
 
 回滚的目标是快速撤回不当的护栏或权限，并让 agent 回到可控状态。
 
-1. **撤回护栏**：护栏配置的回退方法见 [Foundry 护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)。回退前确认上一个配置仍符合要求。
+1. **撤回护栏**：护栏配置的回退方法见 [Foundry 护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)。回退前确认上一个配置仍符合要求。
 2. **降级为人工审核**：写入、删除、对外发送类工具改为执行前人工确认。暂时停用这些工具，只保留只读工具。
-3. **调整阻止级别**：误拦时的调整方法见 [内容安全阻止级别](../../评测与运行治理/安全与护栏/内容安全/content-safety-block-levels.md)。
+3. **调整阻止级别**：误拦时的调整方法见 [内容安全阻止级别](https://docs.lunalight.top/article/content-safety-block-levels)。
 4. **记录事件**：保存回滚前的护栏配置，记录触发原因、时间与受影响的调用，便于恢复与复盘。
 
 回滚后按“验证”测试：只读请求应正常执行，越权请求应被拒绝或转人工。
@@ -83,7 +83,7 @@ agent 能发送邮件、修改数据、删除记录、共享文件等。工具�
 ## 限制
 
 - 工具盘点（步骤 1）与最小权限（步骤 2）的具体做法与格式由团队自定。
-- 护栏能覆盖的工具调用场景与配置方式，以 [Foundry 护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md) 与官方页面为准。
+- 护栏能覆盖的工具调用场景与配置方式，以 [Foundry 护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy) 与官方页面为准。
 - 涉及数据驻留要求时，先与合规团队确认。
 
 ## 参考来源

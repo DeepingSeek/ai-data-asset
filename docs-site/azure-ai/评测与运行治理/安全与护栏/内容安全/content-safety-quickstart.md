@@ -100,7 +100,7 @@ curl --location --request POST '<endpoint>/contentsafety/text:analyze?api-versio
 3. 结果列出命中的类别与严重度（0 安全、2 低、4 中、6 高），并给出 Accepted 或 Rejected 结论。Configure filters 页签可设置各类别允许与禁止的严重度。
 4. 点击 View Code 可复制示例代码。
 
-创建与分配护栏的入口是门户中 Build 菜单下的 Guardrails 页面，见 [护栏策略](../安全治理/foundry-guardrail-policy.md)。
+创建与分配护栏的入口是门户中 Build 菜单下的 Guardrails 页面，见 [护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)。
 
 ## 常见问题
 

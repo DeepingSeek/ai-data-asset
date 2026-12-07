@@ -44,10 +44,10 @@ volatility: medium
 3. 为每类选定成本驱动因素，写成公式，例如“月费用 = 请求量 × 每次请求用量 × 单价 + 固定组件”。单价见官方定价页面。
 4. 把成本与业务指标关联，例如每个客户或每次交易的成本，便于评估规模变化。
 5. 根据工作负载组件、用量和单价建立估算模型，并与第 3 步的成本公式对照。Azure 定价计算器可作为估算入口；可用服务与计价项以其当前界面为准。
-6. 设定预算：预留小幅缓冲，设置阈值告警，并通过标签做团队或项目分摊。标签继承需要用策略补齐，见[Landing zone 与 CAF](../Landing%20Zone%20与区域/arch-landing-zone-caf.md)。
+6. 设定预算：预留小幅缓冲，设置阈值告警，并通过标签做团队或项目分摊。标签继承需要用策略补齐，见[Landing zone 与 CAF](https://docs.lunalight.top/article/arch-landing-zone-caf)。
 7. 上线后按计费周期对比实际与预测，偏差较大时回到第 1 步更新假设。
 
-![图：成本估算的七步流程，偏差较大时回到第 1 步（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/cost-estimation-method-01.png)
+![图：成本估算的七步流程，偏差较大时回到第 1 步](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/cost-estimation-method-01.png)
 
 ## 估算示例（占位输入）
 
@@ -66,7 +66,7 @@ volatility: medium
 
 ## 成本驱动因素
 
-模型 Token、缓存与 PTU 的估算方法见[不同预算下的部署方案](azure-ai-budget-deployment-strategy.md)。
+模型 Token、缓存与 PTU 的估算方法见[不同预算下的部署方案](https://docs.lunalight.top/article/azure-ai-budget-deployment-strategy)。
 
 | 驱动因素 | 估算方式 | 备注 |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ volatility: medium
 | 上传文件存储 | 上传量 × 保留策略 | 随保留策略增长 |
 | 出口流量 | 外呼工具调用量 | 经 Azure Firewall 时纳入计算 |
 | 非生产环境数量与规格 | 环境清单 | 可降配或按需创建，用完即删，见“控制手段” |
-| 中国区附加条款 | 协议与计费渠道 | 与全球区不同，见[中国与全球区域差异](../Landing%20Zone%20与区域/arch-china-global-regions.md) |
+| 中国区附加条款 | 协议与计费渠道 | 与全球区不同，见[中国与全球区域差异](https://docs.lunalight.top/article/arch-china-global-regions) |
 
 ## 控制手段
 
@@ -122,7 +122,7 @@ volatility: medium
 - 定价计算器的服务清单、输入参数与操作随其当前界面为准。
 - 单价、折扣比例、配额与区域数字见[Azure 定价页](https://azure.microsoft.com/pricing/)及各服务的官方定价页面。
 - Azure 混合权益的适用产品与范围见[官方页面](https://azure.microsoft.com/pricing/hybrid-benefit/)及条款。
-- 中国区价格与计费渠道独立，不能直接套用全球区价格，见[中国与全球区域差异](../Landing%20Zone%20与区域/arch-china-global-regions.md)。
+- 中国区价格与计费渠道独立，不能直接套用全球区价格，见[中国与全球区域差异](https://docs.lunalight.top/article/arch-china-global-regions)。
 
 ## 参考来源
 

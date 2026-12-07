@@ -39,7 +39,7 @@ read_scope: 仅元数据
    | 调用身份 | 提问时使用的用户或组，用于权限测试 |
    | 问题类型 | 直接事实、跨段综合、无答案或越权 |
 
-2. **保留权限。** 索引中保留每份文档的访问控制信息，检索结果按调用者的身份过滤。仅在前端隐藏结果不够，用共享账号检索全部内容同样不符合要求。过滤字段与配置方式取决于所用的检索服务，写入方案前需对照官方页面确认。站内做法见 [安全过滤](../../RAG%20与知识工程/Azure%20AI%20Search/权限与网络/search-security-filter.md)。
+2. **保留权限。** 索引中保留每份文档的访问控制信息，检索结果按调用者的身份过滤。仅在前端隐藏结果不够，用共享账号检索全部内容同样不符合要求。过滤字段与配置方式取决于所用的检索服务，写入方案前需对照官方页面确认。站内做法见 [安全过滤](https://docs.lunalight.top/article/search-security-filter)。
 3. **设计引用。** 每个答案附带来源文档名称和段落位置，引用格式在全部测试中保持一致。读者应当能在原文中定位到引用段落。每个结论对应一个引用，避免只列出一个来源却综合了多处内容。
 4. **定义检索命中与答案成功。** 两者分别判定：
 
@@ -48,7 +48,7 @@ read_scope: 仅元数据
    | 检索命中 | 标注的相关段落出现在候选结果中 | 检索环节有缺口，答案难以可靠 |
    | 答案成功 | 答案正确、完整，且关键结论的引用段落支持该结论 | 若检索命中而答案失败，可能是生成或提示问题 |
 
-5. **运行验收。** 冻结测试集，使用固定配置运行一轮，记录检索结果、答案、引用和核验结果。与基线（人工检索或现有搜索）在同一测试集上对比。越权测试单独运行，结果单列。指标门槛按 [AI 项目的成功指标与验收标准](fde-success-metrics-acceptance.md) 设定。
+5. **运行验收。** 冻结测试集，使用固定配置运行一轮，记录检索结果、答案、引用和核验结果。与基线（人工检索或现有搜索）在同一测试集上对比。越权测试单独运行，结果单列。指标门槛按 [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance) 设定。
 
 ## 验证
 
@@ -62,7 +62,7 @@ read_scope: 仅元数据
 
 ## 排错
 
-![图：越权测试单独运行，普通测试样例的检索命中与答案成功分别判定，失败原因各自归类（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-rag-poc-01.png)
+![图：越权测试单独运行，普通测试样例的检索命中与答案成功分别判定，失败原因各自归类](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-rag-poc-01.png)
 
 | 现象 | 可能原因 | 处理 |
 | --- | --- | --- |
@@ -84,19 +84,19 @@ read_scope: 仅元数据
 
 ## 限制
 
-- 检索参数（分块、混合检索、重排）与架构细节见 [RAG 参考架构](../../RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md) 与 RAG 栏目的其他页面。
+- 检索参数（分块、混合检索、重排）与架构细节见 [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture) 与 RAG 栏目的其他页面。
 - 权限过滤、索引与服务配置以 [Azure AI Search 安全过滤官方页面](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search) 为准。
 - 验收方法是本栏目采用的工作方法，并非行业标准。
 
 ## 相关页面
 
-- [企业 AI PoC 的范围控制与时间盒](fde-poc-scope-timebox.md)：PoC 的范围、样本与时间盒做法。
-- [AI 项目的成功指标与验收标准](fde-success-metrics-acceptance.md)：检索命中率与回答有据率的验收方法。
-- [安全过滤](../../RAG%20与知识工程/Azure%20AI%20Search/权限与网络/search-security-filter.md)：权限过滤的实现步骤。
-- [RAG 参考架构](../../RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md)：RAG 的架构参考。
-- [RAG 质量评测指标](../../RAG%20与知识工程/检索质量优化/rag-evaluation-metrics.md)：检索与生成质量指标。
-- [RAG 质量下降排查：数据、索引、检索还是生成](../运营优化与持续改进/fde-rag-quality-troubleshooting.md)：上线后质量下降时的排查顺序。
-- [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)：测试集的构建方法。
+- [企业 AI PoC 的范围控制与时间盒](https://docs.lunalight.top/article/fde-poc-scope-timebox)：PoC 的范围、样本与时间盒做法。
+- [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)：检索命中率与回答有据率的验收方法。
+- [安全过滤](https://docs.lunalight.top/article/search-security-filter)：权限过滤的实现步骤。
+- [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)：RAG 的架构参考。
+- [RAG 质量评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)：检索与生成质量指标。
+- [RAG 质量下降排查：数据、索引、检索还是生成](https://docs.lunalight.top/article/fde-rag-quality-troubleshooting)：上线后质量下降时的排查顺序。
+- [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)：测试集的构建方法。
 
 ## 参考来源
 

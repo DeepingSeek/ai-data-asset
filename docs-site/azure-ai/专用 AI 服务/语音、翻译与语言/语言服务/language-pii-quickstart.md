@@ -16,7 +16,7 @@ read_scope: 正文已读
 
 ## 前置条件
 
-- Azure 订阅和 Language 资源。创建资源并取得密钥与终结点的步骤见[凭据与端点说明](../../../开始/开发者入门路线/service-credentials-endpoints.md)。
+- Azure 订阅和 Language 资源。创建资源并取得密钥与终结点的步骤见[凭据与端点说明](https://docs.lunalight.top/article/service-credentials-endpoints)。
 - 本地已安装 Python。Python 版本要求以[官方快速开始](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/quickstart)为准。
 
 ## 设置环境变量
@@ -126,8 +126,8 @@ pii_recognition_example(client)
 
 ## 相关页面
 
-- [语言服务快速开始](language-quickstart.md)：语言检测的 Python 示例，使用相同的环境变量。
-- [语言服务概览](language-overview.md)：语言服务各功能的范围与快速开始入口。
+- [语言服务快速开始](https://docs.lunalight.top/article/language-quickstart)：语言检测的 Python 示例，使用相同的环境变量。
+- [语言服务概览](https://docs.lunalight.top/article/language-overview)：语言服务各功能的范围与快速开始入口。
 
 ## 参考来源
 

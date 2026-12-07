@@ -58,7 +58,7 @@ PoC 只验证立项时写明的一到三条关键假设，时长由团队在立�
 
    | 结论 | 条件 | 下一步 |
    | --- | --- | --- |
-   | 继续 | 关键假设达到门槛，且失败样本已分类 | 按 [成功指标与验收标准](fde-success-metrics-acceptance.md) 进入 Pilot 准备 |
+   | 继续 | 关键假设达到门槛，且失败样本已分类 | 按 [成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance) 进入 Pilot 准备 |
    | 调整 | 部分假设未达门槛，失败原因集中在可修复的环节 | 缩小假设或范围，申请延长一个新的时间盒 |
    | 终止 | 假设不成立，或样本与权限无法满足 | 输出终止报告，保留样本清单与失败分类供复用 |
 
@@ -99,15 +99,15 @@ PoC 只验证立项时写明的一到三条关键假设，时长由团队在立�
 
 - 时间盒的长短由团队在立项时定义，不设固定周期。
 - 范围控制方法是本栏目采用的工作方法，并非行业标准。
-- 数据权限、账号和资源的具体操作以 Azure 官方页面为准。检索参数与架构细节见 [RAG 最小端到端示例](../../RAG%20与知识工程/RAG%20架构/rag-minimal-end-to-end.md)。
+- 数据权限、账号和资源的具体操作以 Azure 官方页面为准。检索参数与架构细节见 [RAG 最小端到端示例](https://docs.lunalight.top/article/rag-minimal-end-to-end)。
 
 ## 相关页面
 
-- [企业 RAG PoC：从样本文档到可验证答案](fde-rag-poc.md)：检索类 PoC 的测试集、权限与引用做法。
-- [Demo、PoC、Pilot 与 Production](fde-demo-poc-pilot-production.md)：四阶段的退出条件与进入条件。
-- [AI 项目的成功指标与验收标准](fde-success-metrics-acceptance.md)：PoC 结论的指标与验收方法。
-- [RAG 最小端到端示例](../../RAG%20与知识工程/RAG%20架构/rag-minimal-end-to-end.md)：最小闭环的技术参考。
-- [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)：测试集的构建方法。
+- [企业 RAG PoC：从样本文档到可验证答案](https://docs.lunalight.top/article/fde-rag-poc)：检索类 PoC 的测试集、权限与引用做法。
+- [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)：四阶段的退出条件与进入条件。
+- [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)：PoC 结论的指标与验收方法。
+- [RAG 最小端到端示例](https://docs.lunalight.top/article/rag-minimal-end-to-end)：最小闭环的技术参考。
+- [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)：测试集的构建方法。
 
 ## 参考来源
 

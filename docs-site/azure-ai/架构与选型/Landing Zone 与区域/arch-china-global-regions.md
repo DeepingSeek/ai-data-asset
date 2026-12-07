@@ -41,7 +41,7 @@ Azure 中国区（Microsoft Azure operated by 21Vianet）与全球 Azure 物理�
 - **默认使用全球区**：用户与数据均在境外，依赖全球区较早提供的模型或功能，或团队无法同时维护两套端点、脚本与价格核算。
 - **使用中国区**：有明确的数据驻留、采购或本地运营要求，且依赖的服务和模型在中国区可用。产品差异需逐项按下表链接核对。
 
-![图：中国区与全球区的选择顺序，依据驻留、采购和本地运营要求（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-china-global-regions-01.png)
+![图：中国区与全球区的选择顺序，依据驻留、采购和本地运营要求](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-china-global-regions-01.png)
 
 选择中国区前，确认数据处理范围，并在立项时记录。
 
@@ -88,7 +88,7 @@ Microsoft Foundry 与 Azure OpenAI 的模型、区域与功能可用性以[中�
 1. 与合规团队确认驻留要求。没有明确的驻留、采购或本地运营要求时，默认使用全球区。
 2. 按[选型清单](#选型清单)核对计划使用的每个服务与模型在中国区的可用性，产品级差异以上文链接为准。
 3. 确定采购协议与运营方式，包括门户、命令行、脚本与防火墙规则的改造范围。
-4. 用中国区价格重新估算成本，并确认跨区网络的条件。成本方法见[成本估算方法](../成本与容量/cost-estimation-method.md)。
+4. 用中国区价格重新估算成本，并确认跨区网络的条件。成本方法见[成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)。
 
 ## 选型清单
 
@@ -97,9 +97,9 @@ Microsoft Foundry 与 Azure OpenAI 的模型、区域与功能可用性以[中�
 - [ ] 目标模型与部署类型在中国区可用，以产品页为准。
 - [ ] 采购协议与发票路径已确定（直接签约或经间接合作伙伴）。
 - [ ] 脚本、CI、防火墙与 DNS 规则已改为中国云端点与参数。
-- [ ] 成本估算使用中国区价格，不套用全球价格（见[成本估算方法](../成本与容量/cost-estimation-method.md)）。
+- [ ] 成本估算使用中国区价格，不套用全球价格（见[成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)）。
 - [ ] 跨区网络（如 ExpressRoute）的线路条件与费用已确认。
-- [ ] Azure Policy 的位置类策略已改为中国区区域（见[Landing zone 与 CAF](arch-landing-zone-caf.md)）。
+- [ ] Azure Policy 的位置类策略已改为中国区区域（见[Landing zone 与 CAF](https://docs.lunalight.top/article/arch-landing-zone-caf)）。
 
 ## 限制
 

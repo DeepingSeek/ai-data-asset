@@ -28,7 +28,7 @@ Responses API 是 Azure OpenAI 的多轮响应接口，合并了 Chat Completion
 | 内置工具 | 无 | Code Interpreter、文件与图片输入等 |
 | 存储 | 不适用 | 响应在服务端保存一段时间，可按 ID 删除 |
 
-函数调用的请求与返回格式见 [函数调用](aoai-function-calling.md)。
+函数调用的请求与返回格式见 [函数调用](https://docs.lunalight.top/article/aoai-function-calling)。
 
 ## 核心能力
 
@@ -65,7 +65,7 @@ second = client.responses.create(
 print(second.output_text)
 ```
 
-认证方式有 API 密钥和 Microsoft Entra ID 两种。Entra ID 的依赖、作用域和完整示例见 [第一次模型调用](aoai-first-call.md) 与官方页面。
+认证方式有 API 密钥和 Microsoft Entra ID 两种。Entra ID 的依赖、作用域和完整示例见 [第一次模型调用](https://docs.lunalight.top/article/aoai-first-call) 与官方页面。
 
 ## 限制
 
@@ -73,7 +73,7 @@ print(second.output_text)
 - PDF 文件上传的 purpose 设为 user_data 目前不支持，可暂时使用 assistants。
 - background 模式与流式输出组合时存在已知性能问题。
 - 最新功能需要 v1 API。上方示例的端点是 v1 端点，不带 api-version 参数。
-- 支持的模型与区域并非全部一致。区域见 [部署类型与区域范围](../模型选择与部署/foundry-deployment-types.md)，模型列表见官方页面。
+- 支持的模型与区域并非全部一致。区域见 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)，模型列表见官方页面。
 - 参数细节和计费以官方页面为准。
 
 ## 参考来源

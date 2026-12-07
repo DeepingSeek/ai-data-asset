@@ -64,7 +64,7 @@ RAID 日志把风险（Risk）、假设（Assumption）、问题（Issue）和�
 | 已关闭 | 全部 | 处理证据已附在条目中 |
 | 已转入 | 风险、问题 | 已转入交付物、变更单或观察期缺陷清单，并写明编号 |
 
-5. 复盘。每次例会逐条复盘开放条目，确认状态、责任人和截止日期。截止日期已过的条目，复盘时写明原因，并给出新日期或升级。风险超出责任人的权限，或会影响某道门禁时，上报业务负责人。涉及范围变化时，走[需求变更与范围控制](fde-change-control.md)的流程。
+5. 复盘。每次例会逐条复盘开放条目，确认状态、责任人和截止日期。截止日期已过的条目，复盘时写明原因，并给出新日期或升级。风险超出责任人的权限，或会影响某道门禁时，上报业务负责人。涉及范围变化时，走[需求变更与范围控制](https://docs.lunalight.top/article/fde-change-control)的流程。
 
 ## 验证
 
@@ -100,12 +100,12 @@ RAID 日志把风险（Risk）、假设（Assumption）、问题（Issue）和�
 
 ## 相关页面
 
-- [企业 AI 项目 RACI 与干系人地图](fde-raci-stakeholders.md)：每条条目的责任人与批准人依据。
-- [上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)：评审前需要核对开放风险与依赖的状态。
-- [移交、Hypercare 与持续运营](fde-handover-hypercare.md)：移交时未关闭的问题转入观察期缺陷清单。
-- [需求变更与范围控制](fde-change-control.md)：范围变化类风险与问题的处理流程。
-- [交付物清单与证据包](fde-deliverables-evidence-pack.md)：关闭风险与问题时所需的证据形式。
-- [安全治理下的 OWASP LLM Top 10](../../评测与运行治理/安全与护栏/安全治理/security-owasp-llm-top10.md)：LLM 应用常见风险类别，可作为风险登记的起点。
+- [企业 AI 项目 RACI 与干系人地图](https://docs.lunalight.top/article/fde-raci-stakeholders)：每条条目的责任人与批准人依据。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：评审前需要核对开放风险与依赖的状态。
+- [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)：移交时未关闭的问题转入观察期缺陷清单。
+- [需求变更与范围控制](https://docs.lunalight.top/article/fde-change-control)：范围变化类风险与问题的处理流程。
+- [交付物清单与证据包](https://docs.lunalight.top/article/fde-deliverables-evidence-pack)：关闭风险与问题时所需的证据形式。
+- [安全治理下的 OWASP LLM Top 10](https://docs.lunalight.top/article/security-owasp-llm-top10)：LLM 应用常见风险类别，可作为风险登记的起点。
 
 ## 参考来源
 

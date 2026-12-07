@@ -82,11 +82,11 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [FDE 是什么：前线部署工程师的工作边界](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-what-is-fde.md)：FDE 的定义与工作边界。
-- [FDE 与相邻角色的职责边界](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-roles-boundary.md)：六个阶段中各角色的分工，能力分工以此为参照。
-- [需求发现方法](../../FDE企业AI落地与交付/需求发现与场景定义/fde-discovery-method.md)：业务理解层的工作方法。
-- [RAG PoC：从样本文档到可验证答案](../../FDE企业AI落地与交付/方案验证与价值评估/fde-rag-poc.md)：评估对齐层在具体场景中的应用。
-- [生产就绪检查清单](../../FDE企业AI落地与交付/生产就绪与上线/fde-production-readiness-checklist.md)：工程实现层的检查项。
+- [FDE 是什么：前线部署工程师的工作边界](https://docs.lunalight.top/article/fde-what-is-fde)：FDE 的定义与工作边界。
+- [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)：六个阶段中各角色的分工，能力分工以此为参照。
+- [需求发现方法](https://docs.lunalight.top/article/fde-discovery-method)：业务理解层的工作方法。
+- [RAG PoC：从样本文档到可验证答案](https://docs.lunalight.top/article/fde-rag-poc)：评估对齐层在具体场景中的应用。
+- [生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)：工程实现层的检查项。
 
 ## 参考来源
 

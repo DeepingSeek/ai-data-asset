@@ -35,13 +35,13 @@ PoC 与生产的差别主要在边界上，下表六个维度都会变化。
 | 责任 | 项目组对演示结果负责 | 应用、平台、安全、运维各自对可用性、合规和结果负责 |
 | 排查 | 开发者直接查看控制台或本地日志 | 需要追踪、告警、审计留痕和事件响应 |
 
-单个产品的配置步骤不在这里重复。身份与网络的配置入口见 [身份与 RBAC](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md)、[网络隔离](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-network-isolation.md) 和 [Azure OpenAI 资源的身份与网络](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/aoai-identity-network.md)。
+单个产品的配置步骤不在这里重复。身份与网络的配置入口见 [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)、[网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) 和 [Azure OpenAI 资源的身份与网络](https://docs.lunalight.top/article/aoai-identity-network)。
 
 ## 数据流
 
 生产环境中，一次请求要经过更多组件，每一跳都要保留身份、版本和追踪标识。一次请求的典型路径如下。
 
-![图：生产环境中一次请求经过入口身份、检索权限过滤、模型部署、工具网关的数据流，并标出追踪写入与降级路径（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-poc-to-production-gap-01.png)
+![图：生产环境中一次请求经过入口身份、检索权限过滤、模型部署、工具网关的数据流，并标出追踪写入与降级路径](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-poc-to-production-gap-01.png)
 
 1. 用户从业务入口发起请求。入口层完成登录，把用户身份令牌随请求传给应用后端，而不是只传一个应用级密钥。
 2. 应用后端检查输入的长度、格式和风险特征，然后决定走问答、检索还是工具调用路径。用户输入与检索内容都按不可信数据处理。
@@ -70,7 +70,7 @@ PoC 与生产的差别主要在边界上，下表六个维度都会变化。
 | 版本管理与回滚 | 没有版本概念，提示词或索引变更后无法还原 | 模型部署、提示词、索引、工具定义与评测集的版本如何对应；回滚的触发条件和执行人 | 应用负责人、平台团队 |
 | 用户支持与运维交接 | 支持对象是项目组，问题直接找开发者 | 支持渠道与工单分级；升级路径；知识库、运维手册和交接清单由谁接收 | 实施工程师、运维负责人 |
 
-门禁的通过标准见 [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)。样本集的来源与脱敏要求见 [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)。
+门禁的通过标准见 [上线门禁](https://docs.lunalight.top/article/eval-release-gates)。样本集的来源与脱敏要求见 [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)。
 
 ## 失败模式
 
@@ -84,7 +84,7 @@ PoC 进入生产时可能出现五种失败模式。
 | 告警无人接收 | 告警发到项目组群，无人值班响应；成本在月末才被发现 | 告警发送记录与处理记录对不上；费用曲线突然上升 | 监控与告警、成本预算 |
 | 生产直接改配置 | 测试时直接修改生产的部署或索引，问题出现后无法还原，回滚只能靠记忆 | 生产配置与版本清单不一致；变更没有记录 | 环境隔离与发布、版本管理与回滚 |
 
-失败后的处置流程见 [AI 应用事件处置与回滚](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)。
+失败后的处置流程见 [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response)。
 
 ## 限制
 
@@ -95,17 +95,17 @@ PoC 进入生产时可能出现五种失败模式。
 
 ## 相关页面
 
-- [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)：五道上线门禁的顺序与通过标准。
-- [身份与 RBAC](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md)：角色授权与认证方式的配置入口。
-- [网络隔离](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-network-isolation.md)：私有连接与网络边界的配置入口。
-- [配额与速率限制](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md)：配额与限流的概念与管理入口。
-- [处理错误与重试](../../Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-error-handling-retry.md)：限流类错误的处理方式。
-- [安全过滤（Security filter）](../../RAG%20与知识工程/Azure%20AI%20Search/权限与网络/search-security-filter.md)：检索结果按权限过滤的方法。
-- [可观测性概览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md)：追踪、指标与日志的整体结构。
-- [成本估算方法](../../架构与选型/成本与容量/cost-estimation-method.md)：单任务成本与预算的估算方法。
-- [Landing zone 与 CAF](../../架构与选型/Landing%20Zone%20与区域/arch-landing-zone-caf.md)：环境划分与治理基线。
-- [Prompt Injection 与防护](../../智能体工程/可靠性与安全边界/security-prompt-injection.md)：不可信输入的防护思路。
-- [AI 应用事件处置与回滚](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)：事件分级与回滚处理流程。
+- [上线门禁](https://docs.lunalight.top/article/eval-release-gates)：五道上线门禁的顺序与通过标准。
+- [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)：角色授权与认证方式的配置入口。
+- [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)：私有连接与网络边界的配置入口。
+- [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：配额与限流的概念与管理入口。
+- [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry)：限流类错误的处理方式。
+- [安全过滤（Security filter）](https://docs.lunalight.top/article/search-security-filter)：检索结果按权限过滤的方法。
+- [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)：追踪、指标与日志的整体结构。
+- [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：单任务成本与预算的估算方法。
+- [Landing zone 与 CAF](https://docs.lunalight.top/article/arch-landing-zone-caf)：环境划分与治理基线。
+- [Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)：不可信输入的防护思路。
+- [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response)：事件分级与回滚处理流程。
 
 ## 参考来源
 

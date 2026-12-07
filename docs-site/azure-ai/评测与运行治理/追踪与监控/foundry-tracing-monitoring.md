@@ -18,7 +18,7 @@ read_scope: 正文已读
 
 托管在 Foundry 中的 agent 连接 Application Insights 后会自动开启服务端追踪，无需改代码；自有应用需要另做客户端插桩。开启后，可以在 Traces 中查看每次运行的输入、输出与工具调用，在 Monitor 标签中查看运行指标，并配置持续评测与告警。
 
-相关页面：[可观测性概览](foundry-observability-overview.md)
+相关页面：[可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)
 
 ## 解决的典型问题
 
@@ -50,7 +50,7 @@ read_scope: 正文已读
    - 客户端追踪：在自有应用中安装 OpenTelemetry 与 Azure SDK 追踪插件，并在创建项目客户端之前开启 GenAI 追踪。C# 的运行时开关与安装包见 [Trace agent 设置](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup)。支持的框架包括 LangChain、LangGraph、OpenAI Agents SDK 与 Microsoft Agent Framework，安装包名与代码示例同见该页。
    - VS Code 本地追踪：通过 Microsoft Foundry Toolkit for Visual Studio Code 扩展中的本地 OTLP 兼容收集器接收 span，适合开发调试，不需要 Application Insights。
 3. 运行 agent 至少一次（门户或应用中均可）。
-4. 在 Traces 中确认出现新 trace，并逐个 span 查看输入、输出和工具调用。trace 与 span 的定义见[可观测性概览](foundry-observability-overview.md)。
+4. 在 Traces 中确认出现新 trace，并逐个 span 查看输入、输出和工具调用。trace 与 span 的定义见[可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)。
 5. 查看监控仪表板：在 Build > Agents 中选择 agent，打开 Monitor 标签，查看运行指标与评测图表。
 
    ![Agent 监控仪表板，包含汇总卡片，以及 token 用量、运行成功率和评测分数等图表（来源：Monitor agents with the Agent Monitoring Dashboard）](https://learn.microsoft.com/en-us/azure/foundry/media/observability/how-to-monitor-agents-dashboard/foundry-metrics-dashboard.png)
@@ -63,13 +63,13 @@ read_scope: 正文已读
 7. 配置定期评测（按计划评测最近的追踪，或评测固定数据集）：
    1. 在左侧导航 Improve 下打开 Evaluations 页面，选择 Create。
    2. 在 Target 中选择 agent，在 Data 中选择数据来源：Live traffic 评测最近的 trace 样本，Existing dataset 把数据集中的查询发送给 agent 并评分。然后设置运行频率。
-   3. 创建与运行评测的完整步骤见 [运行评测](../应用与智能体评测/foundry-run-evaluation.md)。
+   3. 创建与运行评测的完整步骤见 [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)。
    4. 用 SDK 配置时需要的运行环境与代码见 [设置持续与定期评测](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/continuous-scheduled-evaluation)。
 8. 查看结果（持续评测与定期评测均适用）：在 Improve > Evaluations 中打开 Recurring configs 子页签，找到规则后点击 Last run 打开最新结果。
 
 ## 告警配置
 
-告警阈值由团队在上线前定义并留存记录，定义方法见 [上线门禁与回归](../应用与智能体评测/eval-release-gates.md)。告警的功能细节以 [监控 agent 仪表板](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/how-to-monitor-agents-dashboard) 为准。
+告警阈值由团队在上线前定义并留存记录，定义方法见 [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)。告警的功能细节以 [监控 agent 仪表板](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/how-to-monitor-agents-dashboard) 为准。
 
 1. 在 Monitor 标签中打开 Monitor settings（齿轮图标）。
 2. 在 Evaluation Alerts 中配置告警，可选对象包括延迟、token 用量、评测分数与红队扫描结果。
@@ -77,7 +77,7 @@ read_scope: 正文已读
 
 ## 告警与负责人
 
-告警发出后，先按告警类型找到负责人，再按事件流程处置。处置步骤（发现、止血、定位、回滚、对外沟通与复盘）见 [AI 应用事件处置与回滚](../上线与事件处置/ai-app-incident-response.md)。
+告警发出后，先按告警类型找到负责人，再按事件流程处置。处置步骤（发现、止血、定位、回滚、对外沟通与复盘）见 [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response)。
 
 | 告警类型 | 对应的事件类型 | 负责人 |
 | --- | --- | --- |

@@ -47,9 +47,9 @@ Tool calling（函数调用）是模型请求“调用某个函数并传入这�
 2. 模型返回 tool call，应用据此调用自己的函数或 API。
 3. 应用把执行结果追加到对话，再次调用模型，得到最终回答。
 
-![图：工具调用往返，图中 ①–⑧ 为时序编号，校验失败分支接在 ③ 之后，应用在校验通过后才执行函数（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/agents-tool-calling-01.png)
+![图：工具调用往返，图中 ①–⑧ 为时序编号，校验失败分支接在 ③ 之后，应用在校验通过后才执行函数](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/agents-tool-calling-01.png)
 
-消息格式与具体 API 的写法见 [函数调用（API 写法）](../../Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-function-calling.md)。
+消息格式与具体 API 的写法见 [函数调用（API 写法）](https://docs.lunalight.top/article/aoai-function-calling)。
 
 ## 与相邻概念对比
 
@@ -61,7 +61,7 @@ Tool calling（函数调用）是模型请求“调用某个函数并传入这�
 
 ## 结构化输出
 
-结构化输出是让模型按给定的 JSON Schema 返回数据的能力。Tool calling 中的参数本身就是一种结构化输出：模型按参数 schema 生成，应用再解析与校验。协议层的写法见 [函数调用（API 写法）](../../Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-function-calling.md)，schema 支持的关键字与模型范围见 [结构化输出（API 写法）](../../Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-structured-outputs.md)。
+结构化输出是让模型按给定的 JSON Schema 返回数据的能力。Tool calling 中的参数本身就是一种结构化输出：模型按参数 schema 生成，应用再解析与校验。协议层的写法见 [函数调用（API 写法）](https://docs.lunalight.top/article/aoai-function-calling)，schema 支持的关键字与模型范围见 [结构化输出（API 写法）](https://docs.lunalight.top/article/aoai-structured-outputs)。
 
 以下校验与失败处理为应用侧做法：
 
@@ -87,7 +87,7 @@ Tool calling（函数调用）是模型请求“调用某个函数并传入这�
 
 - **校验参数**：校验模型生成的函数名、参数与调用意图，不直接执行未经校验的调用。
 
-护栏配置见 [Foundry 护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)，提示注入与过度代理等风险见 [OWASP LLM Top 10 对照](../../评测与运行治理/安全与护栏/安全治理/security-owasp-llm-top10.md)。
+护栏配置见 [Foundry 护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)，提示注入与过度代理等风险见 [OWASP LLM Top 10 对照](https://docs.lunalight.top/article/security-owasp-llm-top10)。
 
 ## 限制
 

@@ -39,7 +39,7 @@ A2A 客户端是代表用户发起通信的应用、服务或智能体。A2A 服
 - 获取长时任务状态与结果的方式包括轮询、Server-Sent Events（SSE）流式更新和推送通知（webhook）。推送通知到达后，客户端可以查询任务的最新状态。
 - 客户端通过 Agent Card 发现远程智能体。认证要求可在 Agent Card 中声明；凭据随协议请求传递。
 
-![图：A2A 客户端发现远程智能体、发送消息、获取 Task 状态与 Artifact 的典型交互示意（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/a2a-concepts-01.png)
+![图：A2A 客户端发现远程智能体、发送消息、获取 Task 状态与 Artifact 的典型交互示意](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/a2a-concepts-01.png)
 
 ## 与 MCP 的边界
 
@@ -52,7 +52,7 @@ A2A 与 MCP 可以配合使用：智能体通过 MCP 获取数据或调用工具
 
 ## 与多智能体编排的边界
 
-A2A 规定智能体之间如何通信，不决定任务如何拆分、由谁协调或按什么顺序调用。编排模式与选型见[单 Agent 与多 Agent 选型](../编排与多智能体/agents-single-vs-multi.md)。
+A2A 规定智能体之间如何通信，不决定任务如何拆分、由谁协调或按什么顺序调用。编排模式与选型见[单 Agent 与多 Agent 选型](https://docs.lunalight.top/article/agents-single-vs-multi)。
 
 ## 何时需要，何时不需要
 

@@ -60,7 +60,7 @@ Agent PoC 要验证的是智能体能否在客户约束下安全地完成一个�
 | 撤回 | 每个写入类工具都有撤回方式，并完成至少一次撤回演练，或已标注为不可逆 |
 | 审计 | 全部写入类调用与抽样的读取类调用都能找到身份、参数摘要、确认与结果 |
 
-回归与退出判断使用同一套评测集。PoC 到期时，结论按 [企业 AI PoC 的范围控制与时间盒](fde-poc-scope-timebox.md) 中的继续、调整或终止三种结论给出。
+回归与退出判断使用同一套评测集。PoC 到期时，结论按 [企业 AI PoC 的范围控制与时间盒](https://docs.lunalight.top/article/fde-poc-scope-timebox) 中的继续、调整或终止三种结论给出。
 
 ## 排错
 
@@ -92,14 +92,14 @@ PoC 结束或中止后，按下表清理。若测试期间有写入落到真实�
 
 ## 相关页面
 
-- [企业 AI PoC 的范围控制与时间盒](fde-poc-scope-timebox.md)：PoC 的假设、范围与退出条件，Agent PoC 在这个框架内执行。
-- [上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)：PoC 的证据进入上线评审时使用的门禁顺序。
-- [AI 项目的成功指标与验收标准](fde-success-metrics-acceptance.md)：PoC 指标门槛的设定方法。
-- [工具调用概念](../../智能体工程/工具调用与结构化输出/agents-tool-calling.md)：工具调用的消息往返与参数校验机制。
-- [工具滥用防护](../../智能体工程/可靠性与安全边界/security-tool-abuse-protection.md)：最小权限、人工确认与撤回的机制。
-- [智能体运行的可靠性](../../智能体工程/可靠性与安全边界/agents-reliability-runbook.md)：超时、重试、幂等与迭代上限的机制。
-- [Prompt Injection 与防护](../../智能体工程/可靠性与安全边界/security-prompt-injection.md)：间接注入样本的来源与分层防护。
-- [Agent 评测方法](../../评测与运行治理/应用与智能体评测/eval-agent-methods.md)：覆盖工具调用与步骤的评测器与数据流。
+- [企业 AI PoC 的范围控制与时间盒](https://docs.lunalight.top/article/fde-poc-scope-timebox)：PoC 的假设、范围与退出条件，Agent PoC 在这个框架内执行。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：PoC 的证据进入上线评审时使用的门禁顺序。
+- [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)：PoC 指标门槛的设定方法。
+- [工具调用概念](https://docs.lunalight.top/article/agents-tool-calling)：工具调用的消息往返与参数校验机制。
+- [工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)：最小权限、人工确认与撤回的机制。
+- [智能体运行的可靠性](https://docs.lunalight.top/article/agents-reliability-runbook)：超时、重试、幂等与迭代上限的机制。
+- [Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)：间接注入样本的来源与分层防护。
+- [Agent 评测方法](https://docs.lunalight.top/article/eval-agent-methods)：覆盖工具调用与步骤的评测器与数据流。
 
 ## 参考来源
 

@@ -16,7 +16,7 @@ read_scope: 正文已读
 
 # 分块与向量化操作
 
-在 Azure AI Search 中设置分块参数后，抽查块数、重叠与模型输入长度，再决定是否重建索引。适用于已选择 Azure AI Search 的团队。分块方法的选择见[分块方案对比](rag-chunking-comparison.md)。
+在 Azure AI Search 中设置分块参数后，抽查块数、重叠与模型输入长度，再决定是否重建索引。适用于已选择 Azure AI Search 的团队。分块方法的选择见[分块方案对比](https://docs.lunalight.top/article/rag-chunking-comparison)。
 
 ## 解决的典型问题
 
@@ -99,7 +99,7 @@ Text Split 的计量单位、分词器设置与接口要求会随 API 能力变�
 4. 用“验证”表中的方法抽查块数、重叠与长度。
 5. 切换应用引用（或索引别名）到新索引。确认检索结果后，再删除旧索引。
 
-![图：索引重建流程，新建索引并切换引用，切换后检索变差时切回旧配置，确认后再删除旧索引（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/rag-chunking-vectorization-01.png)
+![图：索引重建流程，新建索引并切换引用，切换后检索变差时切回旧配置，确认后再删除旧索引](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/rag-chunking-vectorization-01.png)
 
 官方的索引更新与重建流程见[更新或重建索引](https://learn.microsoft.com/en-us/azure/search/search-howto-reindex)。
 
@@ -114,8 +114,8 @@ Text Split 的计量单位、分词器设置与接口要求会随 API 能力变�
 
 ## 相关页面
 
-- [分块方案对比](rag-chunking-comparison.md)
-- [RAG 评测指标](../检索质量优化/rag-evaluation-metrics.md)
+- [分块方案对比](https://docs.lunalight.top/article/rag-chunking-comparison)
+- [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)
 
 ## 限制
 

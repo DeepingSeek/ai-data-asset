@@ -17,7 +17,7 @@ read_scope: 正文已读
 
 # RAG 参考架构
 
-RAG（检索增强生成）的标准参考架构包含两条流：查询时运行的应用流，以及为检索准备数据的数据管道。两条流的组件与产品对应关系，以及企业场景中的数据流，见 [企业知识助手](../../场景与案例/企业知识问答/scenario-enterprise-knowledge-assistant.md)。
+RAG（检索增强生成）的标准参考架构包含两条流：查询时运行的应用流，以及为检索准备数据的数据管道。两条流的组件与产品对应关系，以及企业场景中的数据流，见 [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)。
 
 ## 解决的典型问题
 
@@ -58,7 +58,7 @@ RAG（检索增强生成）的标准参考架构包含两条流：查询时运�
 3. **向量化（Embed）**：用嵌入模型把块及需参与向量检索的字段转为向量。
 4. **持久化（Persist）**：把块写入搜索索引，供应用流检索。
 
-分块与向量化也可以交给索引器完成（集成向量化），操作步骤见 [分块与向量化操作](../数据准备/rag-chunking-vectorization.md)。
+分块与向量化也可以交给索引器完成（集成向量化），操作步骤见 [分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization)。
 
 ## 标准 RAG 与 Agentic RAG
 
@@ -66,7 +66,7 @@ RAG（检索增强生成）的标准参考架构包含两条流：查询时运�
 | --- | --- | --- |
 | 检索决策 | 设计时固定，每次查询走同一条流程 | 代理在运行时决定是否检索、查哪个索引、检索几步 |
 | 适用场景 | 单次检索、单一索引即可回答 | 多步推理、动态选择来源、运行时拆分查询、检索与动作结合 |
-| 评测维度 | 见[RAG 评测指标](../检索质量优化/rag-evaluation-metrics.md) | 工具选择准确率、每次请求的工具调用次数与端到端延迟 |
+| 评测维度 | 见[RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics) | 工具选择准确率、每次请求的工具调用次数与端到端延迟 |
 
 标准 RAG 按固定顺序执行，不适合所有场景。选型需要结合查询类型判断。
 
@@ -77,23 +77,23 @@ RAG（检索增强生成）的标准参考架构包含两条流：查询时运�
 | 阶段 | 要做的事 | 关键决策 |
 | --- | --- | --- |
 | 准备 | 明确业务领域；收集有代表性的测试文档和测试查询，包括合成查询和文档未覆盖的查询 | 测试集能否代表真实问题 |
-| 分块 | 评估分块成本；判断媒体内容中哪些要忽略、哪些要保留；选择分块方法 | 分块方法是否与文档结构匹配，见[分块方案对比](../数据准备/rag-chunking-comparison.md) |
+| 分块 | 评估分块成本；判断媒体内容中哪些要忽略、哪些要保留；选择分块方法 | 分块方法是否与文档结构匹配，见[分块方案对比](https://docs.lunalight.top/article/rag-chunking-comparison) |
 | 块丰富 | 清洗块内容；补充元数据 | 哪些元数据用于过滤与检索 |
 | 嵌入 | 选择并评估嵌入模型 | 领域词汇是否与模型词汇匹配 |
 | 信息检索 | 配置索引与向量设置；选择向量、全文、混合或多次检索；评估检索结果 | 是否需要查询拆分与过滤 |
-| 端到端评估 | 评估回答质量指标；记录超参数与结果；聚合并可视化 | 指标定义见[RAG 评测指标](../检索质量优化/rag-evaluation-metrics.md) |
+| 端到端评估 | 评估回答质量指标；记录超参数与结果；聚合并可视化 | 指标定义见[RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics) |
 
 ## 企业部署的约束
 
-企业部署在管线之外增加网络、身份、内容安全与区域约束，边界见 [企业 AI 参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md)。管线本身有两项约束：
+企业部署在管线之外增加网络、身份、内容安全与区域约束，边界见 [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)。管线本身有两项约束：
 
-- 使用安全过滤模式时，每个索引块都要带有授权标识字段。权限过滤的做法见[安全过滤](../Azure%20AI%20Search/权限与网络/search-security-filter.md)。
+- 使用安全过滤模式时，每个索引块都要带有授权标识字段。权限过滤的做法见[安全过滤](https://docs.lunalight.top/article/search-security-filter)。
 - 保留独立的、可定期更新的权威数据源，以便重建索引。
 
 ## 失败模式
 
 - **阶段相互影响。** 分块、嵌入与检索的问题会相互放大，需要逐阶段验证。
-- **无权内容进入提示词。** 场景层面的表现与检验方法见[企业知识助手](../../场景与案例/企业知识问答/scenario-enterprise-knowledge-assistant.md)的失败模式与验收。
+- **无权内容进入提示词。** 场景层面的表现与检验方法见[企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)的失败模式与验收。
 - **嵌入调用被限流。** 集成向量化使用模型配额，服务会对限流请求执行内置重试。配额仍不足时，索引器可能有文档未处理；为索引器设置计划运行可再次处理未完成项。详见[集成向量化概览](https://learn.microsoft.com/en-us/azure/search/vector-search-integrated-vectorization)。
 - **工具与模型、区域组合不支持。** 工具支持取决于模型与区域。不支持的组合可能在创建时通过，运行时失败。
 - **数据源缺少权威副本。** 没有独立的权威数据源时，索引损坏或分块策略变更后无法从源头重建。
@@ -105,12 +105,12 @@ RAG（检索增强生成）的标准参考架构包含两条流：查询时运�
 - 查询量与并发：决定检索调用与模型调用的次数。
 - 嵌入模型的配额：索引与查询若共用同一模型的配额，二者会相互影响。
 
-估算方法见 [成本估算方法](../../架构与选型/成本与容量/cost-estimation-method.md)。
+估算方法见 [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)。
 
 ## 参考实现入口
 
-- 门户与操作步骤：[用导入数据向导创建向量检索索引](../Azure%20AI%20Search/索引与数据摄取/search-import-wizard-index.md) 与 [分块与向量化操作](../数据准备/rag-chunking-vectorization.md)。
-- 开源样例：[开源项目索引](../../MVP%20实验室与资源/示例仓库/samples-open-source-index.md)。
+- 门户与操作步骤：[用导入数据向导创建向量检索索引](https://docs.lunalight.top/article/search-import-wizard-index) 与 [分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization)。
+- 开源样例：[开源项目索引](https://docs.lunalight.top/article/samples-open-source-index)。
 
 ## 架构图
 
@@ -126,19 +126,19 @@ RAG（检索增强生成）的标准参考架构包含两条流：查询时运�
 
 ## 相关页面
 
-- [分块方案对比](../数据准备/rag-chunking-comparison.md)
-- [分块与向量化操作](../数据准备/rag-chunking-vectorization.md)
-- [RAG 评测指标](../检索质量优化/rag-evaluation-metrics.md)
-- [安全过滤](../Azure%20AI%20Search/权限与网络/search-security-filter.md)
-- [企业 AI 参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md)
-- [网络隔离](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-network-isolation.md)
-- [部署类型](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md)
-- [成本估算方法](../../架构与选型/成本与容量/cost-estimation-method.md)
+- [分块方案对比](https://docs.lunalight.top/article/rag-chunking-comparison)
+- [分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization)
+- [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)
+- [安全过滤](https://docs.lunalight.top/article/search-security-filter)
+- [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)
+- [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)
+- [部署类型](https://docs.lunalight.top/article/foundry-deployment-types)
+- [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)
 
 ## 限制
 
 - 延迟、成本、并发与配额需要按实际负载测算。
-- 管线设计不包含多区域容灾，区域边界见 [企业 AI 参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md)。
+- 管线设计不包含多区域容灾，区域边界见 [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)。
 - 编排框架和托管服务会更新，支持范围见[RAG 解决方案设计与评估指南](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide)。
 - 区域、模型与工具支持，以及配额限制会随官方更新变化，最新说明见 [企业 Foundry 聊天基线](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat)。
 - 检索与回答的通过阈值由团队按业务要求确定。

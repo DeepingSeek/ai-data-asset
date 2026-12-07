@@ -66,7 +66,7 @@ AI 工作负载分布在多个订阅和环境时，平台 landing zone 为工作
 
 - Microsoft Foundry 资源可以加入工作负载 landing zone 的环境中，AI 能力按工作负载逐个部署。
 - 数据与 AI 工作负载可以作为独立的工作负载 landing zone，与平台 landing zone 由平台团队与工作团队分别管理。
-- 具体的 AI 安全与网络控制（例如私有端点、出口防火墙、托管标识）见[企业 AI 参考架构](../企业参考架构/arch-enterprise-ai-reference.md)与[安全基线](../../评测与运行治理/安全与护栏/安全治理/arch-security-baseline.md)。
+- 具体的 AI 安全与网络控制（例如私有端点、出口防火墙、托管标识）见[企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)与[安全基线](https://docs.lunalight.top/article/arch-security-baseline)。
 
 ## Azure Policy 的落地方式
 
@@ -80,13 +80,13 @@ Azure Policy 用于评估资源是否符合组织规则，并可审计、拒绝�
 
 ## 数据驻留与区域策略
 
-位置类策略限制资源可创建的区域，但不决定推理数据的处理范围。推理数据范围由部署类型决定，详见[部署类型与区域范围](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md)。有驻留要求时，应同时核对资源位置策略和部署类型。
+位置类策略限制资源可创建的区域，但不决定推理数据的处理范围。推理数据范围由部署类型决定，详见[部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。有驻留要求时，应同时核对资源位置策略和部署类型。
 
 ## 日志集中
 
 - 平台团队可集中管理 Log Analytics 工作区，并统一设定诊断日志与活动日志的保留期和访问权限。
 - 可用 DeployIfNotExists 策略为符合条件的新建资源配置诊断设置，避免逐个手工配置。
-- AI 应用的追踪与评测数据见[可观测性概览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md)。日志中不记录不必要的敏感提示词。
+- AI 应用的追踪与评测数据见[可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)。日志中不记录不必要的敏感提示词。
 
 ## Defender 与安全监控
 
@@ -97,7 +97,7 @@ Azure Policy 用于评估资源是否符合组织规则，并可审计、拒绝�
 ## 命名、标签与资源锁
 
 - **命名**：按资源类型选择 CAF 建议的命名组件，例如工作负载、环境、资源类型或区域；各类资源的命名约束不同。规则见[资源命名](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming)，并写入立项模板供评审核对。
-- **标签**：按团队、项目或环境定义成本归属标签，规则见[资源标签](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-tagging)。资源组标签不会自动继承到资源；可用 Azure Policy 按组织规则强制标签规范，具体策略定义见[内置策略目录](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies)（方法见[成本估算方法](../成本与容量/cost-estimation-method.md)）。
+- **标签**：按团队、项目或环境定义成本归属标签，规则见[资源标签](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-tagging)。资源组标签不会自动继承到资源；可用 Azure Policy 按组织规则强制标签规范，具体策略定义见[内置策略目录](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies)（方法见[成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)）。
 - **资源锁**：可对共享资源（如网络、Key Vault、Log Analytics 工作区）设置删除锁（CanNotDelete），防止控制平面删除。不对需要频繁变更的资源设置只读锁（ReadOnly），因为它会阻止控制平面更新，包括自动化操作；数据平面操作不受资源锁控制。锁的类型与作用范围见[资源锁](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources)。
 
 ## 失败模式

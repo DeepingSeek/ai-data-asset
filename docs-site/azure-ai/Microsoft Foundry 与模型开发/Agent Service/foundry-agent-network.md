@@ -15,7 +15,7 @@ read_scope: 正文已读
 
 # Agent 出站网络与防火墙
 
-为提示词智能体、托管智能体和评测的出站流量配置自有虚拟网络（虚拟网络注入），并通过防火墙检查和控制出站访问。入站隔离（专用终结点与公共访问）见 [网络隔离](../身份、网络与访问/foundry-network-isolation.md)。
+为提示词智能体、托管智能体和评测的出站流量配置自有虚拟网络（虚拟网络注入），并通过防火墙检查和控制出站访问。入站隔离（专用终结点与公共访问）见 [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)。
 
 ## 适用场景
 
@@ -35,7 +35,7 @@ read_scope: 正文已读
 
 1. 在 Azure 门户搜索 Foundry，选择“Create a resource”。
 2. 完成“Basics”后，进入“Storage”选项卡，在“Agent service”下选择“Select resources”。Basic setup 会把 Storage、Foundry IQ 和 Cosmos DB 留空，由部署自动创建。使用虚拟网络注入时，需要标准设置，并自带这三类资源。
-3. 进入“Network”选项卡，把公共访问设为“Disabled”，并添加专用终结点。入站专用终结点的步骤见 [网络隔离](../身份、网络与访问/foundry-network-isolation.md)。
+3. 进入“Network”选项卡，把公共访问设为“Disabled”，并添加专用终结点。入站专用终结点的步骤见 [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)。
 4. 出现“Virtual network injection”下拉框后，先选择虚拟网络，再选择委派给 `Microsoft.App/environments` 的子网。
 5. 继续完成项目创建，在“Review + create”中确认后创建。
 6. 另行为 Foundry IQ、Azure Storage 和 Azure Cosmos DB 创建专用终结点。部署 Foundry 资源时，它们不会自动创建。
@@ -76,7 +76,7 @@ az role assignment create \
 - 部署源码型托管智能体时，还需放行部署所需的端点，见官方页面。
 - 不需要的可选端点可以阻断，代价是损失对应功能。例如不允许 A365 端点时，可把 Foundry 资源的 `a365LoggingEnabled` 设为 `false`。该设置只对之后启动的会话生效，已开始的会话会继续尝试连接，直到结束。
 
-![图：Agent 出站流量经子网、防火墙与四类工具路径的示意（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-agent-network-01.png)
+![图：Agent 出站流量经子网、防火墙与四类工具路径的示意](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-agent-network-01.png)
 
 工具流量的路径如下。各工具的支持状态以官方页面的工具表为准。
 
@@ -92,7 +92,7 @@ az role assignment create \
 出站网络配置若需撤销，按问题类型处理：
 
 1. **防火墙或 NSG 放行问题。** 只修改防火墙规则或 NSG 规则，无需回滚网络配置。修改后重新做一次出站验证。
-2. **入站访问。** 移除专用终结点不会让项目公开可访问。需要临时恢复公共访问时，按 [网络隔离](../身份、网络与访问/foundry-network-isolation.md) 中的步骤开放“All networks”。
+2. **入站访问。** 移除专用终结点不会让项目公开可访问。需要临时恢复公共访问时，按 [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) 中的步骤开放“All networks”。
 3. **撤销出站注入。** 新建一个不带出站注入的 Foundry 资源，迁移智能体和数据，验证后再删除旧资源。
 4. **删除顺序。** 先删除 Foundry 资源，再在“Manage deleted resources”中清除（purge）软删除的资源，最后删除虚拟网络。顺序错误会导致子网仍被占用。清除后，子网释放需要一段时间，重试前应等待。
 

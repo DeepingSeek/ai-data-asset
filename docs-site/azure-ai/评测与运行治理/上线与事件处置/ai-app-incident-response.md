@@ -17,7 +17,7 @@ read_scope: 正文已读
 
 AI 应用出现质量退化、安全问题、成本异常或可用性故障时，先止血，再定位原因，然后回滚或修复，最后复盘。流程适用于提示词、工具定义、模型部署与数据变更引发的问题。
 
-![图：AI 应用事件从发现、止血、定位到可回退与否的分支，经验证后复盘并回写回归集，对外沟通与处置并行（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/ai-app-incident-response-01.png)
+![图：AI 应用事件从发现、止血、定位到可回退与否的分支，经验证后复盘并回写回归集，对外沟通与处置并行](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/ai-app-incident-response-01.png)
 
 ## 适用范围
 
@@ -28,7 +28,7 @@ AI 应用事件指应用的输出或行为偏离预期，并且已经影响用�
 - **成本异常**：某类请求的 token 用量突然上升，或智能体反复调用模型而没有结束。
 - **可用性故障**：应用无法调用模型部署，或响应延迟明显变长。
 
-平台层的错误（状态码、配额、部署失败）按 [Azure AI 平台排障工具链](azure-ai-troubleshooting-toolchain.md) 处理。
+平台层的错误（状态码、配额、部署失败）按 [Azure AI 平台排障工具链](https://docs.lunalight.top/article/azure-ai-troubleshooting-toolchain) 处理。
 
 ## 分级
 
@@ -49,7 +49,7 @@ AI 应用事件指应用的输出或行为偏离预期，并且已经影响用�
 
 ## 发现与告警
 
-事件通常从告警、持续评测分数下降或用户反馈中发现。告警规则与 trace 的配置见 [追踪与监控](../追踪与监控/foundry-tracing-monitoring.md)。告警触发后，按下文的止血、定位、回滚、对外沟通与复盘顺序处置。
+事件通常从告警、持续评测分数下降或用户反馈中发现。告警规则与 trace 的配置见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)。告警触发后，按下文的止血、定位、回滚、对外沟通与复盘顺序处置。
 
 ## 止血
 
@@ -66,7 +66,7 @@ AI 应用事件指应用的输出或行为偏离预期，并且已经影响用�
 
 定位时，按版本维度拆分数据，比较事件前后的差异。维度包括提示词版本、工具版本、模型部署、索引版本与数据集版本。
 
-建议每条 trace 都带上这些版本字段，以便按版本过滤。只在某个版本出现的问题，重点检查该版本的变更；所有版本都出现的问题，重点检查模型部署、索引或上游数据。整体的观测方法见 [可观测性概览](../追踪与监控/foundry-observability-overview.md)。
+建议每条 trace 都带上这些版本字段，以便按版本过滤。只在某个版本出现的问题，重点检查该版本的变更；所有版本都出现的问题，重点检查模型部署、索引或上游数据。整体的观测方法见 [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)。
 
 ## 回滚
 
@@ -76,7 +76,7 @@ AI 应用事件指应用的输出或行为偏离预期，并且已经影响用�
 - 变更记录完整：记录每次变更的内容、操作人、时间，以及对应的评测结果。
 - 无法回退的变更：例如数据已删除或索引已重建且旧版本已丢失，先止血，再安排修复，不依赖回滚。
 
-回滚后，按 [上线门禁与回归](../应用与智能体评测/eval-release-gates.md) 的“回滚与上线决策”一节复跑回归集。回归集的维护规则也在该页。
+回滚后，按 [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) 的“回滚与上线决策”一节复跑回归集。回归集的维护规则也在该页。
 
 ## 验证
 
@@ -108,7 +108,7 @@ AI 应用事件指应用的输出或行为偏离预期，并且已经影响用�
 
 ## 相关页面
 
-平台层的错误见 [Azure AI 平台排障工具链](azure-ai-troubleshooting-toolchain.md)。告警与 trace 的配置见 [追踪与监控](../追踪与监控/foundry-tracing-monitoring.md)。观测对象与数据流的概念见 [可观测性概览](../追踪与监控/foundry-observability-overview.md)。回归集与上线门禁见 [上线门禁与回归](../应用与智能体评测/eval-release-gates.md)。
+平台层的错误见 [Azure AI 平台排障工具链](https://docs.lunalight.top/article/azure-ai-troubleshooting-toolchain)。告警与 trace 的配置见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)。观测对象与数据流的概念见 [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)。回归集与上线门禁见 [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)。
 
 ## 限制
 

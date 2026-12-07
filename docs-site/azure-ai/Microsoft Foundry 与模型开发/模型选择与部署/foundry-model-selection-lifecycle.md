@@ -19,7 +19,7 @@ read_scope: 正文已读
 
 ## 适用范围
 
-按模型能力、生命周期和版本状态筛选候选项。选定模型后，再按 [部署方式](foundry-choose-deployment.md)、[部署类型](foundry-deployment-types.md) 和 [配额与速率限制](aoai-quotas-rate-limits.md) 确认部署条件。
+按模型能力、生命周期和版本状态筛选候选项。选定模型后，再按 [部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)、[部署类型](https://docs.lunalight.top/article/foundry-deployment-types) 和 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) 确认部署条件。
 
 ## 选型维度
 
@@ -62,7 +62,7 @@ read_scope: 正文已读
 5. 评估替代模型。用自己的应用、提示词和代表性数据比较质量、延迟和成本，并确认 API 兼容、功能支持、区域、容量和配额。官方页面指定的替代模型是推荐的迁移目标，但不限制手动选择。
 6. 切换流量。Provisioned 部署可以原地迁移，也可以新建并行部署，切换流量后删除旧部署。确认新部署稳定后再删除旧部署。
 
-![图：版本退役后按部署类型与 versionUpgradeOption 判断迁移路径（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-model-selection-lifecycle-01.png)
+![图：版本退役后按部署类型与 versionUpgradeOption 判断迁移路径](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-model-selection-lifecycle-01.png)
 
 ## 限制
 

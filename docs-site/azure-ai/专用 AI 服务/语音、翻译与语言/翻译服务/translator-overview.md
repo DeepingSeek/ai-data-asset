@@ -17,7 +17,7 @@ sources:
 read_scope: 正文已读
 ---
 
-应用需要多语言文本时可选择 Azure Translator 文本翻译；批量翻译文件并保留格式时选择异步文档翻译；需要领域术语或风格时评估自定义翻译。语音实时互译应选择语音服务，文本翻译的 Python 调用见[翻译快速开始](translator-quickstart.md)。
+应用需要多语言文本时可选择 Azure Translator 文本翻译；批量翻译文件并保留格式时选择异步文档翻译；需要领域术语或风格时评估自定义翻译。语音实时互译应选择语音服务，文本翻译的 Python 调用见[翻译快速开始](https://docs.lunalight.top/article/translator-quickstart)。
 
 ## 解决的典型问题
 
@@ -46,7 +46,7 @@ read_scope: 正文已读
 | 在应用中调用文本翻译 | REST API 或文本翻译 SDK |
 | 批量翻译大量文档 | 文档翻译（异步），需准备 Blob 存储 |
 | 需要行业术语或风格 | Custom Translator 或自适应自定义翻译 |
-| 语音之间的实时互译 | 语音服务的语音翻译，见[语音服务概览](../语音服务/speech-overview.md) |
+| 语音之间的实时互译 | 语音服务的语音翻译，见[语音服务概览](https://docs.lunalight.top/article/speech-overview) |
 
 ## 限制
 

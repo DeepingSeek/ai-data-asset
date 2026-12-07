@@ -39,14 +39,14 @@ read_scope: 正文已读
 1. 音频是实时产生的流，还是已经录好的文件？实时流选实时转写。
 2. 已录好的文件：需要同步结果，选快速转写；文件多且可以异步处理，选批量转写。批量转写通过 REST API 提交，结果异步取回。
 3. 术语或背景噪声影响识别：先用基础模型测试，结果不足时再评估自定义语音模型。
-4. 通话录音的批量分析，见[客户服务通话的分析流水线](../../../场景与案例/客户服务分析/call-analysis-after-call.md)。
-5. 需要判断音频里说的是哪种语言，用 Speech 的语言识别。判断文本是哪种语言，用语言服务的语言检测。两者的边界见[语言服务概览](../语言服务/language-overview.md)。
+4. 通话录音的批量分析，见[客户服务通话的分析流水线](https://docs.lunalight.top/article/call-analysis-after-call)。
+5. 需要判断音频里说的是哪种语言，用 Speech 的语言识别。判断文本是哪种语言，用语言服务的语言检测。两者的边界见[语言服务概览](https://docs.lunalight.top/article/language-overview)。
 
-![图：按音频是否实时、是否需要同步结果选择转写形态，识别质量不足时再评估自定义语音模型（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/speech-overview-01.png)
+![图：按音频是否实时、是否需要同步结果选择转写形态，识别质量不足时再评估自定义语音模型](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/speech-overview-01.png)
 
 ## 参考实现入口
 
-- [语音转文字快速开始](speech-to-text-quickstart.md)：上手步骤与最小示例。
+- [语音转文字快速开始](https://docs.lunalight.top/article/speech-to-text-quickstart)：上手步骤与最小示例。
 - [Speech SDK 示例仓库](https://github.com/Azure-Samples/cognitive-services-speech-sdk)：语音转文本、语音合成与语音翻译的 SDK 与 REST 示例，其中包含批量转写示例。
 
 ## 限制

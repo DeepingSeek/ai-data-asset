@@ -15,7 +15,7 @@ sources:
 read_scope: 正文已读
 ---
 
-在 Microsoft Foundry 门户中为 agent、模型或数据集创建评测、运行并查看结果。上线前用它检验 agent 的行为与安全表现，上线后用它评测真实会话。SDK 方式与评测概念见 [可观测性概览](../追踪与监控/foundry-observability-overview.md)。
+在 Microsoft Foundry 门户中为 agent、模型或数据集创建评测、运行并查看结果。上线前用它检验 agent 的行为与安全表现，上线后用它评测真实会话。SDK 方式与评测概念见 [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)。
 
 ## 解决的典型问题
 
@@ -37,7 +37,7 @@ read_scope: 正文已读
 | 角色 | 项目上的 Foundry User 角色；其他评测工作流所需的权限见 [评测工作流权限](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluation-permissions) |
 | 判分模型权限 | 若评测会调用模型部署，当前身份还需在 Foundry account 级有 Foundry User 角色；项目级角色不授权模型推理，详见上方权限链接 |
 | Traces 权限 | 评测 Traces 时，项目托管身份需在连接的 Application Insights 资源上有 Reader；若表受保护，还需 Privileged Monitoring Data Reader。权限范围见上方链接 |
-| 评测对象 | 与目标对应：项目中的 agent、已部署或可即时访问的模型、CSV 或 JSONL 数据集。托管 agent 的部署见 [托管 agent 部署](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-hosted-agent-azd.md) |
+| 评测对象 | 与目标对应：项目中的 agent、已部署或可即时访问的模型、CSV 或 JSONL 数据集。托管 agent 的部署见 [托管 agent 部署](https://docs.lunalight.top/article/foundry-hosted-agent-azd) |
 | Azure OpenAI 连接 | 已部署的 GPT 模型，用于 AI 辅助质量评测 |
 
 ## 选择评测方式
@@ -66,7 +66,7 @@ read_scope: 正文已读
    - 风险与安全评测器（仅单轮）：暴力、性内容、自伤、仇恨与不公平等。
    - 自定义评测器：使用项目中已定义的评测器。
 
-   门户会按对象与范围预选评测器。评测器组合见 [评测指标与方法](eval-metrics-methods.md) 的“按应用类型组合”。
+   门户会按对象与范围预选评测器。评测器组合见 [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods) 的“按应用类型组合”。
 8. 命名并提交，在 Evaluation 列表中查看状态。
 
 ## 验证
@@ -77,7 +77,7 @@ read_scope: 正文已读
 
 ## 上线决策
 
-评测运行与结果解释见本页“验证”与“排错”。上线是否通过及人工复核要求见[上线门禁与回归](eval-release-gates.md)。
+评测运行与结果解释见本页“验证”与“排错”。上线是否通过及人工复核要求见[上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)。
 
 ## 排错
 
@@ -89,7 +89,7 @@ read_scope: 正文已读
 | 必填字段显示为未分配 | 评测器要求的字段未映射 | 手动指定列，否则评测器会失败 |
 | 创建评测返回限流 | 评测运行创建频率超过租户、订阅或项目的限制 | 按响应中的 retry-after 等待，使用指数退避重试 |
 
-评测未通过时的回滚与上线决策，见 [上线门禁与回归](eval-release-gates.md) 的“回滚与上线决策”一节。
+评测未通过时的回滚与上线决策，见 [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) 的“回滚与上线决策”一节。
 
 ## 限制
 

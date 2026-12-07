@@ -27,9 +27,9 @@ sources:
 | 项目 | 要求 |
 | --- | --- |
 | 被评测对象 | 明确应用或智能体的名称与版本，并说明形态：单轮问答、RAG，还是多轮 agent。形态决定数据格式，见第 7 步。 |
-| 目标指标 | 列出要判断的质量与安全维度，并选定对应的评测器，见 [评测指标与方法](eval-metrics-methods.md)。 |
+| 目标指标 | 列出要判断的质量与安全维度，并选定对应的评测器，见 [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)。 |
 | 责任人 | 指定数据负责人（采集与脱敏）、标注负责人（指南与裁定）和应用负责人（签收数据集版本）。一人可兼任，但三项职责要分别记录。 |
-| 平台权限 | 在 Foundry 项目中具备所需角色，权限要求见 [运行评测](foundry-run-evaluation.md)。 |
+| 平台权限 | 在 Foundry 项目中具备所需角色，权限要求见 [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)。 |
 
 ## 样本来源
 
@@ -68,7 +68,7 @@ sources:
 - 类别覆盖：正常、边界、攻击或误用、已知失败四类都有样本，并且每类都能单独查看结果。
 - 分歧已解决：所有标注分歧都有裁定记录，指南已按裁定结果修订。
 - 版本已记录：数据集版本号、变更说明、脱敏规则、标注指南版本都已写入记录。每次评测运行都记录了所用的数据集版本。
-- 运行状态：导入后的评测运行状态为已完成（Completed），见 [运行评测](foundry-run-evaluation.md) 的“验证”。
+- 运行状态：导入后的评测运行状态为已完成（Completed），见 [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation) 的“验证”。
 
 ## 排错
 
@@ -82,15 +82,15 @@ sources:
 ## 回滚或清理
 
 - 旧版本的评测数据集保留原版本号，并标注为已停用。历史版本与它对应的评测结果、指南版本一起保留，以便追溯以前的结论。不删除历史版本。
-- 删除单条样本时记录原因，参见 [上线门禁与回归](eval-release-gates.md) 的“样例集准备”。
+- 删除单条样本时记录原因，参见 [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) 的“样例集准备”。
 - 若发现个人信息或凭据已进入样本，按团队的安全事件流程处置，从新版本中移除该样本。历史版本中的敏感内容由安全负责人决定处理方式，并记录处理结果。已使用该版本得出的评测结论需要重新评估。
 
 ## 相关页面
 
-- [运行评测](foundry-run-evaluation.md)
-- [评测指标与方法](eval-metrics-methods.md)
-- [上线门禁与回归](eval-release-gates.md)
-- [Agent 评测方法](eval-agent-methods.md)
+- [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)
+- [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)
+- [上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)
+- [Agent 评测方法](https://docs.lunalight.top/article/eval-agent-methods)
 
 ## 限制
 

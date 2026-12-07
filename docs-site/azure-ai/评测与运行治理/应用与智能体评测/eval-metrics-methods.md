@@ -59,7 +59,7 @@ read_scope: 正文已读
 
 上述 Retrieval、Document Retrieval 与 Groundedness Pro 的输入字段、评分输出和配置参数见 [RAG evaluator 参考](https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators)。
 
-利用率、完整性与相似度等检索侧诊断指标的计算方法见 [RAG 评测指标](../../RAG%20与知识工程/检索质量优化/rag-evaluation-metrics.md)。agent 类 evaluator（Task Adherence、Tool Call Accuracy 等）的完整列表见 [Agent 评测方法](eval-agent-methods.md)。
+利用率、完整性与相似度等检索侧诊断指标的计算方法见 [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)。agent 类 evaluator（Task Adherence、Tool Call Accuracy 等）的完整列表见 [Agent 评测方法](https://docs.lunalight.top/article/eval-agent-methods)。
 
 ## 评测层级
 

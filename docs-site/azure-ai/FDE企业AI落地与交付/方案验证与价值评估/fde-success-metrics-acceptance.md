@@ -51,7 +51,7 @@ read_scope: 仅元数据
 | 成本与延迟 | 记录每次请求的耗时与成本，统计均值与高分位 | 效果达标，但运行成本或响应时间无法接受 |
 | 安全测试 | 包括越权访问、提示注入、敏感信息泄露等用例，结果单列报告 | 功能指标达标，掩盖安全缺陷 |
 
-测试集的构建、评测器与红队测试的方法见 [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)、[评测方法与指标](../../评测与运行治理/应用与智能体评测/eval-metrics-methods.md) 和 [红队测试](../../评测与运行治理/应用与智能体评测/eval-red-teaming.md)。
+测试集的构建、评测器与红队测试的方法见 [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)、[评测方法与指标](https://docs.lunalight.top/article/eval-metrics-methods) 和 [红队测试](https://docs.lunalight.top/article/eval-red-teaming)。
 
 ## 权衡
 
@@ -88,12 +88,12 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [Demo、PoC、Pilot 与 Production](fde-demo-poc-pilot-production.md)：各阶段的验收门槛与退出条件。
-- [企业 RAG PoC：从样本文档到可验证答案](fde-rag-poc.md)：检索命中与回答有据的判定示例。
-- [评测数据集准备](../../评测与运行治理/应用与智能体评测/eval-dataset-preparation.md)：测试集的构建。
-- [评测方法与指标](../../评测与运行治理/应用与智能体评测/eval-metrics-methods.md)：评测指标的计算与选择。
-- [红队测试](../../评测与运行治理/应用与智能体评测/eval-red-teaming.md)：安全测试的方法。
-- [RAG 质量评测指标](../../RAG%20与知识工程/检索质量优化/rag-evaluation-metrics.md)：检索与生成质量指标的说明。
+- [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)：各阶段的验收门槛与退出条件。
+- [企业 RAG PoC：从样本文档到可验证答案](https://docs.lunalight.top/article/fde-rag-poc)：检索命中与回答有据的判定示例。
+- [评测数据集准备](https://docs.lunalight.top/article/eval-dataset-preparation)：测试集的构建。
+- [评测方法与指标](https://docs.lunalight.top/article/eval-metrics-methods)：评测指标的计算与选择。
+- [红队测试](https://docs.lunalight.top/article/eval-red-teaming)：安全测试的方法。
+- [RAG 质量评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)：检索与生成质量指标的说明。
 
 ## 参考来源
 

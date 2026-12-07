@@ -18,13 +18,13 @@ read_scope: 正文已读
 
 | 项 | 要求 | 备注 |
 | --- | --- | --- |
-| Azure 订阅与 Speech 资源 | 必需 | 创建资源并取得密钥与终结点的步骤见[凭据与端点说明](../../../开始/开发者入门路线/service-credentials-endpoints.md) |
+| Azure 订阅与 Speech 资源 | 必需 | 创建资源并取得密钥与终结点的步骤见[凭据与端点说明](https://docs.lunalight.top/article/service-credentials-endpoints) |
 | 音频输出设备 | 必需 | 示例使用默认扬声器播放，计算机需要有可用的默认音频输出设备 |
 | Python 与 SDK | 必需 | Python 版本要求以[官方快速开始](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-text-to-speech)为准 |
 
 ## 设置环境变量
 
-示例读取两个环境变量：`SPEECH_KEY` 保存资源密钥，`ENDPOINT` 保存资源终结点，形如 `https://<资源名>.cognitiveservices.azure.com`。与[语音转文字快速开始](speech-to-text-quickstart.md)使用相同的变量名。不要把密钥写进代码。
+示例读取两个环境变量：`SPEECH_KEY` 保存资源密钥，`ENDPOINT` 保存资源终结点，形如 `https://<资源名>.cognitiveservices.azure.com`。与[语音转文字快速开始](https://docs.lunalight.top/article/speech-to-text-quickstart)使用相同的变量名。不要把密钥写进代码。
 
 Windows（命令提示符）：
 
@@ -113,8 +113,8 @@ elif speech_synthesis_result.reason == speechsdk.ResultReason.Canceled:
 
 ## 相关页面
 
-- [语音转文字快速开始](speech-to-text-quickstart.md)：语音识别的 Python 示例，使用相同的环境变量。
-- [语音服务概览](speech-overview.md)：语音服务的能力范围与资源概述。
+- [语音转文字快速开始](https://docs.lunalight.top/article/speech-to-text-quickstart)：语音识别的 Python 示例，使用相同的环境变量。
+- [语音服务概览](https://docs.lunalight.top/article/speech-overview)：语音服务的能力范围与资源概述。
 
 ## 参考来源
 

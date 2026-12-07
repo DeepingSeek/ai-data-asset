@@ -26,11 +26,11 @@ read_scope: 正文已读
 
 使用多服务 Foundry 资源密钥调用翻译服务时，还需要设置区域请求头，见[官方认证说明](https://learn.microsoft.com/en-us/azure/ai-services/authentication)。
 
-![图：按运行环境、组织要求与密钥保存方式选择认证方式（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/service-credentials-endpoints-01.png)
+![图：按运行环境、组织要求与密钥保存方式选择认证方式](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/service-credentials-endpoints-01.png)
 
 ## 生产环境的选择
 
-- 应用运行在 Azure 资源上时，使用托管标识获取 Entra ID 令牌，应用代码中不保存凭据。托管标识与角色分配见[身份、RBAC 与访问控制](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md)。
+- 应用运行在 Azure 资源上时，使用托管标识获取 Entra ID 令牌，应用代码中不保存凭据。托管标识与角色分配见[身份、RBAC 与访问控制](https://docs.lunalight.top/article/foundry-identity-rbac)。
 - 组织统一使用 Entra ID 认证时，官方建议禁用本地认证（密钥），使调用方必须经过 Entra ID。
 - 必须保存密钥时，使用 Azure Key Vault 等受控凭据存储；不要将密钥放在代码、笔记本或仓库中。
 
@@ -49,12 +49,12 @@ read_scope: 正文已读
 
 | 服务 | 密钥变量 | 终结点变量 | 补充变量 | 对应页面 |
 | --- | --- | --- | --- | --- |
-| 语音服务 | `SPEECH_KEY` | `ENDPOINT` | 无 | [语音转文字快速开始](../../专用%20AI%20服务/语音、翻译与语言/语音服务/speech-to-text-quickstart.md) |
-| 语言服务 | `LANGUAGE_KEY` | `LANGUAGE_ENDPOINT` | 无 | [语言快速开始](../../专用%20AI%20服务/语音、翻译与语言/语言服务/language-quickstart.md) |
-| 图像分析 | `VISION_KEY` | `VISION_ENDPOINT` | 无 | [图像分析操作指南](../../专用%20AI%20服务/视觉与其他服务/image-analysis-howto.md) |
-| 翻译服务 | `TRANSLATOR_KEY` | 无 | `TRANSLATOR_REGION`，仅多服务或区域资源需要 | [翻译快速开始](../../专用%20AI%20服务/语音、翻译与语言/翻译服务/translator-quickstart.md) |
-| 文档智能 | `DOCUMENTINTELLIGENCE_API_KEY` | `DOCUMENTINTELLIGENCE_ENDPOINT` | 无 | [文档智能快速开始](../../专用%20AI%20服务/文档与内容理解/document-intelligence-quickstart.md) |
-| 内容理解 | `CONTENTUNDERSTANDING_KEY` | `CONTENTUNDERSTANDING_ENDPOINT` | 无 | [内容理解快速开始](../../专用%20AI%20服务/文档与内容理解/content-understanding-quickstart.md) |
+| 语音服务 | `SPEECH_KEY` | `ENDPOINT` | 无 | [语音转文字快速开始](https://docs.lunalight.top/article/speech-to-text-quickstart) |
+| 语言服务 | `LANGUAGE_KEY` | `LANGUAGE_ENDPOINT` | 无 | [语言快速开始](https://docs.lunalight.top/article/language-quickstart) |
+| 图像分析 | `VISION_KEY` | `VISION_ENDPOINT` | 无 | [图像分析操作指南](https://docs.lunalight.top/article/image-analysis-howto) |
+| 翻译服务 | `TRANSLATOR_KEY` | 无 | `TRANSLATOR_REGION`，仅多服务或区域资源需要 | [翻译快速开始](https://docs.lunalight.top/article/translator-quickstart) |
+| 文档智能 | `DOCUMENTINTELLIGENCE_API_KEY` | `DOCUMENTINTELLIGENCE_ENDPOINT` | 无 | [文档智能快速开始](https://docs.lunalight.top/article/document-intelligence-quickstart) |
+| 内容理解 | `CONTENTUNDERSTANDING_KEY` | `CONTENTUNDERSTANDING_ENDPOINT` | 无 | [内容理解快速开始](https://docs.lunalight.top/article/content-understanding-quickstart) |
 
 设置环境变量后，需要重新打开运行 Python 的终端，新变量才会生效。
 

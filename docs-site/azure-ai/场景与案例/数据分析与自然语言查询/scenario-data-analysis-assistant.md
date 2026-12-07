@@ -44,7 +44,7 @@ read_scope: 正文已读（Copilot for Power BI 概述、Fabric 数据代理概�
 不适用于：
 
 - 归因、因果或预测分析。数据代理只检索与汇总结构化数据，不执行高级分析、机器学习或因果推断。
-- 处理 PDF、Word、文本等非结构化文档。这类问题见[企业知识助手](../企业知识问答/scenario-enterprise-knowledge-assistant.md)。
+- 处理 PDF、Word、文本等非结构化文档。这类问题见[企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)。
 - 导出完整明细。数据代理的回答会限制并摘要返回的数据。
 
 ## 核心概念
@@ -87,7 +87,7 @@ read_scope: 正文已读（Copilot for Power BI 概述、Fabric 数据代理概�
 2. 问题跨多个数据源，或要作为独立入口发布给一组用户：用 Fabric 数据代理。
 3. 结果用于财务、对外披露或其他需要逐个数字可追溯的决策：以固定报表为准，问数只用于探索。
 
-![图：问数入口的选择顺序，依次判断问题范围、是否跨源或需独立发布，以及结果是否用于财务或对外披露（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-data-analysis-assistant-01.png)
+![图：问数入口的选择顺序，依次判断问题范围、是否跨源或需独立发布，以及结果是否用于财务或对外披露](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-data-analysis-assistant-01.png)
 
 ### 指标定义放在哪里
 
@@ -97,7 +97,7 @@ read_scope: 正文已读（Copilot for Power BI 概述、Fabric 数据代理概�
 
 ## 成本模块
 
-![图：问数成本结构：用量驱动项经计费项汇入月成本，容量费用未计入（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-data-analysis-assistant-02.png)
+![图：问数成本结构：用量驱动项经计费项汇入月成本，容量费用未计入](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-data-analysis-assistant-02.png)
 
 价格为 2026-12-04 的 Azure 公开零售价，币种为美元，取美国东部区域口径，不含税、折扣与协议价。Power BI Pro 单价取自其官网定价页，该页未标注区域。用量为示意假设，实际费用以官方定价页或 Azure 定价计算器为准。
 
@@ -134,13 +134,13 @@ read_scope: 正文已读（Copilot for Power BI 概述、Fabric 数据代理概�
 - 用无权限的测试账号查询受限数据，结果被拒绝或不可见。
 - 第一个计费周期内完成成本对账，偏差原因已记录。
 
-上线前的回归与门禁见[上线门禁与回归](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)。
+上线前的回归与门禁见[上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates)。
 
 ## 相关页面
 
-- [企业知识助手](../企业知识问答/scenario-enterprise-knowledge-assistant.md)：非结构化文档的问答场景。
-- [场景对比](../场景对比/scenario-comparison.md)：四类场景的选型入口。
-- [企业参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md)：身份、网络与运维要求。
+- [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)：非结构化文档的问答场景。
+- [场景对比](https://docs.lunalight.top/article/scenario-comparison)：四类场景的选型入口。
+- [企业参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)：身份、网络与运维要求。
 
 ## 限制
 

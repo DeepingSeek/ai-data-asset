@@ -53,10 +53,10 @@ Azure AI 的能力分为两类：可以直接调用的 AI 服务（Foundry Tools
 | 从文档抽取结构化数据 | Document Intelligence | 把文档转为可用于业务流程的数据 |
 | 对多种媒体内容做综合理解 | Content Understanding | 分析多种媒体类型 |
 | 检测不当内容 | Content Safety | 检测不希望出现的内容 |
-| 按业务定制图像识别 | Custom Vision（已公告计划退役） | 现有客户应规划迁移，替代路径见[视觉概览](../../专用%20AI%20服务/视觉与其他服务/vision-overview.md) |
+| 按业务定制图像识别 | Custom Vision（已公告计划退役） | 现有客户应规划迁移，替代路径见[视觉概览](https://docs.lunalight.top/article/vision-overview) |
 | 帮助用户阅读与理解文本 | Immersive Reader | 阅读辅助 |
-| 从企业文档检索依据，支撑 RAG | Foundry IQ（Azure AI Search） | 索引与检索，见[检索与排序](../../RAG%20与知识工程/Azure%20AI%20Search/检索与排序/search-retrieval-types.md) |
-| 大模型生成、多轮对话、智能体与工具调用 | Microsoft Foundry | 平台级选择，见[平台概览与能力地图](../../Microsoft%20Foundry%20与模型开发/平台概览/foundry-platform-overview.md) |
+| 从企业文档检索依据，支撑 RAG | Foundry IQ（Azure AI Search） | 索引与检索，见[检索与排序](https://docs.lunalight.top/article/search-retrieval-types) |
+| 大模型生成、多轮对话、智能体与工具调用 | Microsoft Foundry | 平台级选择，见[平台概览与能力地图](https://docs.lunalight.top/article/foundry-platform-overview) |
 
 ### 不适用的情况
 
@@ -66,7 +66,7 @@ Azure AI 的能力分为两类：可以直接调用的 AI 服务（Foundry Tools
 
 ## 选型步骤
 
-![图：选择 Azure AI 服务的决策路径（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/choose-azure-ai-service-01.png)
+![图：选择 Azure AI 服务的决策路径](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/choose-azure-ai-service-01.png)
 
 | 步骤 | 检查什么 | 结果 |
 | --- | --- | --- |

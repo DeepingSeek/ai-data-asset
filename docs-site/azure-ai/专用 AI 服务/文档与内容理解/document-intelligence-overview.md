@@ -19,7 +19,7 @@ volatility: medium
 
 # 文档智能概览
 
-文档智能（Azure Document Intelligence，属于 Foundry Tools）是基于机器学习的 OCR 与文档处理服务，把文字、表格与关键字段转为程序可用的结构化数据。版式固定、且属于预置模型覆盖范围的单据，优先使用预置模型。版式变化大或需要自定义字段时，评估自定义模型；需要生成式输出，或要处理音频、视频时，改用[内容理解](content-understanding-overview.md)。
+文档智能（Azure Document Intelligence，属于 Foundry Tools）是基于机器学习的 OCR 与文档处理服务，把文字、表格与关键字段转为程序可用的结构化数据。版式固定、且属于预置模型覆盖范围的单据，优先使用预置模型。版式变化大或需要自定义字段时，评估自定义模型；需要生成式输出，或要处理音频、视频时，改用[内容理解](https://docs.lunalight.top/article/content-understanding-overview)。
 
 ## 解决的典型问题
 
@@ -37,7 +37,7 @@ volatility: medium
 
 不适用：
 
-- 需要生成式输出（如摘要），或输入为音频、视频。这类需求改用[内容理解概览](content-understanding-overview.md)。
+- 需要生成式输出（如摘要），或输入为音频、视频。这类需求改用[内容理解概览](https://docs.lunalight.top/article/content-understanding-overview)。
 - 需要开放式问答或跨文档推理。文档智能只负责字段与结构的抽取。
 
 ## 核心概念
@@ -63,18 +63,18 @@ volatility: medium
 
 ## 选择路径
 
-1. 需要生成式输出（如摘要），或输入为音频、视频：评估[内容理解](content-understanding-overview.md)。
+1. 需要生成式输出（如摘要），或输入为音频、视频：评估[内容理解](https://docs.lunalight.top/article/content-understanding-overview)。
 2. 对单据抽取，先核对预置模型的类型与字段，评估是否满足业务要求。字段清单见[概述](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview)。
 3. 需要其他业务字段时，评估模型支持的查询字段功能，或训练自定义模型。版式固定时评估自定义模板模型，混合版式时评估自定义神经网络模型。
 4. 同一流程混有多种单据时，可用自定义分类器识别类型，再路由到对应抽取模型；也可评估用组合模型（composed）合并多个自定义模型。
 
-![图：文档智能选择路径：先判断是否需要生成式输出，再选择预置、模板或神经网络模型，多种单据时用分类器或组合模型（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/document-intelligence-overview-01.png)
+![图：文档智能选择路径：先判断是否需要生成式输出，再选择预置、模板或神经网络模型，多种单据时用分类器或组合模型](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/document-intelligence-overview-01.png)
 
 ## 置信度
 
 文档智能为部分分析结果返回置信度，表示预测正确的估计概率。并非所有字段都返回置信度。Content Understanding 的字段置信度和源定位取决于分析器配置。
 
-应分别检查文字识别与键值抽取的置信度。文字识别置信度偏低时，先改善输入文档质量；键值置信度偏低时，确认输入文档与训练文档属于同一类型。官方置信度说明指出，文字识别结果的置信度不影响键值抽取结果的置信度。自定义模型的字段分数还需按模型类型和接口版本解读，见[置信度说明](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence)。复核流程与阈值设定见[文档处理场景](../../场景与案例/智能文档处理/scenario-document-processing.md)。
+应分别检查文字识别与键值抽取的置信度。文字识别置信度偏低时，先改善输入文档质量；键值置信度偏低时，确认输入文档与训练文档属于同一类型。官方置信度说明指出，文字识别结果的置信度不影响键值抽取结果的置信度。自定义模型的字段分数还需按模型类型和接口版本解读，见[置信度说明](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence)。复核流程与阈值设定见[文档处理场景](https://docs.lunalight.top/article/scenario-document-processing)。
 
 ## 限制
 

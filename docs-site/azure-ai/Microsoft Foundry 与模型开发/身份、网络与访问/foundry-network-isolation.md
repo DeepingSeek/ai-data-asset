@@ -14,7 +14,7 @@ read_scope: 正文已读
 
 # 网络隔离
 
-用专用终结点（private endpoint）为 Foundry 资源和项目建立入站私有连接，关闭公共访问，并完成验证与回滚。专用终结点只管理入站访问。Agent 与评测的出站网络（虚拟网络注入、防火墙放行）见 [Agent 出站网络](../Agent%20Service/foundry-agent-network.md)。
+用专用终结点（private endpoint）为 Foundry 资源和项目建立入站私有连接，关闭公共访问，并完成验证与回滚。专用终结点只管理入站访问。Agent 与评测的出站网络（虚拟网络注入、防火墙放行）见 [Agent 出站网络](https://docs.lunalight.top/article/foundry-agent-network)。
 
 ## 解决的典型问题
 
@@ -28,13 +28,13 @@ read_scope: 正文已读
 - 资源已经存在，需要事后补加专用终结点。
 - 需要从虚拟网络外（VPN、ExpressRoute 或跳板机）访问。
 
-![图：入站访问经专用终结点进入 Foundry 资源，公网客户端在公共访问关闭时被拒绝（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-network-isolation-01.png)
+![图：入站访问经专用终结点进入 Foundry 资源，公网客户端在公共访问关闭时被拒绝](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-network-isolation-01.png)
 
 ## 开始前检查
 
 - 已有 Azure 虚拟网络和目标子网。
 - 专用终结点与虚拟网络位于同一区域、同一订阅。
-- 权限（角色定义见 [身份与 RBAC](foundry-identity-rbac.md)）：
+- 权限（角色定义见 [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)）：
   - 虚拟网络上需要 Network Contributor 或同等角色，用于创建专用终结点。
   - Foundry 项目资源上需要 Contributor 或 Owner，用于创建并批准专用终结点连接。没有批准权限时，连接保持 Pending，需要资源所有者批准。
   - 自行管理专用 DNS 区域时，需要 Private DNS Zone Contributor 或同等角色。
@@ -127,14 +127,14 @@ read_scope: 正文已读
 | 自定义 DNS 无法解析 | DNS 服务器是否把 `privatelink` 子域转发到 Azure 提供的 DNS 解析地址，或已委派到专用 DNS 区域 |
 | 端口 443 超时 | NSG 出站规则是否允许到专用终结点 IP 的 443 端口；防火墙是否拦截 |
 | 本地无法访问 | VPN 或 ExpressRoute 是否连通；路由表是否包含 VNet 地址空间 |
-| 返回 403 Forbidden | 域名是否解析到专用 IP；凭据在项目上是否具备所需的 RBAC 角色（见 [身份与 RBAC](foundry-identity-rbac.md)） |
+| 返回 403 Forbidden | 域名是否解析到专用 IP；凭据在项目上是否具备所需的 RBAC 角色（见 [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)） |
 
 ## 限制
 
 - 专用终结点必须与 VNet 位于同一区域和同一订阅。只有 Approved 状态的终结点可以传输流量。
 - 不要把 172.17.0.0/16 用作 VNet 地址段，该范围保留给 Docker 网桥。
 - 移除专用终结点不会让项目公网可访问。开放公共访问也不会删除已有终结点。两者需要分别操作。
-- Agent、评测与工具调用的出站网络配置见 [Agent 出站网络](../Agent%20Service/foundry-agent-network.md)。
+- Agent、评测与工具调用的出站网络配置见 [Agent 出站网络](https://docs.lunalight.top/article/foundry-agent-network)。
 
 ## 参考来源
 

@@ -30,7 +30,7 @@ read_scope: 仅元数据
 
 ## 阶段对照
 
-站内的 Demo、PoC、Pilot 与 Production 四个阶段，分别落在六阶段的下列位置。进入与退出条件见 [Demo、PoC、Pilot 与 Production](../../FDE企业AI落地与交付/方案验证与价值评估/fde-demo-poc-pilot-production.md)。
+站内的 Demo、PoC、Pilot 与 Production 四个阶段，分别落在六阶段的下列位置。进入与退出条件见 [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)。
 
 | 站内阶段 | 所在的六阶段 | 核心问题 |
 | --- | --- | --- |
@@ -92,11 +92,11 @@ PoC 与 Pilot 同属第 3 阶段，先后顺序由该阶段的退出条件决定
 
 ## 相关页面
 
-- [FDE 是什么：前线部署工程师的工作边界](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-what-is-fde.md)：FDE 的定义与部署差距。
-- [什么时候适合 FDE 模式，什么时候不适合](../../FDE企业AI落地与交付/FDE%20方法与角色/fde-when-to-use.md)：决定是否启动 FDE 项目的条件。
-- [Demo、PoC、Pilot 与 Production](../../FDE企业AI落地与交付/方案验证与价值评估/fde-demo-poc-pilot-production.md)：阶段对照的依据，以及各阶段的退出条件。
-- [上线评审与 Go/No-Go](../../FDE企业AI落地与交付/生产就绪与上线/fde-go-live-review.md)：第 4 阶段的评审流程与评审角色。
-- [移交、Hypercare 与持续运营](../../FDE企业AI落地与交付/交付规划与项目治理/fde-handover-hypercare.md)：第 5 阶段的移交清单与承接要求。
+- [FDE 是什么：前线部署工程师的工作边界](https://docs.lunalight.top/article/fde-what-is-fde)：FDE 的定义与部署差距。
+- [什么时候适合 FDE 模式，什么时候不适合](https://docs.lunalight.top/article/fde-when-to-use)：决定是否启动 FDE 项目的条件。
+- [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)：阶段对照的依据，以及各阶段的退出条件。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：第 4 阶段的评审流程与评审角色。
+- [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)：第 5 阶段的移交清单与承接要求。
 
 ## 参考来源
 

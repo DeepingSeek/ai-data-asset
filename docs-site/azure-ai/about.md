@@ -17,9 +17,9 @@ read_scope: 正文已读
 
 ## 常见问题
 
-- 第一次使用 Azure AI，先看哪个服务：[如何选择 Azure AI 服务](开始/选择适合的%20Azure%20AI%20能力/choose-azure-ai-service.md)
-- 模型部署和容量怎么定：[部署类型与区域范围](Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md)
-- AI 项目怎样从 PoC 走到上线：[Demo、PoC、Pilot 与 Production](FDE企业AI落地与交付/方案验证与价值评估/fde-demo-poc-pilot-production.md)
+- 第一次使用 Azure AI，先看哪个服务：[如何选择 Azure AI 服务](https://docs.lunalight.top/article/choose-azure-ai-service)
+- 模型部署和容量怎么定：[部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)
+- AI 项目怎样从 PoC 走到上线：[Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)
 
 ## 阅读路径
 
@@ -27,78 +27,78 @@ read_scope: 正文已读
 
 ### Azure AI 新手路径
 
-1. [如何选择 Azure AI 服务](开始/选择适合的%20Azure%20AI%20能力/choose-azure-ai-service.md)：先判断要解决的问题属于哪类能力。
-2. [平台概览与能力地图](Microsoft%20Foundry%20与模型开发/平台概览/foundry-platform-overview.md)：了解 Microsoft Foundry 的组成与能力范围。
-3. [用 Responses API 完成第一次模型调用](Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-first-call.md)：完成第一次调用并看到结果。
+1. [如何选择 Azure AI 服务](https://docs.lunalight.top/article/choose-azure-ai-service)：先判断要解决的问题属于哪类能力。
+2. [平台概览与能力地图](https://docs.lunalight.top/article/foundry-platform-overview)：了解 Microsoft Foundry 的组成与能力范围。
+3. [用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)：完成第一次调用并看到结果。
 
 ### AI Engineer 路径
 
-1. [用 Responses API 完成第一次模型调用](Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-first-call.md)：确认环境并完成第一次调用。
-2. [选择部署](Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-choose-deployment.md)：决定模型的部署方式。
-3. [部署类型与区域范围](Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md)：核对各部署类型的范围与限制。
-4. [Responses API](Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-responses-api.md)：查阅接口的参数与用法。
-5. [函数调用](Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-function-calling.md)：让模型调用自己的函数。
+1. [用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)：确认环境并完成第一次调用。
+2. [选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)：决定模型的部署方式。
+3. [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)：核对各部署类型的范围与限制。
+4. [Responses API](https://docs.lunalight.top/article/aoai-responses-api)：查阅接口的参数与用法。
+5. [函数调用](https://docs.lunalight.top/article/aoai-function-calling)：让模型调用自己的函数。
 
 ### Cloud Architect 路径
 
-1. [企业 AI 参考架构](架构与选型/企业参考架构/arch-enterprise-ai-reference.md)：了解企业级 AI 系统的组件与分层。
-2. [安全基线](评测与运行治理/安全与护栏/安全治理/arch-security-baseline.md)：确定安全的起点。
-3. [Landing zone 与 CAF](架构与选型/Landing%20Zone%20与区域/arch-landing-zone-caf.md)：规划订阅、区域与环境。
-4. [网络隔离](Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-network-isolation.md)：设计私有网络访问。
-5. [不同预算下的部署方案](架构与选型/成本与容量/azure-ai-budget-deployment-strategy.md)：按预算比较部署方案。
+1. [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)：了解企业级 AI 系统的组件与分层。
+2. [安全基线](https://docs.lunalight.top/article/arch-security-baseline)：确定安全的起点。
+3. [Landing zone 与 CAF](https://docs.lunalight.top/article/arch-landing-zone-caf)：规划订阅、区域与环境。
+4. [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)：设计私有网络访问。
+5. [不同预算下的部署方案](https://docs.lunalight.top/article/azure-ai-budget-deployment-strategy)：按预算比较部署方案。
 
 ### 企业 RAG 路径
 
-1. [RAG 参考架构](RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md)：了解检索增强生成的组件与数据流。
-2. [分块方案对比](RAG%20与知识工程/数据准备/rag-chunking-comparison.md)：选择文档切分方式。
-3. [安全过滤（权限感知检索）](RAG%20与知识工程/Azure%20AI%20Search/权限与网络/search-security-filter.md)：让检索结果遵守用户权限。
-4. [RAG 评测指标](RAG%20与知识工程/检索质量优化/rag-evaluation-metrics.md)：定义检索与答案的质量指标。
-5. [企业知识助手](场景与案例/企业知识问答/scenario-enterprise-knowledge-assistant.md)：对照一个完整场景。
+1. [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)：了解检索增强生成的组件与数据流。
+2. [分块方案对比](https://docs.lunalight.top/article/rag-chunking-comparison)：选择文档切分方式。
+3. [安全过滤（权限感知检索）](https://docs.lunalight.top/article/search-security-filter)：让检索结果遵守用户权限。
+4. [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)：定义检索与答案的质量指标。
+5. [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)：对照一个完整场景。
 
 ### Agent 开发路径
 
-1. [单 Agent 与多 Agent 选型](智能体工程/编排与多智能体/agents-single-vs-multi.md)：判断是否需要多个智能体。
-2. [Agent 类型对比](Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-agent-types.md)：比较不同 Agent 类型的能力。
-3. [创建 prompt agent](Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-prompt-agent-tutorial.md)：完成第一个提示词智能体。
-4. [智能体的组成与执行循环](智能体工程/Agent%20设计与运行循环/agents-anatomy-loop.md)：理解智能体的运行机制。
-5. [MCP 概念](智能体工程/MCP、A2A%20与%20Skills/mcp-concepts.md)：了解工具与上下文的接入协议。
-6. [Agent 评测方法](评测与运行治理/应用与智能体评测/eval-agent-methods.md)：为智能体设计评测。
+1. [单 Agent 与多 Agent 选型](https://docs.lunalight.top/article/agents-single-vs-multi)：判断是否需要多个智能体。
+2. [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)：比较不同 Agent 类型的能力。
+3. [创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)：完成第一个提示词智能体。
+4. [智能体的组成与执行循环](https://docs.lunalight.top/article/agents-anatomy-loop)：理解智能体的运行机制。
+5. [MCP 概念](https://docs.lunalight.top/article/mcp-concepts)：了解工具与上下文的接入协议。
+6. [Agent 评测方法](https://docs.lunalight.top/article/eval-agent-methods)：为智能体设计评测。
 
 ### 安全与治理路径
 
-1. [Prompt Injection 与防护](智能体工程/可靠性与安全边界/security-prompt-injection.md)：识别不可信输入带来的风险。
-2. [工具滥用防护](智能体工程/可靠性与安全边界/security-tool-abuse-protection.md)：限制智能体的工具调用范围。
-3. [负责任 AI 与内容安全治理](评测与运行治理/安全与护栏/安全治理/responsible-ai-governance.md)：建立治理框架。
-4. [OWASP LLM Top 10 对照](评测与运行治理/安全与护栏/安全治理/security-owasp-llm-top10.md)：对照常见风险清单。
-5. [护栏策略](评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)：配置护栏规则。
-6. [身份、RBAC 与策略](Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-identity-rbac.md)：设计身份与权限。
-7. [网络隔离](Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-network-isolation.md)：设计网络边界。
+1. [Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)：识别不可信输入带来的风险。
+2. [工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)：限制智能体的工具调用范围。
+3. [负责任 AI 与内容安全治理](https://docs.lunalight.top/article/responsible-ai-governance)：建立治理框架。
+4. [OWASP LLM Top 10 对照](https://docs.lunalight.top/article/security-owasp-llm-top10)：对照常见风险清单。
+5. [护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)：配置护栏规则。
+6. [身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)：设计身份与权限。
+7. [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)：设计网络边界。
 
 ### 成本与容量路径
 
-1. [计费与成本](Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-billing-cost.md)：了解计费方式。
-2. [不同预算下的部署方案](架构与选型/成本与容量/azure-ai-budget-deployment-strategy.md)：按预算比较方案。
-3. [成本估算方法](架构与选型/成本与容量/cost-estimation-method.md)：估算项目成本。
-4. [配额与速率限制](Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md)：确认容量上限。
+1. [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)：了解计费方式。
+2. [不同预算下的部署方案](https://docs.lunalight.top/article/azure-ai-budget-deployment-strategy)：按预算比较方案。
+3. [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：估算项目成本。
+4. [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：确认容量上限。
 
 ### FDE 项目路径
 
-面向 FDE、解决方案架构师、实施团队和客户技术负责人。先读 [FDE 是什么](FDE企业AI落地与交付/FDE%20方法与角色/fde-what-is-fde.md)、[什么时候适合 FDE 模式](FDE企业AI落地与交付/FDE%20方法与角色/fde-when-to-use.md) 和 [FDE 与相邻角色的职责边界](FDE企业AI落地与交付/FDE%20方法与角色/fde-roles-boundary.md)，确定适用范围与分工，然后按项目阶段阅读：
+面向 FDE、解决方案架构师、实施团队和客户技术负责人。先读 [FDE 是什么](https://docs.lunalight.top/article/fde-what-is-fde)、[什么时候适合 FDE 模式](https://docs.lunalight.top/article/fde-when-to-use) 和 [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)，确定适用范围与分工，然后按项目阶段阅读：
 
-1. [需求发现方法](FDE企业AI落地与交付/需求发现与场景定义/fde-discovery-method.md)：先看业务流程，再定场景。
-2. [企业 AI 场景筛选：价值、可行性与风险评分](FDE企业AI落地与交付/需求发现与场景定义/fde-use-case-scoring.md)：用六个维度排出候选场景的先后。
-3. [什么时候不应该使用生成式 AI、RAG 或 Agent](FDE企业AI落地与交付/需求发现与场景定义/fde-when-not-ai.md)：先排除规则、搜索或报表就能解决的需求。
-4. [AI 项目启动前的现状评估清单](FDE企业AI落地与交付/需求发现与场景定义/fde-readiness-assessment.md)：检查启动前的身份、数据、网络与预算条件。
-5. [Demo、PoC、Pilot 与 Production](FDE企业AI落地与交付/方案验证与价值评估/fde-demo-poc-pilot-production.md)：四个阶段各自的目标与退出条件。
-6. [企业 AI PoC 的范围控制与时间盒](FDE企业AI落地与交付/方案验证与价值评估/fde-poc-scope-timebox.md)：把 PoC 限制在关键假设上。
-7. [AI 项目的成功指标与验收标准](FDE企业AI落地与交付/方案验证与价值评估/fde-success-metrics-acceptance.md)：用固定测试集与基线对比做验收。
-8. [企业 RAG PoC：从样本文档到可验证答案](FDE企业AI落地与交付/方案验证与价值评估/fde-rag-poc.md)：验证检索命中、引用与权限。
-9. [从 PoC 到生产：Azure AI 解决方案的工程化差距](FDE企业AI落地与交付/生产就绪与上线/fde-poc-to-production-gap.md)：逐项确认进入生产前的工程差距。
-10. [企业 AI 应用生产就绪检查清单](FDE企业AI落地与交付/生产就绪与上线/fde-production-readiness-checklist.md)：用十四项条目判断能否进入上线评审。
-11. [上线评审与 Go/No-Go](FDE企业AI落地与交付/生产就绪与上线/fde-go-live-review.md)：按门禁顺序做上线决定。
-12. [移交、Hypercare 与持续运营](FDE企业AI落地与交付/交付规划与项目治理/fde-handover-hypercare.md)：把运维责任交给客户承接人。
+1. [需求发现方法](https://docs.lunalight.top/article/fde-discovery-method)：先看业务流程，再定场景。
+2. [企业 AI 场景筛选：价值、可行性与风险评分](https://docs.lunalight.top/article/fde-use-case-scoring)：用六个维度排出候选场景的先后。
+3. [什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)：先排除规则、搜索或报表就能解决的需求。
+4. [AI 项目启动前的现状评估清单](https://docs.lunalight.top/article/fde-readiness-assessment)：检查启动前的身份、数据、网络与预算条件。
+5. [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)：四个阶段各自的目标与退出条件。
+6. [企业 AI PoC 的范围控制与时间盒](https://docs.lunalight.top/article/fde-poc-scope-timebox)：把 PoC 限制在关键假设上。
+7. [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)：用固定测试集与基线对比做验收。
+8. [企业 RAG PoC：从样本文档到可验证答案](https://docs.lunalight.top/article/fde-rag-poc)：验证检索命中、引用与权限。
+9. [从 PoC 到生产：Azure AI 解决方案的工程化差距](https://docs.lunalight.top/article/fde-poc-to-production-gap)：逐项确认进入生产前的工程差距。
+10. [企业 AI 应用生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)：用十四项条目判断能否进入上线评审。
+11. [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：按门禁顺序做上线决定。
+12. [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)：把运维责任交给客户承接人。
 
-上线后进入运营阶段。[企业 AI 应用的运行指标与 SLO](FDE企业AI落地与交付/运营优化与持续改进/fde-operating-slo.md) 定义系统状态的判断口径，用户反馈与回归评测见 [用户反馈闭环](FDE企业AI落地与交付/运营优化与持续改进/fde-feedback-loop.md)。
+上线后进入运营阶段。[企业 AI 应用的运行指标与 SLO](https://docs.lunalight.top/article/fde-operating-slo) 定义系统状态的判断口径，用户反馈与回归评测见 [用户反馈闭环](https://docs.lunalight.top/article/fde-feedback-loop)。
 
 ## 目录结构
 
@@ -106,16 +106,16 @@ read_scope: 正文已读
 
 | 一级 | 内容 | 入口页面 |
 | --- | --- | --- |
-| 开始 | 选择适合的 Azure AI 能力，三步跑通第一次调用 | [如何选择 Azure AI 服务](开始/选择适合的%20Azure%20AI%20能力/choose-azure-ai-service.md) |
-| Microsoft Foundry 与模型开发 | 平台概览、模型选择与部署、模型调用与 API、Agent Service、资源与身份网络 | [平台概览与能力地图](Microsoft%20Foundry%20与模型开发/平台概览/foundry-platform-overview.md) |
-| RAG 与知识工程 | 数据准备、RAG 架构、检索质量优化，以及 Azure AI Search 的索引、检索、权限与运维 | [RAG 参考架构](RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md) |
-| 智能体工程 | 智能体的组成与运行循环、工具调用、编排、MCP 与 Skills、可靠性与安全边界 | [智能体的组成与执行循环](智能体工程/Agent%20设计与运行循环/agents-anatomy-loop.md) |
-| 专用 AI 服务 | 语音、翻译与语言、视觉、文档与内容理解 | [语音服务概览](专用%20AI%20服务/语音、翻译与语言/语音服务/speech-overview.md) |
-| 评测与运行治理 | 应用与智能体评测、追踪与监控、安全与护栏、上线与事件处置 | [评测指标与方法](评测与运行治理/应用与智能体评测/eval-metrics-methods.md) |
-| 架构与选型 | 企业参考架构、Landing Zone 与区域、成本与容量 | [企业参考架构](架构与选型/企业参考架构/arch-enterprise-ai-reference.md) |
-| FDE企业AI落地与交付 | FDE 方法与角色、需求发现、方案验证、生产就绪与上线、交付规划与项目治理、运营优化与持续改进、交付模板与工具箱 | [FDE 是什么](FDE企业AI落地与交付/FDE%20方法与角色/fde-what-is-fde.md) |
-| 场景与案例 | 企业知识问答、数据分析与自然语言查询、智能文档处理、客户服务分析、场景对比；FDE 交付案例的收录规范 | [企业知识助手](场景与案例/企业知识问答/scenario-enterprise-knowledge-assistant.md) |
-| MVP 实验室与资源 | 学习路线、示例仓库、官方与社区入口 | [学习路线（genai 课程）](MVP%20实验室与资源/学习路线/learning-genai-course.md) |
+| 开始 | 选择适合的 Azure AI 能力，三步跑通第一次调用 | [如何选择 Azure AI 服务](https://docs.lunalight.top/article/choose-azure-ai-service) |
+| Microsoft Foundry 与模型开发 | 平台概览、模型选择与部署、模型调用与 API、Agent Service、资源与身份网络 | [平台概览与能力地图](https://docs.lunalight.top/article/foundry-platform-overview) |
+| RAG 与知识工程 | 数据准备、RAG 架构、检索质量优化，以及 Azure AI Search 的索引、检索、权限与运维 | [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture) |
+| 智能体工程 | 智能体的组成与运行循环、工具调用、编排、MCP 与 Skills、可靠性与安全边界 | [智能体的组成与执行循环](https://docs.lunalight.top/article/agents-anatomy-loop) |
+| 专用 AI 服务 | 语音、翻译与语言、视觉、文档与内容理解 | [语音服务概览](https://docs.lunalight.top/article/speech-overview) |
+| 评测与运行治理 | 应用与智能体评测、追踪与监控、安全与护栏、上线与事件处置 | [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods) |
+| 架构与选型 | 企业参考架构、Landing Zone 与区域、成本与容量 | [企业参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference) |
+| FDE企业AI落地与交付 | FDE 方法与角色、需求发现、方案验证、生产就绪与上线、交付规划与项目治理、运营优化与持续改进、交付模板与工具箱 | [FDE 是什么](https://docs.lunalight.top/article/fde-what-is-fde) |
+| 场景与案例 | 企业知识问答、数据分析与自然语言查询、智能文档处理、客户服务分析、场景对比；FDE 交付案例的收录规范 | [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant) |
+| MVP 实验室与资源 | 学习路线、示例仓库、官方与社区入口 | [学习路线（genai 课程）](https://docs.lunalight.top/article/learning-genai-course) |
 
 ## 页面角色
 
@@ -132,27 +132,27 @@ read_scope: 正文已读
 
 ## 常用查阅入口
 
-- [配额与速率限制](Microsoft%20Foundry%20与模型开发/模型选择与部署/aoai-quotas-rate-limits.md)（Azure OpenAI）
-- [部署类型与区域范围](Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md)（Microsoft Foundry）
-- [Responses API](Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-responses-api.md)（Azure OpenAI）
-- [SDK 与项目](Microsoft%20Foundry%20与模型开发/资源与开发工具/foundry-sdk-projects.md)（Microsoft Foundry）
-- [护栏策略](评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)（Microsoft Foundry）
-- [网络与身份](RAG%20与知识工程/Azure%20AI%20Search/权限与网络/search-network-identity.md)（Azure AI Search）
-- [检索性能与测量](RAG%20与知识工程/Azure%20AI%20Search/性能与运维/search-performance-tuning.md)（Azure AI Search）
-- [安全基线](评测与运行治理/安全与护栏/安全治理/arch-security-baseline.md)（架构与选型）
-- [成本估算方法](架构与选型/成本与容量/cost-estimation-method.md)（架构与选型）
-- [评测指标与方法](评测与运行治理/应用与智能体评测/eval-metrics-methods.md)（评测与运行治理）
-- [OWASP LLM Top 10 对照](评测与运行治理/安全与护栏/安全治理/security-owasp-llm-top10.md)（评测与运行治理）
-- [RAG 评测指标](RAG%20与知识工程/检索质量优化/rag-evaluation-metrics.md)（RAG 与知识工程）
-- [FDE 与相邻角色的职责边界](FDE企业AI落地与交付/FDE%20方法与角色/fde-roles-boundary.md)（FDE 企业AI落地与交付）
-- [生产就绪检查清单](FDE企业AI落地与交付/生产就绪与上线/fde-production-readiness-checklist.md)（FDE 企业AI落地与交付）
-- [运行指标与 SLO](FDE企业AI落地与交付/运营优化与持续改进/fde-operating-slo.md)（FDE 企业AI落地与交付）
-- [发现阶段模板包](FDE企业AI落地与交付/交付模板与工具箱/fde-template-discovery.md)（FDE 企业AI落地与交付）
-- [开源项目索引（RAG、Agent、评测）](MVP%20实验室与资源/示例仓库/samples-open-source-index.md)（MVP 实验室与资源）
-- [学习路线](MVP%20实验室与资源/学习路线/learning-genai-course.md)（MVP 实验室与资源）
-- [Azure AI 官方与社区入口](MVP%20实验室与资源/官方与社区入口/azure-ai-official-search-entries.md)（MVP 实验室与资源）
-- [模型、区域与配额入口](MVP%20实验室与资源/官方与社区入口/azure-ai-models-region-quota-pricing-entries.md)（MVP 实验室与资源）
-- [Azure AI 项目常用门户与工具](MVP%20实验室与资源/官方与社区入口/azure-ai-portals-and-tools.md)（MVP 实验室与资源）
+- [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)（Azure OpenAI）
+- [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)（Microsoft Foundry）
+- [Responses API](https://docs.lunalight.top/article/aoai-responses-api)（Azure OpenAI）
+- [SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects)（Microsoft Foundry）
+- [护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)（Microsoft Foundry）
+- [网络与身份](https://docs.lunalight.top/article/search-network-identity)（Azure AI Search）
+- [检索性能与测量](https://docs.lunalight.top/article/search-performance-tuning)（Azure AI Search）
+- [安全基线](https://docs.lunalight.top/article/arch-security-baseline)（架构与选型）
+- [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)（架构与选型）
+- [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)（评测与运行治理）
+- [OWASP LLM Top 10 对照](https://docs.lunalight.top/article/security-owasp-llm-top10)（评测与运行治理）
+- [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)（RAG 与知识工程）
+- [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)（FDE 企业AI落地与交付）
+- [生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)（FDE 企业AI落地与交付）
+- [运行指标与 SLO](https://docs.lunalight.top/article/fde-operating-slo)（FDE 企业AI落地与交付）
+- [发现阶段模板包](https://docs.lunalight.top/article/fde-template-discovery)（FDE 企业AI落地与交付）
+- [开源项目索引（RAG、Agent、评测）](https://docs.lunalight.top/article/samples-open-source-index)（MVP 实验室与资源）
+- [学习路线](https://docs.lunalight.top/article/learning-genai-course)（MVP 实验室与资源）
+- [Azure AI 官方与社区入口](https://docs.lunalight.top/article/azure-ai-official-search-entries)（MVP 实验室与资源）
+- [模型、区域与配额入口](https://docs.lunalight.top/article/azure-ai-models-region-quota-pricing-entries)（MVP 实验室与资源）
+- [Azure AI 项目常用门户与工具](https://docs.lunalight.top/article/azure-ai-portals-and-tools)（MVP 实验室与资源）
 
 ## 写作约定
 
@@ -160,7 +160,7 @@ read_scope: 正文已读
 - 每页末尾的“参考来源”只列公开链接，并说明各链接覆盖的内容。站内相关页面放在“相关页面”一节。
 - 数字、价格、配额与区域等具体取值不在站内列出，以官方页面当期内容为准。
 - 页面之间可以使用站内相对链接，指向同站的其他页面。
-- 图片可以引用官方页面中的架构图或界面截图，并注明来源页面。站内自绘的图注明“（自绘）”。
+- 图片可以引用官方页面中的架构图或界面截图，并注明来源页面。站内绘制的图只描述图的内容，不标注绘制方式。
 
 ## 版本与更新
 

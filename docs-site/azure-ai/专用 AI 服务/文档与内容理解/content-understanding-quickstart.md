@@ -66,7 +66,7 @@ else:
 
 `poller.result()` 通过 SDK 等待异步分析完成，失败时抛出错误。完整示例与配置步骤见[官方快速开始](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/quickstart/use-rest-api)，选择 Python。
 
-![图：内容理解快速开始的调用时序：程序提交分析，SDK 等待异步结果，程序读取字段（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/content-understanding-quickstart-01.png)
+![图：内容理解快速开始的调用时序：程序提交分析，SDK 等待异步结果，程序读取字段](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/content-understanding-quickstart-01.png)
 
 ## 验证
 

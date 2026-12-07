@@ -33,7 +33,7 @@ Azure Architecture Center 的建议是：“Use the lowest level of complexity t
 | 带工具的单智能体 | 一个智能体自行选择工具与知识源，循环调用模型与工具 | 单一领域内、需要动态调用工具的查询，如订单状态、数据库查询 | 企业场景中常是默认选择。需要设置迭代上限，防止工具调用死循环 | 步骤可以完全预先定义的任务；无法设置迭代上限或监控的场景 |
 | 多智能体编排 | 多个专用智能体，由编排器或对等协议分配任务、共享上下文、汇总结果 | 跨职能或跨领域问题；子任务需要独立安全边界；可并行的专业任务 | 增加协调开销、延迟和故障模式。只有单智能体无法可靠完成时才引入 | 单智能体加足够工具就能可靠完成的任务；无法按智能体监控 token 消耗的场景 |
 
-四种形态按“下一步由谁决定”划分：直接模型调用没有下一步；固定流程由开发者预先定义；带工具的单智能体由智能体自行选择工具；多智能体编排由编排器或协议分配任务。平台中的智能体类型见 [Agent 类型页](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-agent-types.md)。
+四种形态按“下一步由谁决定”划分：直接模型调用没有下一步；固定流程由开发者预先定义；带工具的单智能体由智能体自行选择工具；多智能体编排由编排器或协议分配任务。平台中的智能体类型见 [Agent 类型页](https://docs.lunalight.top/article/foundry-agent-types)。
 
 ## 什么时候选多智能体
 
@@ -56,7 +56,7 @@ Azure Architecture Center 的建议是：“Use the lowest level of complexity t
 5. 能否接受多跳通信带来的延迟和额外的模型调用？
 6. 能否按智能体和按编排运行监控 token 消耗，并设置迭代上限？
 
-![图：按四个判断依次选择，从直接模型调用、固定流程、带工具的单智能体到多智能体编排（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/agents-single-vs-multi-01.png)
+![图：按四个判断依次选择，从直接模型调用、固定流程、带工具的单智能体到多智能体编排](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/agents-single-vs-multi-01.png)
 
 ## 五种编排模式
 
@@ -76,20 +76,20 @@ Azure Architecture Center 的建议是：“Use the lowest level of complexity t
 - **状态**：跨多次交互或长时间运行的编排，要把进度与中间结果持久化到外部存储，并且只保存必要信息。
 - **成本**：分类、抽取、格式化等简单智能体用较小的模型；监控每个智能体的 token 消耗，找出最贵的环节。
 - **可靠性**：多智能体会遇到节点故障、消息丢失、级联错误等分布式系统问题。尽量让智能体相互隔离，避免共享单点。
-- **安全**：智能体与编排器按最小权限设计，每个智能体只拿到完成子任务所需的工具与数据。输入、输出与工具调用的防护细节见 [护栏策略](../../评测与运行治理/安全与护栏/安全治理/foundry-guardrail-policy.md)。
+- **安全**：智能体与编排器按最小权限设计，每个智能体只拿到完成子任务所需的工具与数据。输入、输出与工具调用的防护细节见 [护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)。
 
 ## 上线前检查
 
 - 每个智能体与整个编排都设置了最大迭代轮数，达到上限时有明确的结束路径（返回部分结果或转人工）。
-- 按智能体与按编排记录 token 消耗，能找出最贵的环节。追踪的数据与查看方式见 [可观测性概览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md)。
+- 按智能体与按编排记录 token 消耗，能找出最贵的环节。追踪的数据与查看方式见 [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)。
 - 检查交接与群聊是否可能形成循环（交接死循环、对话循环是常见失败）。
 - 为单次模型调用与工具调用设置超时。
-- 用同一批任务对比单智能体与多智能体的结果、延迟与成本，对比结果记入[评测](../../评测与运行治理/应用与智能体评测/eval-agent-methods.md)。
+- 用同一批任务对比单智能体与多智能体的结果、延迟与成本，对比结果记入[评测](https://docs.lunalight.top/article/eval-agent-methods)。
 
 ## 限制
 
 - 成本、延迟与可靠性的实际增幅需按自身调用量测算。
-- 各编排模式的示例场景与实现细节见 [AI 智能体编排模式](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns)。评测方法见 [应用与智能体评测方法](../../评测与运行治理/应用与智能体评测/eval-agent-methods.md)。
+- 各编排模式的示例场景与实现细节见 [AI 智能体编排模式](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns)。评测方法见 [应用与智能体评测方法](https://docs.lunalight.top/article/eval-agent-methods)。
 - 平台的具体实现（如 Foundry Agent Service、Microsoft Agent Framework、A2A 协议）以各自的官方文档为准。
 
 ## 参考来源

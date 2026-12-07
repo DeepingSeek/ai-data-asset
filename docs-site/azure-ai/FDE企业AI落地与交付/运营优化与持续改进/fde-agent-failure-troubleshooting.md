@@ -27,7 +27,7 @@ Agent（智能体，由模型、指令、工具和反复执行的运行循环组
 | 工具清单 | 列出 Agent 可调用的每个工具，标注只读或有副作用，并记录调用身份 | 应用负责人、安全负责人 |
 | 测试任务 | 一组结果已知的任务，包含正常任务、边界任务与越权任务，用于复现 | 评测负责人 |
 
-追踪的开启与查看方法见 [追踪与监控](../../评测与运行治理/追踪与监控/foundry-tracing-monitoring.md)。
+追踪的开启与查看方法见 [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)。
 
 ## 排查步骤
 
@@ -90,15 +90,15 @@ Agent（智能体，由模型、指令、工具和反复执行的运行循环组
 
 ## 相关页面
 
-- [企业 Agent PoC：工具调用、权限与人工确认](../方案验证与价值评估/fde-agent-poc.md)：PoC 阶段验收工具参数、权限、幂等、超时与审计的做法。
-- [Agent 上线前的工具权限、人工确认与审计评审](../生产就绪与上线/fde-agent-prelaunch-review.md)：上线前核对工具权限与审计记录的评审清单。
-- [智能体运行的可靠性](../../智能体工程/可靠性与安全边界/agents-reliability-runbook.md)：超时、有限重试、幂等与熔断的处理步骤。
-- [智能体的组成与执行循环](../../智能体工程/Agent%20设计与运行循环/agents-anatomy-loop.md)：死循环、超时与上下文膨胀等循环中的失败模式。
-- [Tool calling 概念](../../智能体工程/工具调用与结构化输出/agents-tool-calling.md)：工具调用的消息往返，以及参数校验与失败处理。
-- [工具滥用防护](../../智能体工程/可靠性与安全边界/security-tool-abuse-protection.md)：工具盘点、最小权限与执行前人工确认。
-- [Agent 评测方法](../../评测与运行治理/应用与智能体评测/eval-agent-methods.md)：评测要覆盖工具调用与步骤，而不只看最终回答。
-- [追踪与监控](../../评测与运行治理/追踪与监控/foundry-tracing-monitoring.md)：追踪的连接、查看与告警配置。
-- [AI 应用事件处置与回滚](../../评测与运行治理/上线与事件处置/ai-app-incident-response.md)：线上失败的止血、定位与回滚流程。
+- [企业 Agent PoC：工具调用、权限与人工确认](https://docs.lunalight.top/article/fde-agent-poc)：PoC 阶段验收工具参数、权限、幂等、超时与审计的做法。
+- [Agent 上线前的工具权限、人工确认与审计评审](https://docs.lunalight.top/article/fde-agent-prelaunch-review)：上线前核对工具权限与审计记录的评审清单。
+- [智能体运行的可靠性](https://docs.lunalight.top/article/agents-reliability-runbook)：超时、有限重试、幂等与熔断的处理步骤。
+- [智能体的组成与执行循环](https://docs.lunalight.top/article/agents-anatomy-loop)：死循环、超时与上下文膨胀等循环中的失败模式。
+- [Tool calling 概念](https://docs.lunalight.top/article/agents-tool-calling)：工具调用的消息往返，以及参数校验与失败处理。
+- [工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)：工具盘点、最小权限与执行前人工确认。
+- [Agent 评测方法](https://docs.lunalight.top/article/eval-agent-methods)：评测要覆盖工具调用与步骤，而不只看最终回答。
+- [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring)：追踪的连接、查看与告警配置。
+- [AI 应用事件处置与回滚](https://docs.lunalight.top/article/ai-app-incident-response)：线上失败的止血、定位与回滚流程。
 
 ## 参考来源
 

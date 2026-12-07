@@ -39,7 +39,7 @@ read_scope: 仅元数据
 | Pilot | 真实用户和数据下是否有效 | 客户生产数据的受控子集，保留权限与脱敏要求 | 真实业务用户，有明确分组和对照 | 一个部门或一条流程，接入真实工作流 | 任务完成、采用和人工转接指标达到目标，运行问题可在约定时间内处理 |
 | Production | 能否安全、稳定、经济地长期运行 | 全量数据，按数据边界治理 | 全部目标用户，并有运维负责人 | 完整功能与支持流程 | 通过上线评审，具备监控、告警、回滚和移交安排 |
 
-Pilot 的指标门槛与验收方法见 [AI 项目的成功指标与验收标准](fde-success-metrics-acceptance.md)。Production 的差距清单见 [从 PoC 到生产：Azure AI 解决方案的工程化差距](../生产就绪与上线/fde-poc-to-production-gap.md)。
+Pilot 的指标门槛与验收方法见 [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)。Production 的差距清单见 [从 PoC 到生产：Azure AI 解决方案的工程化差距](https://docs.lunalight.top/article/fde-poc-to-production-gap)。
 
 ## 权衡
 
@@ -56,7 +56,7 @@ Pilot 的指标门槛与验收方法见 [AI 项目的成功指标与验收标准
 
 每次进入下一阶段前，FDE（前线部署工程师）与业务负责人共同确认进入条件。条件不满足时，按下表的处理方式执行。
 
-![图：Demo、PoC、Pilot、Production 四个阶段的退出条件，以及不满足时的回退去向（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-demo-poc-pilot-production-01.png)
+![图：Demo、PoC、Pilot、Production 四个阶段的退出条件，以及不满足时的回退去向](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-demo-poc-pilot-production-01.png)
 
 | 进入阶段 | 进入条件 | 不满足时 |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ Pilot 的指标门槛与验收方法见 [AI 项目的成功指标与验收标准
 | 进入 Pilot | PoC 退出条件已满足；测试集、验收标准和失败样本分类已存在；数据使用权限已批准 | 留在 PoC 补证据，或缩小假设范围 |
 | 进入 Production | Pilot 退出条件已满足；评测结果可作为上线门禁；身份、网络、监控、回滚的差距已列出清单 | 留在 Pilot，把差距列为上线前必须完成的工作 |
 
-上线门禁的评测要求见 [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)。生产就绪的检查项见 [企业 AI 应用生产就绪检查清单](../生产就绪与上线/fde-production-readiness-checklist.md)。
+上线门禁的评测要求见 [上线门禁](https://docs.lunalight.top/article/eval-release-gates)。生产就绪的检查项见 [企业 AI 应用生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)。
 
 ## 限制
 
@@ -74,12 +74,12 @@ Pilot 的指标门槛与验收方法见 [AI 项目的成功指标与验收标准
 
 ## 相关页面
 
-- [企业 AI PoC 的范围控制与时间盒](fde-poc-scope-timebox.md)：PoC 阶段的范围、样本与时间盒做法。
-- [AI 项目的成功指标与验收标准](fde-success-metrics-acceptance.md)：Pilot 与 Production 的指标与验收方法。
-- [企业 RAG PoC：从样本文档到可验证答案](fde-rag-poc.md)：检索类场景的 PoC 验收示例。
-- [从 PoC 到生产：Azure AI 解决方案的工程化差距](../生产就绪与上线/fde-poc-to-production-gap.md)：Production 阶段的工程化差距。
-- [企业 AI 应用生产就绪检查清单](../生产就绪与上线/fde-production-readiness-checklist.md)：Production 前的检查项。
-- [上线门禁](../../评测与运行治理/应用与智能体评测/eval-release-gates.md)：上线门禁的评测要求。
+- [企业 AI PoC 的范围控制与时间盒](https://docs.lunalight.top/article/fde-poc-scope-timebox)：PoC 阶段的范围、样本与时间盒做法。
+- [AI 项目的成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)：Pilot 与 Production 的指标与验收方法。
+- [企业 RAG PoC：从样本文档到可验证答案](https://docs.lunalight.top/article/fde-rag-poc)：检索类场景的 PoC 验收示例。
+- [从 PoC 到生产：Azure AI 解决方案的工程化差距](https://docs.lunalight.top/article/fde-poc-to-production-gap)：Production 阶段的工程化差距。
+- [企业 AI 应用生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)：Production 前的检查项。
+- [上线门禁](https://docs.lunalight.top/article/eval-release-gates)：上线门禁的评测要求。
 
 ## 参考来源
 

@@ -20,9 +20,9 @@ read_scope: 正文已读
 
 RAG（检索增强生成）用向量做语义检索。入库时，文本先切分成块，每块再转成向量写入索引。查询时，问题同样转成向量，与索引中的向量比较，取出相近的内容交给模型。
 
-![图：入库时，文本先切分成块，再转成向量写入索引；查询时，问题同样转成向量，与索引比较，取出相近内容交给模型（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-embeddings-01.png)
+![图：入库时，文本先切分成块，再转成向量写入索引；查询时，问题同样转成向量，与索引比较，取出相近内容交给模型](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-embeddings-01.png)
 
-切分与向量化的做法见 [切分与向量化](../../RAG%20与知识工程/数据准备/rag-chunking-vectorization.md)。索引中向量字段的设计见 [索引字段](../../RAG%20与知识工程/Azure%20AI%20Search/索引与数据摄取/search-index-fields.md)。
+切分与向量化的做法见 [切分与向量化](https://docs.lunalight.top/article/rag-chunking-vectorization)。索引中向量字段的设计见 [索引字段](https://docs.lunalight.top/article/search-index-fields)。
 
 ## 前提
 
@@ -86,7 +86,7 @@ print(vector[:5])
 
 ## 清理
 
-脚本不创建资源，运行后无需清理。部署和资源的计费方式见 [计费与成本](../模型选择与部署/aoai-billing-cost.md)。
+脚本不创建资源，运行后无需清理。部署和资源的计费方式见 [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)。
 
 ## 限制
 

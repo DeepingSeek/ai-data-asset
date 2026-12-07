@@ -18,8 +18,8 @@ read_scope: 仅元数据
 | 适用 | 不适用 |
 | --- | --- |
 | 同一时期有两个以上候选场景，需要排出先后顺序 | 业务负责人已因合规或战略原因确定必做，评分结果不改变决定 |
-| 需要向管理层说明为什么先做某个场景 | 场景仍写不出六要素，需先完成[需求发现](fde-discovery-method.md) |
-| 团队对“价值”“可行”的理解不统一，需要统一判断口径 | 需求本身是确定性流程，应先用[何时不用 AI 的判断条件](fde-when-not-ai.md)排除 |
+| 需要向管理层说明为什么先做某个场景 | 场景仍写不出六要素，需先完成[需求发现](https://docs.lunalight.top/article/fde-discovery-method) |
+| 团队对“价值”“可行”的理解不统一，需要统一判断口径 | 需求本身是确定性流程，应先用[何时不用 AI 的判断条件](https://docs.lunalight.top/article/fde-when-not-ai)排除 |
 
 ## 评分表
 
@@ -58,31 +58,31 @@ read_scope: 仅元数据
 
 团队在立项前写定以下阈值：合规风险的门槛线；价值、数据可用性、可复用性的最低分；技术复杂度与用户采用难度的最低分；进入 PoC 所需的总分区间。阈值的具体数字由团队决定。
 
-![图：合规门槛先判，再依次看价值、数据可用性与技术复杂度，并判断任务能否由规则或搜索完成，按结果决定后续动作（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-use-case-scoring-01.png)
+![图：合规门槛先判，再依次看价值、数据可用性与技术复杂度，并判断任务能否由规则或搜索完成，按结果决定后续动作](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-use-case-scoring-01.png)
 
 | 评分结果（相对团队阈值） | 动作 | 责任角色 |
 | --- | --- | --- |
-| 合规过门槛，价值与数据可用性均达标 | 进入 PoC，按[PoC 范围与时间盒](../方案验证与价值评估/fde-poc-scope-timebox.md)执行 | FDE，业务负责人 |
+| 合规过门槛，价值与数据可用性均达标 | 进入 PoC，按[PoC 范围与时间盒](https://docs.lunalight.top/article/fde-poc-scope-timebox)执行 | FDE，业务负责人 |
 | 合规过门槛，价值达标，数据可用性未达标 | 先补数据，补完后重新评分 | 数据负责人 |
 | 合规过门槛，价值达标，技术复杂度未达标 | 暂缓，或拆分后对子任务重新评分 | 解决方案架构师 |
 | 合规过门槛，价值未达标，任务可由规则、表单或搜索完成 | 改用规则系统或搜索，不进入生成式方案 | 实施工程师 |
 | 合规未过门槛 | 暂缓，先完成安全与合规评审，评审结论决定是否重新评分 | 安全负责人 |
 
-场景进入 PoC 后，技术路线的选择可对照[场景对比](../../场景与案例/场景对比/scenario-comparison.md)。
+场景进入 PoC 后，技术路线的选择可对照[场景对比](https://docs.lunalight.top/article/scenario-comparison)。
 
 ## 限制
 
 - 六个维度、锚点与门槛规则是本栏目采用的工作方法，不是行业标准。团队可以增加维度，但不应删去合规门槛。
 - 分数阈值、权重与评分周期由团队在立项前决定，本栏目不给具体数字。
-- 分数基于访谈与样本，是判断结果。定量指标需要在 PoC 中取得，参见[成功指标与验收标准](../方案验证与价值评估/fde-success-metrics-acceptance.md)。
+- 分数基于访谈与样本，是判断结果。定量指标需要在 PoC 中取得，参见[成功指标与验收标准](https://docs.lunalight.top/article/fde-success-metrics-acceptance)。
 - 涉及 Azure 服务能力、区域或合规认证的问题，以官方页面为准。
 
 ## 相关页面
 
-- [需求发现方法](fde-discovery-method.md)：评分的输入是经业务负责人确认的场景定义。
-- [什么时候不应该使用生成式 AI、RAG 或 Agent](fde-when-not-ai.md)：评分前的排除条件。
-- [AI 项目启动前的现状评估清单](fde-readiness-assessment.md)：数据可用性与安全维度的补充检查。
-- [场景对比](../../场景与案例/场景对比/scenario-comparison.md)：进入 PoC 后选择参考场景与技术路线。
+- [需求发现方法](https://docs.lunalight.top/article/fde-discovery-method)：评分的输入是经业务负责人确认的场景定义。
+- [什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)：评分前的排除条件。
+- [AI 项目启动前的现状评估清单](https://docs.lunalight.top/article/fde-readiness-assessment)：数据可用性与安全维度的补充检查。
+- [场景对比](https://docs.lunalight.top/article/scenario-comparison)：进入 PoC 后选择参考场景与技术路线。
 
 ## 参考来源
 

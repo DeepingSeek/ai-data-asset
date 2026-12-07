@@ -66,7 +66,7 @@ read_scope: 正文已读（架构页与对话 PII 页，2026-12-03 核对）；M
 
 官方图没有区分两条路径。下图只画两条路径的差异。
 
-![图：通话分析的两条处理路径：录音上传后，路径一依次转写、脱敏并交给语言模型分析，路径二由通话中心分析器直接输出，结果汇入报表与 CRM（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/call-analysis-after-call-01.png)
+![图：通话分析的两条处理路径：录音上传后，路径一依次转写、脱敏并交给语言模型分析，路径二由通话中心分析器直接输出，结果汇入报表与 CRM](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/call-analysis-after-call-01.png)
 
 ## 关键决策与权衡
 
@@ -89,7 +89,7 @@ read_scope: 正文已读（架构页与对话 PII 页，2026-12-03 核对）；M
 
 ## 成本模块
 
-![图：月成本的用量结构：音频时长、token、存储量与报表用户数经计费项汇入月成本；会话 PII 检测、输出护栏与通话中心分析器以灰色虚线标出，未计入（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/call-analysis-after-call-02.png)
+![图：月成本的用量结构：音频时长、token、存储量与报表用户数经计费项汇入月成本；会话 PII 检测、输出护栏与通话中心分析器以灰色虚线标出，未计入](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/call-analysis-after-call-02.png)
 
 价格为 2026-12-04 的 Azure 公开零售价，币种美元，取美国东部区域口径，不含税、折扣与协议价。用量为示意假设。月费用 = 单价 × 月用量，token 用量以百万为单位代入。实际费用以官方定价页或 Azure 定价计算器为准。Power BI Pro 的单价取自微软官网定价页，该页未标注区域。单价来源：[Azure OpenAI 服务定价](https://azure.microsoft.com/zh-cn/pricing/details/azure-openai/)、[语音服务定价](https://azure.microsoft.com/pricing/details/cognitive-services/speech-services/)、[Blob 存储定价](https://azure.microsoft.com/zh-cn/pricing/details/storage/blobs/)、[Power BI 定价](https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing)，数值取自 [Azure Retail Prices API](https://prices.azure.com/api/retail/prices)。
 
@@ -134,14 +134,14 @@ read_scope: 正文已读（架构页与对话 PII 页，2026-12-03 核对）；M
 
 ## 相关页面
 
-- [语音服务概览](../../专用%20AI%20服务/语音、翻译与语言/语音服务/speech-overview.md)：转写形态的选择，需要在通话中介入时参考。
-- [语音转文字快速开始](../../专用%20AI%20服务/语音、翻译与语言/语音服务/speech-to-text-quickstart.md)：批量转写的最小调用示例。
-- [语言服务概览](../../专用%20AI%20服务/语音、翻译与语言/语言服务/language-overview.md)：脱敏的输入形态与能力边界。
-- [语言服务快速开始](../../专用%20AI%20服务/语音、翻译与语言/语言服务/language-quickstart.md)：语言分析的最小调用示例。
-- [内容理解概览](../../专用%20AI%20服务/文档与内容理解/content-understanding-overview.md)：预置分析器与自定义分析器。
-- [Foundry 语音代理](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-voice-agent.md)：实时语音坐席的构建方式。
-- [评测指标与方法](../../评测与运行治理/应用与智能体评测/eval-metrics-methods.md)：分类与抽取的评测方法。
-- [示例仓库索引](../../MVP%20实验室与资源/示例仓库/samples-forgebook.md)：其中的多模态配方组合了语音转写与人工复核。
+- [语音服务概览](https://docs.lunalight.top/article/speech-overview)：转写形态的选择，需要在通话中介入时参考。
+- [语音转文字快速开始](https://docs.lunalight.top/article/speech-to-text-quickstart)：批量转写的最小调用示例。
+- [语言服务概览](https://docs.lunalight.top/article/language-overview)：脱敏的输入形态与能力边界。
+- [语言服务快速开始](https://docs.lunalight.top/article/language-quickstart)：语言分析的最小调用示例。
+- [内容理解概览](https://docs.lunalight.top/article/content-understanding-overview)：预置分析器与自定义分析器。
+- [Foundry 语音代理](https://docs.lunalight.top/article/foundry-voice-agent)：实时语音坐席的构建方式。
+- [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)：分类与抽取的评测方法。
+- [示例仓库索引](https://docs.lunalight.top/article/samples-forgebook)：其中的多模态配方组合了语音转写与人工复核。
 
 ## 参考来源
 

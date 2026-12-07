@@ -44,7 +44,7 @@ read_scope: 正文已读
 
 不适用于：
 
-- 问题要对结构化数据做汇总，例如按区域统计销售额同比。见[数据分析助手](../数据分析与自然语言查询/scenario-data-analysis-assistant.md)。
+- 问题要对结构化数据做汇总，例如按区域统计销售额同比。见[数据分析助手](https://docs.lunalight.top/article/scenario-data-analysis-assistant)。
 - 问题只依赖通用常识。直接调用模型即可，回答不能作为企业依据。
 
 ## 数据流
@@ -65,7 +65,7 @@ read_scope: 正文已读
 7. 每条结论附出处（文档名与段落位置），员工可以打开原文核对。
 8. 记录员工的评价、点击的出处与无依据的问题，用于调整切块与检索，并补充到评测集。
 
-![图：企业知识助手的导入与查询流程，查询时先做权限过滤，无通过过滤的块时拒答或转工单，反馈回流到切块与评测集（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-enterprise-knowledge-assistant-01.png)
+![图：企业知识助手的导入与查询流程，查询时先做权限过滤，无通过过滤的块时拒答或转工单，反馈回流到切块与评测集](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-enterprise-knowledge-assistant-01.png)
 
 ## 核心组件
 
@@ -73,16 +73,16 @@ read_scope: 正文已读
 
 | 组件 | 职责 | 详情 |
 | --- | --- | --- |
-| Azure AI Search | 存放块、向量、元数据与权限字段，执行检索 | [索引字段设计](../../RAG%20与知识工程/Azure%20AI%20Search/索引与数据摄取/search-index-fields.md) |
-| 文档权限 | 原生 ACL/RBAC 过滤，或应用管理的安全过滤 | [安全过滤](../../RAG%20与知识工程/Azure%20AI%20Search/权限与网络/search-security-filter.md) |
-| 嵌入模型 | 把块与问题转换为向量 | [用嵌入模型生成向量](../../Microsoft%20Foundry%20与模型开发/模型调用与%20API/aoai-embeddings.md) |
-| 切块与向量化 | 按规则切块并生成向量，可由索引器完成，也可由外部管道完成 | [分块与向量化操作](../../RAG%20与知识工程/数据准备/rag-chunking-vectorization.md) |
-| Foundry 模型部署 | 基于通过过滤的块生成回答 | [部署类型与区域范围](../../Microsoft%20Foundry%20与模型开发/模型选择与部署/foundry-deployment-types.md) |
-| Foundry Agent Service | 调用检索工具，执行内容安全，管理会话 | [Agent 类型对比](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-agent-types.md) |
-| 会话存储（Azure Cosmos DB） | 保存对话记录与工具调用明细，支持续接 | [企业 AI 参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md) |
-| 网络与身份 | 私有终结点，服务间使用托管标识 | [网络隔离](../../Microsoft%20Foundry%20与模型开发/身份、网络与访问/foundry-network-isolation.md) |
-| 内容安全 | 筛查提示词与回答中的有害内容 | [内容安全概览](../../评测与运行治理/安全与护栏/内容安全/content-safety-overview.md) |
-| 监控 | 记录调用追踪与告警 | [可观测性概览](../../评测与运行治理/追踪与监控/foundry-observability-overview.md) |
+| Azure AI Search | 存放块、向量、元数据与权限字段，执行检索 | [索引字段设计](https://docs.lunalight.top/article/search-index-fields) |
+| 文档权限 | 原生 ACL/RBAC 过滤，或应用管理的安全过滤 | [安全过滤](https://docs.lunalight.top/article/search-security-filter) |
+| 嵌入模型 | 把块与问题转换为向量 | [用嵌入模型生成向量](https://docs.lunalight.top/article/aoai-embeddings) |
+| 切块与向量化 | 按规则切块并生成向量，可由索引器完成，也可由外部管道完成 | [分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization) |
+| Foundry 模型部署 | 基于通过过滤的块生成回答 | [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types) |
+| Foundry Agent Service | 调用检索工具，执行内容安全，管理会话 | [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) |
+| 会话存储（Azure Cosmos DB） | 保存对话记录与工具调用明细，支持续接 | [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference) |
+| 网络与身份 | 私有终结点，服务间使用托管标识 | [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) |
+| 内容安全 | 筛查提示词与回答中的有害内容 | [内容安全概览](https://docs.lunalight.top/article/content-safety-overview) |
+| 监控 | 记录调用追踪与告警 | [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview) |
 
 基线参考架构把这些组件放在一条请求路径上：应用通过 Agent 调用 Azure AI Search 与语言模型，每次请求与工具调用的明细写入 Azure Cosmos DB，入口由应用网关与 Web 应用防火墙提供。
 
@@ -120,7 +120,7 @@ read_scope: 正文已读
 
 ## 成本模块
 
-![图：成本结构：用量驱动、计费项与月成本的对应关系（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-enterprise-knowledge-assistant-02.png)
+![图：成本结构：用量驱动、计费项与月成本的对应关系](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/scenario-enterprise-knowledge-assistant-02.png)
 
 价格为 2026-12-04 的 Azure 公开零售价，币种为美元，取美国东部区域口径，不含税、折扣与协议价。用量为示意假设：每月 33,000 次问答（每工作日 1,500 次，按 22 个工作日计），见表中“月用量”列。实际费用以官方定价页或 Azure 定价计算器为准。
 
@@ -150,7 +150,7 @@ read_scope: 正文已读
 
 | 风险 | 表现 | 检查方法 |
 | --- | --- | --- |
-| 检索不到相关块 | 回答称无依据，或引用与问题无关的段落 | 用标注问题集评测检索命中，指标见 [RAG 评测指标](../../RAG%20与知识工程/检索质量优化/rag-evaluation-metrics.md) |
+| 检索不到相关块 | 回答称无依据，或引用与问题无关的段落 | 用标注问题集评测检索命中，指标见 [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics) |
 | 越权返回内容 | 无权用户看到受限文档的块 | 用不同身份的测试账号做越权测试，覆盖每个数据源与每类块 |
 | 权限字段缺失 | 部分块没有权限标识，查询结果与预期不符 | 对同一文档的全部块做身份测试，确认每个块都带有权限字段 |
 | 撤权延迟 | 调岗或离职的员工在刷新周期内仍能看到内容 | 测量撤权后的生效时间，写入上线说明 |
@@ -169,17 +169,17 @@ read_scope: 正文已读
 
 ## 参考实现
 
-- 门户验证：[用导入数据向导创建向量检索索引](../../RAG%20与知识工程/Azure%20AI%20Search/索引与数据摄取/search-import-wizard-index.md)，可以先在门户中验证切块、索引与检索。
-- 智能体接入：先[创建 prompt agent](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-prompt-agent-tutorial.md)，再按[为 agent 添加工具](../../Microsoft%20Foundry%20与模型开发/Agent%20Service/foundry-add-agent-tools.md)接入检索。
+- 门户验证：[用导入数据向导创建向量检索索引](https://docs.lunalight.top/article/search-import-wizard-index)，可以先在门户中验证切块、索引与检索。
+- 智能体接入：先[创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)，再按[为 agent 添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)接入检索。
 - 代码样例：[azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo) 是 RAG 聊天应用样例，可以对照本页的组件边界。
 
 ## 相关页面
 
-- [RAG 参考架构](../../RAG%20与知识工程/RAG%20架构/rag-reference-architecture.md)：切块、检索与拒答的完整设计。
-- [企业 AI 参考架构](../../架构与选型/企业参考架构/arch-enterprise-ai-reference.md)：身份、网络与运维边界。
-- [数据分析助手](../数据分析与自然语言查询/scenario-data-analysis-assistant.md)：对结构化数据问数的场景。
-- [智能文档处理](../智能文档处理/scenario-document-processing.md)：输出结构化字段的场景。
-- [场景对比](../场景对比/scenario-comparison.md)：四类场景的选择路径。
+- [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)：切块、检索与拒答的完整设计。
+- [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)：身份、网络与运维边界。
+- [数据分析助手](https://docs.lunalight.top/article/scenario-data-analysis-assistant)：对结构化数据问数的场景。
+- [智能文档处理](https://docs.lunalight.top/article/scenario-document-processing)：输出结构化字段的场景。
+- [场景对比](https://docs.lunalight.top/article/scenario-comparison)：四类场景的选择路径。
 
 ## 限制
 

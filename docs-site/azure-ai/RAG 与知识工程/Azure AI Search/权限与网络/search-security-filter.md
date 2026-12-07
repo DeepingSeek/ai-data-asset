@@ -77,7 +77,7 @@ read_scope: 正文已读
 2. 文档切成多个块时，每个块都要写入相同的授权标识。
 3. 若使用 Foundry Agent Service 管理会话，应用服务器必须在每次请求时确认经过认证的用户拥有所提供的会话 ID。该服务不替应用执行会话归属授权，详见[企业 Foundry 聊天基线](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat)。
 
-![图：安全过滤在 RAG 请求路径中的位置，过滤器由服务端生成（自绘）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-security-filter-01.png)
+![图：安全过滤在 RAG 请求路径中的位置，过滤器由服务端生成](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/search-security-filter-01.png)
 
 ## 排错
 
@@ -86,7 +86,7 @@ read_scope: 正文已读
 | 结果为空 | 标识大小写或格式与索引中的值不一致 | 统一由同一来源生成标识 |
 | 看到了不该看的文档 | 某条查询未加过滤，或过滤器由前端拼接、组列表可被伪造 | 在服务端统一封装查询，由服务端根据已认证身份生成过滤器 |
 | 无法返回安全字段 | retrievable 为 false，属于预期行为 | 该字段仅用于过滤，不用于展示 |
-| 组很多时查询变慢 | 用多个 eq 串联过滤 | 改用 `search.in`，见[性能调优要点](../性能与运维/search-performance-tuning.md) |
+| 组很多时查询变慢 | 用多个 eq 串联过滤 | 改用 `search.in`，见[性能调优要点](https://docs.lunalight.top/article/search-performance-tuning) |
 | 权限变化后结果未更新 | 文档中的标识字段未随权限同步 | 用 mergeOrUpload 只更新该字段（见步骤 2） |
 
 ## 限制

@@ -55,12 +55,12 @@ read_scope: 仅元数据
 
 ## 相关页面
 
-- [FDE 与解决方案架构师、实施、平台团队的职责边界](../FDE%20方法与角色/fde-roles-boundary.md)：表中责任角色的分工定义。
-- [Demo、PoC、Pilot 与 Production](../方案验证与价值评估/fde-demo-poc-pilot-production.md)：阶段 3 与阶段 4 之间的进入条件。
-- [交付契约：范围、SLO、数据边界、验收与回滚](fde-delivery-contract.md)：阶段 2 产出的契约条款写法。
-- [需求变更与范围控制](fde-change-control.md)：阶段之间范围变化的处理方式。
-- [上线评审与 Go/No-Go](../生产就绪与上线/fde-go-live-review.md)：阶段 4 出口 Gate 的评审流程。
-- [移交、Hypercare 与持续运营](fde-handover-hypercare.md)：阶段 5 的移交标准与观察期。
+- [FDE 与解决方案架构师、实施、平台团队的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)：表中责任角色的分工定义。
+- [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)：阶段 3 与阶段 4 之间的进入条件。
+- [交付契约：范围、SLO、数据边界、验收与回滚](https://docs.lunalight.top/article/fde-delivery-contract)：阶段 2 产出的契约条款写法。
+- [需求变更与范围控制](https://docs.lunalight.top/article/fde-change-control)：阶段之间范围变化的处理方式。
+- [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)：阶段 4 出口 Gate 的评审流程。
+- [移交、Hypercare 与持续运营](https://docs.lunalight.top/article/fde-handover-hypercare)：阶段 5 的移交标准与观察期。
 
 ## 参考来源
 
