@@ -4,7 +4,7 @@ slug: about
 category: ""
 type: Page
 status: Published
-last_synced_at: 2026-12-03
+last_synced_at: 2026-12-08
 volatility: medium
 sources:
   - https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry
@@ -54,6 +54,7 @@ read_scope: 正文已读
 3. [安全过滤（权限感知检索）](https://docs.lunalight.top/article/search-security-filter)：让检索结果遵守用户权限。
 4. [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)：定义检索与答案的质量指标。
 5. [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)：对照一个完整场景。
+6. [SimpleChat 企业知识问答实现案例](https://docs.lunalight.top/article/case-simplechat-knowledge-assistant)：查看开源项目的架构与部署路径。
 
 ### Agent 开发路径
 
@@ -100,9 +101,21 @@ read_scope: 正文已读
 
 上线后进入运营阶段。[企业 AI 应用的运行指标与 SLO](https://docs.lunalight.top/article/fde-operating-slo) 定义系统状态的判断口径，用户反馈与回归评测见 [用户反馈闭环](https://docs.lunalight.top/article/fde-feedback-loop)。
 
+### 企业 AI 成熟度诊断路径
+
+面向售前顾问、解决方案架构师和管理层，用于判断客户企业当前所处的位置，并决定下一步做什么：
+
+1. [企业 AI 能力与成熟度诊断框架](https://docs.lunalight.top/article/fde-ai-maturity-framework)：三条主线与两项横向机制的总览。
+2. [企业 AI 能力诊断的执行步骤与报告](https://docs.lunalight.top/article/fde-ai-maturity-diagnosis)：一级快速诊断、二级评估与证据要求。
+3. [Agent 等级与能力矩阵](https://docs.lunalight.top/article/fde-agent-capability-levels)：判断 Agent 处于哪一级，依据是什么。
+4. [使用者 AI 驾驭等级 H0 至 H5](https://docs.lunalight.top/article/fde-human-ai-proficiency-levels)：判断人员的使用能力。
+5. [企业 AI 成熟度等级 E1 至 E5](https://docs.lunalight.top/article/fde-enterprise-ai-maturity-levels)：判断组织所处的阶段。
+6. [AI 风险治理与生产准入](https://docs.lunalight.top/article/fde-ai-governance-production-gate)：判断场景能否进入生产。
+7. [AI 业务价值与投资回报计算](https://docs.lunalight.top/article/fde-ai-value-roi)：判断投入是否值得继续。
+
 ## 目录结构
 
-本文档站按十个一级组织内容。每个一级下有若干二级目录，二级下是具体页面。
+本文档站按十一个一级组织内容。每个一级下有若干二级目录，二级下是具体页面。
 
 | 一级 | 内容 | 入口页面 |
 | --- | --- | --- |
@@ -114,8 +127,9 @@ read_scope: 正文已读
 | 评测与运行治理 | 应用与智能体评测、追踪与监控、安全与护栏、上线与事件处置 | [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods) |
 | 架构与选型 | 企业参考架构、Landing Zone 与区域、成本与容量 | [企业参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference) |
 | FDE企业AI落地与交付 | FDE 方法与角色、需求发现、方案验证、生产就绪与上线、交付规划与项目治理、运营优化与持续改进、交付模板与工具箱 | [FDE 是什么](https://docs.lunalight.top/article/fde-what-is-fde) |
-| 场景与案例 | 企业知识问答、数据分析与自然语言查询、智能文档处理、客户服务分析、场景对比；FDE 交付案例的收录规范 | [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant) |
+| 场景与案例 | 企业知识问答、数据分析、智能文档处理、客户服务分析、场景对比与项目案例 | [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant) |
 | MVP 实验室与资源 | 学习路线、示例仓库、官方与社区入口 | [学习路线（genai 课程）](https://docs.lunalight.top/article/learning-genai-course) |
+| Microsoft 365 Copilot 与企业智能体 | 产品体系、数据准备、应用与智能体、安全治理、部署与采用 | [Microsoft 365 Copilot 产品体系与能力地图](https://docs.lunalight.top/article/m365-product-map) |
 
 ## 页面角色
 
@@ -127,7 +141,7 @@ read_scope: 正文已读
 | 操作路线 | 按步骤完成一个任务，每步有预期结果 |
 | 架构手册 | 说明场景或系统的组件、流程、失败模式与验收标准 |
 | 参考卡 | 服务地图、参数、限制等可查阅的内容 |
-| 案例 | 带条件、做法与结果的实践记录 |
+| 案例 | 项目交付或开源实现的场景、条件、做法与有依据的结果 |
 | 现场笔记 | 记录具体环境中的问题与处理方式 |
 
 ## 常用查阅入口
@@ -146,6 +160,7 @@ read_scope: 正文已读
 - [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)（RAG 与知识工程）
 - [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)（FDE 企业AI落地与交付）
 - [生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)（FDE 企业AI落地与交付）
+- [企业 AI 能力与成熟度诊断框架](https://docs.lunalight.top/article/fde-ai-maturity-framework)（FDE 企业AI落地与交付）
 - [运行指标与 SLO](https://docs.lunalight.top/article/fde-operating-slo)（FDE 企业AI落地与交付）
 - [发现阶段模板包](https://docs.lunalight.top/article/fde-template-discovery)（FDE 企业AI落地与交付）
 - [开源项目索引（RAG、Agent、评测）](https://docs.lunalight.top/article/samples-open-source-index)（MVP 实验室与资源）
@@ -164,7 +179,7 @@ read_scope: 正文已读
 
 ## 版本与更新
 
-- 最近更新：2026-12-03，新增「FDE企业AI落地与交付」一级，并同步更新目录与阅读路径。
+- 最近更新：2026-12-08，新增企业 AI 能力与成熟度诊断框架，企业 RAG 阅读路径增加 SimpleChat 开源实现案例。
 - 官方产品名、SDK 版本与门户入口变化较快。发现与官方页面不一致时，以官方页面为准。
 
 ## 参考来源

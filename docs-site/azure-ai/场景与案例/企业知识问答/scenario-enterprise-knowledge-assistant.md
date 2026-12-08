@@ -4,13 +4,14 @@ slug: scenario-enterprise-knowledge-assistant
 category: 场景与案例 > 企业知识问答
 type: Post
 status: Published
-last_synced_at: 2026-12-04
+last_synced_at: 2026-12-08
 content_role: architecture-playbook
 volatility: high
 sources:
   - https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat
   - https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview
   - https://github.com/Azure-Samples/azure-search-openai-demo
+  - https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator
   - https://azure.microsoft.com/zh-cn/pricing/details/azure-openai/
   - https://azure.microsoft.com/zh-cn/pricing/details/search/
   - https://azure.microsoft.com/zh-cn/pricing/details/storage/blobs/
@@ -172,6 +173,7 @@ read_scope: 正文已读
 - 门户验证：[用导入数据向导创建向量检索索引](https://docs.lunalight.top/article/search-import-wizard-index)，可以先在门户中验证切块、索引与检索。
 - 智能体接入：先[创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)，再按[为 agent 添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)接入检索。
 - 代码样例：[azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo) 是 RAG 聊天应用样例，可以对照本页的组件边界。
+- 接入与问答加速器：[chat-with-your-data-solution-accelerator](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator) 是基于 RAG 模式的加速器，包含文档上传与网页索引的接入流程、带引用的问答，以及管理端。可以对照本页的数据流与运维边界。仓库自述为起点，而非开箱即用的生产系统，上线前仍需补充权限与评测。
 
 ## 相关页面
 
@@ -179,6 +181,7 @@ read_scope: 正文已读
 - [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)：身份、网络与运维边界。
 - [数据分析助手](https://docs.lunalight.top/article/scenario-data-analysis-assistant)：对结构化数据问数的场景。
 - [智能文档处理](https://docs.lunalight.top/article/scenario-document-processing)：输出结构化字段的场景。
+- [SimpleChat 企业知识问答实现案例](https://docs.lunalight.top/article/case-simplechat-knowledge-assistant)：开源应用的架构、部署与权限边界。
 - [场景对比](https://docs.lunalight.top/article/scenario-comparison)：四类场景的选择路径。
 
 ## 限制
@@ -193,6 +196,7 @@ read_scope: 正文已读
 - [基线 Microsoft Foundry 聊天参考架构](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat)：组件、请求路径、架构图、成本优化项与主要成本驱动因素。
 - [文档级访问控制（Foundry IQ (Azure AI Search)）](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview)：五种权限方法、原生权限的正式可用范围、解析模式要求、权限来源的可信性与撤权、刷新时效。
 - [azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo)：RAG 聊天应用样例仓库。本页仅引用仓库的组件边界，未逐文件核对代码。
+- [chat-with-your-data-solution-accelerator](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator)：加速器的接入、问答、部署方式与许可证说明，依据仓库首页与 README 的概述，未逐文件核对代码。
 - [Azure OpenAI 定价](https://azure.microsoft.com/zh-cn/pricing/details/azure-openai/)：成本模块中模型输入、缓存输入、输出与嵌入的计费口径。
 - [Azure AI Search 定价](https://azure.microsoft.com/zh-cn/pricing/details/search/)：搜索单元与语义排序器的计费口径。
 - [Blob 存储定价](https://azure.microsoft.com/zh-cn/pricing/details/storage/blobs/)：热层存储的计费口径。

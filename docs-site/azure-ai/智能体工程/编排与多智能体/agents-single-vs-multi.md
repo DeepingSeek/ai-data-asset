@@ -4,7 +4,7 @@ slug: agents-single-vs-multi
 category: 智能体工程 > 编排与多智能体
 type: Post
 status: Published
-last_synced_at: 2026-11-29
+last_synced_at: 2026-12-08
 content_role: decision
 volatility: medium
 sources:
@@ -34,6 +34,8 @@ Azure Architecture Center 的建议是：“Use the lowest level of complexity t
 | 多智能体编排 | 多个专用智能体，由编排器或对等协议分配任务、共享上下文、汇总结果 | 跨职能或跨领域问题；子任务需要独立安全边界；可并行的专业任务 | 增加协调开销、延迟和故障模式。只有单智能体无法可靠完成时才引入 | 单智能体加足够工具就能可靠完成的任务；无法按智能体监控 token 消耗的场景 |
 
 四种形态按“下一步由谁决定”划分：直接模型调用没有下一步；固定流程由开发者预先定义；带工具的单智能体由智能体自行选择工具；多智能体编排由编排器或协议分配任务。平台中的智能体类型见 [Agent 类型页](https://docs.lunalight.top/article/foundry-agent-types)。
+
+等级层面的判断（A1 至 A5，衡量任务中 AI 自主决定的范围）与本页的形态分类不是同一套标准。同一种形态可以对应不同等级，对应关系见 [Agent 等级与能力矩阵](https://docs.lunalight.top/article/fde-agent-capability-levels)。
 
 ## 什么时候选多智能体
 

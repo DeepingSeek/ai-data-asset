@@ -4,7 +4,7 @@ slug: fde-readiness-assessment
 category: FDE企业AI落地与交付 > 需求发现与场景定义
 type: Post
 status: Published
-last_synced_at: 2026-12-03
+last_synced_at: 2026-12-08
 content_role: reference-card
 volatility: medium
 sources:
@@ -75,6 +75,7 @@ read_scope: 仅元数据
 - [需求发现方法](https://docs.lunalight.top/article/fde-discovery-method)：本栏目的前一步。
 - [场景筛选与评分](https://docs.lunalight.top/article/fde-use-case-scoring)：本栏目的前一步。
 - [什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)：本栏目的前一步。
+- [企业 AI 能力与成熟度诊断框架](https://docs.lunalight.top/article/fde-ai-maturity-framework)：企业层面的现状诊断。本页检查单个项目的启动条件，两者互补。
 
 ## 参考来源
 

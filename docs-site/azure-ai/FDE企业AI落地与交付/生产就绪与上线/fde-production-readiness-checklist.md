@@ -53,7 +53,7 @@ read_scope: 仅元数据
 | 必须项 | 身份认证、最小权限、数据边界、内容安全、上线门禁、回滚方案 | 不进入上线结论，修复后重新检查 | 证据链接与责任人 |
 | 建议项 | 灾难恢复、重试与熔断、成本预算、用户支持等可在上线后补齐的条目 | 上线评审可以接受，但需要写明风险、接受人、范围和复审日期 | 风险描述、接受人、复审日期 |
 
-证据统一放入证据包。缺失的证据按未通过处理，不以口头说明替代。检查结果在上线评审前完成，评审流程见 [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)。
+证据统一放入证据包。缺失的证据按未通过处理，不以口头说明替代。检查结果在上线评审前完成，评审流程见 [上线评审与 Go/No-Go](https://docs.lunalight.top/article/fde-go-live-review)。风险等级为 R3 及以上的场景，还需对照 [风险治理与生产准入](https://docs.lunalight.top/article/fde-ai-governance-production-gate) 中的审批、审计与回滚要求。
 
 ## 限制
 

@@ -4,7 +4,7 @@ slug: call-analysis-after-call
 category: 场景与案例 > 客户服务分析
 type: Post
 status: Published
-last_synced_at: 2026-12-04
+last_synced_at: 2026-12-08
 content_role: architecture-playbook
 volatility: high
 sources:
@@ -140,6 +140,7 @@ read_scope: 正文已读（架构页与对话 PII 页，2026-12-03 核对）；M
 - [语言服务快速开始](https://docs.lunalight.top/article/language-quickstart)：语言分析的最小调用示例。
 - [内容理解概览](https://docs.lunalight.top/article/content-understanding-overview)：预置分析器与自定义分析器。
 - [Foundry 语音代理](https://docs.lunalight.top/article/foundry-voice-agent)：实时语音坐席的构建方式。
+- [实时语音客服加速器案例](https://docs.lunalight.top/article/case-realtime-call-center-accelerator)：通话中由 AI 坐席直接回答的开源实现，成本结构与通话后分析不同。
 - [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)：分类与抽取的评测方法。
 - [示例仓库索引](https://docs.lunalight.top/article/samples-forgebook)：其中的多模态配方组合了语音转写与人工复核。
 

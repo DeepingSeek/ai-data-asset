@@ -83,6 +83,7 @@ read_scope: 仅元数据
 - [什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)：评分前的排除条件。
 - [AI 项目启动前的现状评估清单](https://docs.lunalight.top/article/fde-readiness-assessment)：数据可用性与安全维度的补充检查。
 - [场景对比](https://docs.lunalight.top/article/scenario-comparison)：进入 PoC 后选择参考场景与技术路线。
+- [AI 风险治理与生产准入](https://docs.lunalight.top/article/fde-ai-governance-production-gate)：评分得出的风险倾向，对应 R1 至 R4 的控制要求与准入状态。
 
 ## 参考来源
 

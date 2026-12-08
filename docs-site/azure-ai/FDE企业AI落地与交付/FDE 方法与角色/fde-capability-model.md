@@ -4,7 +4,7 @@ slug: fde-capability-model
 category: FDE企业AI落地与交付 > FDE 方法与角色
 type: Post
 status: Published
-last_synced_at: 2026-12-03
+last_synced_at: 2026-12-08
 content_role: reference-card
 read_scope: 仅元数据
 ---
@@ -87,6 +87,7 @@ read_scope: 仅元数据
 - [需求发现方法](https://docs.lunalight.top/article/fde-discovery-method)：业务理解层的工作方法。
 - [RAG PoC：从样本文档到可验证答案](https://docs.lunalight.top/article/fde-rag-poc)：评估对齐层在具体场景中的应用。
 - [生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist)：工程实现层的检查项。
+- [使用者 AI 驾驭等级 H0 至 H5](https://docs.lunalight.top/article/fde-human-ai-proficiency-levels)：衡量客户使用者的 AI 驾驭能力。本页衡量的是 FDE 团队成员，两者衡量的对象不同。
 
 ## 参考来源
 
