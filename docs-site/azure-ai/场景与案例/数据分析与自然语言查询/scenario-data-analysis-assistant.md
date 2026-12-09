@@ -4,7 +4,7 @@ slug: scenario-data-analysis-assistant
 category: 场景与案例 > 数据分析与自然语言查询
 type: Post
 status: Published
-last_synced_at: 2026-12-04
+last_synced_at: 2026-12-08
 content_role: decision
 volatility: high
 sources:
@@ -139,8 +139,10 @@ read_scope: 正文已读（Copilot for Power BI 概述、Fabric 数据代理概�
 ## 相关页面
 
 - [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)：非结构化文档的问答场景。
+- [SQL-AI-samples：Azure SQL 上的自然语言查询路径](https://docs.lunalight.top/article/case-azure-sql-nl2sql-samples)：仓库中与自然语言查询相关的开源样例，不含语义模型与指标口径。
 - [场景对比](https://docs.lunalight.top/article/scenario-comparison)：四类场景的选型入口。
 - [企业参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)：身份、网络与运维要求。
+- [Text2SQL 与图表理解实现案例](https://docs.lunalight.top/article/case-text2sql-image-processing-ai-search)：开源实现，用 Text2SQL 多智能体查询 SQL 数据库，含查询缓存与数据字典。
 
 ## 限制
 

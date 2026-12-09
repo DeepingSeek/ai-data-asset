@@ -13,7 +13,7 @@ sources:
   - https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/
 ---
 
-本页用于判断一个 AI 场景能否进入生产，以及它当前处于哪个准入状态。风险等级与能力等级分开判断。
+判断一个 AI 场景能否进入生产，以及它当前处于哪个准入状态。风险等级与能力等级分别判断。
 
 ## 适用与不适用
 
@@ -30,7 +30,7 @@ sources:
 
 ## 权衡：风险先于能力
 
-能力等级高的系统不一定适合生产环境。一个 A5 Agent 不一定比 A2 Agent 更适合上线。风险准入是前置条件，不能被高业务价值抵消。
+能否上线需要单独判断。能力更强的 Agent 也可能因风险更高而需要更严格的控制。风险准入是前置条件，业务价值再高也不能抵消未通过的准入要求。
 
 风险等级依据实际影响、可逆性、数据敏感性和适用法规确定。同一能力等级的 Agent，在不同风险等级下的控制要求不同。
 
@@ -45,7 +45,7 @@ sources:
 
 ## 生产准入状态
 
-准入状态是生命周期状态，不代表技术能力高低。
+准入状态描述的是生命周期阶段，与技术能力高低无关。
 
 | 状态 | 含义 |
 | --- | --- |
@@ -57,7 +57,7 @@ sources:
 
 ![图：风险等级 R1 至 R4 决定控制要求，准入状态从 P0 未评估逐级推进到 P4 持续运营验证](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/fde-ai-governance-production-gate-01.png)
 
-报告时使用“主等级 / 风险等级 / 准入状态”的写法。例如 A4 / R3 / P2 表示：具备编排级能力，场景属于高风险，目前只获准在受控试点中使用。
+报告使用“主等级 / 风险等级 / 准入状态”的写法。例如 A4 / R3 / P2 表示：具备编排级能力，场景属于高风险，目前只获准在受控试点中使用。
 
 ## 治理控制清单
 
@@ -76,11 +76,11 @@ sources:
 
 ## 选择路径
 
-1. **确定风险等级。** 依据实际影响、可逆性、数据敏感性和适用法规，确定 R1 至 R4。
-2. **对照控制清单。** 按风险等级确认每一项控制是否已经落实，未落实的列为上线前的待办。
-3. **进入受控试点（P2）。** 先在限定的用户与数据范围内运行，收集测试证据。
-4. **申请生产准入（P3）。** 依据场景的测试证据，使用 [生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist) 与上线评审完成判断。
-5. **进入持续运营验证（P4）。** 按 [运行指标与 SLO](https://docs.lunalight.top/article/fde-operating-slo) 持续监控效果与风险。
+1. 确定风险等级：依据实际影响、可逆性、数据敏感性和适用法规，确定 R1 至 R4。
+2. 对照控制清单：按风险等级确认每项控制是否已落实，未落实的列为上线前的待办。
+3. 进入受控试点（P2）：在限定的用户与数据范围内运行，收集测试证据。
+4. 申请生产准入（P3）：依据场景的测试证据，用 [生产就绪检查清单](https://docs.lunalight.top/article/fde-production-readiness-checklist) 与上线评审完成判断。
+5. 进入持续运营验证（P4）：按 [运行指标与 SLO](https://docs.lunalight.top/article/fde-operating-slo) 持续监控效果与风险。
 
 ## 相关页面
 
@@ -92,9 +92,9 @@ sources:
 
 ## 限制
 
-R1 至 R4 与 P0 至 P4 是本框架的自定义分类，不是 NIST 或 ISO 的官方等级。ISO/IEC 42001 是组织 AI 管理体系的要求，本页将其作为治理设计的参考，不代表认证结论。准入状态不是合规认证，具体法规下的合规判断以相应机构和法务意见为准。
+R1 至 R4 与 P0 至 P4 是本框架的自定义分类，不属于 NIST 或 ISO 的官方等级。本页以 ISO/IEC 42001 中组织 AI 管理体系的要求作为治理设计的参考，不代表认证结论。准入状态不构成合规认证，具体法规下的合规判断以相应机构和法务意见为准。
 
 ## 参考来源
 
-- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：覆盖 AI 风险管理框架的定位，以及 Govern、Map、Measure、Manage 四项功能名。治理控制清单的组织层面设计以此为参考。
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：覆盖 AI 风险管理框架的定位，以及 Govern、Map、Measure、Manage 四项功能名。
 - [AI adoption（Cloud Adoption Framework）](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/)：覆盖 AI 的治理、安全与管理阶段，包括为 AI 工作负载建立治理、安全与管理标准。

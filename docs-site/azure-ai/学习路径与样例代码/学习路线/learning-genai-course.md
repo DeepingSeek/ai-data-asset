@@ -1,7 +1,7 @@
 ---
 title: 学习路线：生成式 AI 课程与智能体课程
 slug: learning-genai-course
-category: MVP 实验室与资源 > 学习路线
+category: 学习路径与样例代码 > 学习路线
 type: Post
 status: Published
 last_synced_at: 2026-12-01

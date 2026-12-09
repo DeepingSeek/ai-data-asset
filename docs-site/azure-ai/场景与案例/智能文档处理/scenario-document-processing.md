@@ -157,6 +157,7 @@ read_scope: 正文已读（架构参考页、内容理解计费说明与概述�
 - [内容理解快速开始](https://docs.lunalight.top/article/content-understanding-quickstart)：用 REST 接口调用预置分析器。
 - [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：成本模型的建立步骤与对账方法。
 - [Forgebook 配方集](https://docs.lunalight.top/article/samples-forgebook)：多模态配方，包含基于置信度的人工复核。
+- [Text2SQL 与图表理解实现案例](https://docs.lunalight.top/article/case-text2sql-image-processing-ai-search)：开源实现，用 Document Intelligence 版面分析与图表描述处理含图表的文档。
 
 ## 参考来源
 

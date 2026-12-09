@@ -1,7 +1,7 @@
 ---
 title: 检索、状态与提问渠道
 slug: azure-ai-official-search-entries
-category: MVP 实验室与资源 > 官方与社区入口
+category: 学习路径与样例代码 > 官方与社区入口
 type: Post
 status: Published
 last_synced_at: 2026-12-01

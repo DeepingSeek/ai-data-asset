@@ -127,8 +127,8 @@ read_scope: 正文已读
 | 评测与运行治理 | 应用与智能体评测、追踪与监控、安全与护栏、上线与事件处置 | [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods) |
 | 架构与选型 | 企业参考架构、Landing Zone 与区域、成本与容量 | [企业参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference) |
 | FDE企业AI落地与交付 | FDE 方法与角色、需求发现、方案验证、生产就绪与上线、交付规划与项目治理、运营优化与持续改进、交付模板与工具箱 | [FDE 是什么](https://docs.lunalight.top/article/fde-what-is-fde) |
-| 场景与案例 | 企业知识问答、数据分析、智能文档处理、客户服务分析、场景对比与项目案例 | [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant) |
-| MVP 实验室与资源 | 学习路线、示例仓库、官方与社区入口 | [学习路线（genai 课程）](https://docs.lunalight.top/article/learning-genai-course) |
+| 场景与案例 | 企业知识问答、数据分析、智能文档处理、客户服务分析、智能体自动化、场景对比与项目案例 | [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant) |
+| 学习路径与样例代码 | 学习路线、示例仓库、官方与社区入口 | [学习路线（genai 课程）](https://docs.lunalight.top/article/learning-genai-course) |
 | Microsoft 365 Copilot 与企业智能体 | 产品体系、数据准备、应用与智能体、安全治理、部署与采用 | [Microsoft 365 Copilot 产品体系与能力地图](https://docs.lunalight.top/article/m365-product-map) |
 
 ## 页面角色
@@ -163,11 +163,19 @@ read_scope: 正文已读
 - [企业 AI 能力与成熟度诊断框架](https://docs.lunalight.top/article/fde-ai-maturity-framework)（FDE 企业AI落地与交付）
 - [运行指标与 SLO](https://docs.lunalight.top/article/fde-operating-slo)（FDE 企业AI落地与交付）
 - [发现阶段模板包](https://docs.lunalight.top/article/fde-template-discovery)（FDE 企业AI落地与交付）
-- [开源项目索引（RAG、Agent、评测）](https://docs.lunalight.top/article/samples-open-source-index)（MVP 实验室与资源）
-- [学习路线](https://docs.lunalight.top/article/learning-genai-course)（MVP 实验室与资源）
-- [Azure AI 官方与社区入口](https://docs.lunalight.top/article/azure-ai-official-search-entries)（MVP 实验室与资源）
-- [模型、区域与配额入口](https://docs.lunalight.top/article/azure-ai-models-region-quota-pricing-entries)（MVP 实验室与资源）
-- [Azure AI 项目常用门户与工具](https://docs.lunalight.top/article/azure-ai-portals-and-tools)（MVP 实验室与资源）
+- [开源项目索引（RAG、Agent、评测）](https://docs.lunalight.top/article/samples-open-source-index)（学习路径与样例代码）
+- [azureai-samples：Azure AI 官方示例仓库导览](https://docs.lunalight.top/article/samples-azureai-samples)（学习路径与样例代码）
+- [Azure-Samples/openai：Azure OpenAI 与 Foundry 样例导览](https://docs.lunalight.top/article/samples-azure-openai-samples)（学习路径与样例代码）
+- [PhiCookBook：Phi 小型语言模型的实践样例导览](https://docs.lunalight.top/article/samples-phi-cookbook)（学习路径与样例代码）
+- [openai-cookbook：OpenAI 官方示例与 Azure OpenAI 对照导览](https://docs.lunalight.top/article/samples-openai-cookbook)（学习路径与样例代码）
+- [azure-search-openai-demo：RAG 聊天应用的实现案例](https://docs.lunalight.top/article/case-azure-search-rag-demo)（场景与案例 > 企业知识问答）
+- [Contoso Creative Writer：多智能体写作助手的实现案例](https://docs.lunalight.top/article/case-contoso-creative-writer)（场景与案例 > 智能体自动化）
+- [Sales Analyst：销售数据自然语言分析的实现案例](https://docs.lunalight.top/article/case-sales-analyst-agent)（场景与案例 > 数据分析与自然语言查询）
+- [get-started-with-ai-agents：文件问答智能体的实现案例](https://docs.lunalight.top/article/case-get-started-ai-agents)（场景与案例 > 企业知识问答）
+- [学习路线](https://docs.lunalight.top/article/learning-genai-course)（学习路径与样例代码）
+- [Azure AI 官方与社区入口](https://docs.lunalight.top/article/azure-ai-official-search-entries)（学习路径与样例代码）
+- [模型、区域与配额入口](https://docs.lunalight.top/article/azure-ai-models-region-quota-pricing-entries)（学习路径与样例代码）
+- [Azure AI 项目常用门户与工具](https://docs.lunalight.top/article/azure-ai-portals-and-tools)（学习路径与样例代码）
 
 ## 写作约定
 
