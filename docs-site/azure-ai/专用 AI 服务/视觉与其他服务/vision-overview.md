@@ -4,7 +4,7 @@ slug: vision-overview
 category: 专用 AI 服务 > 视觉与其他服务
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 content_role: decision
 volatility: high
 sources:
@@ -18,6 +18,8 @@ sources:
   - https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/overview
 read_scope: 正文已读
 ---
+
+![Vision 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/vision.svg)
 
 新项目需要图片描述、标签或物体识别时，可评估 Microsoft Foundry 中的多模态模型或 Content Understanding；需要提取文字或审核图片时，分别考虑文档智能和内容安全。Image Analysis 4.0 已公告退役，不宜作为新项目的长期依赖；既有调用应按功能评估替代方案。
 

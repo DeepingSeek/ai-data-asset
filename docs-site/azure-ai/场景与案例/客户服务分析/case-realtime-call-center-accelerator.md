@@ -4,7 +4,7 @@ slug: case-realtime-call-center-accelerator
 category: 场景与案例 > 客户服务分析
 type: Post
 status: Published
-last_synced_at: 2026-12-08
+last_synced_at: 2026-12-10
 content_role: casebook
 volatility: high
 sources:
@@ -41,14 +41,14 @@ Realtime Call Center Solution Accelerator 是 Azure 示例仓库，用 Azure Com
 
 | 组件 | 职责 |
 | --- | --- |
-| Azure Communication Services | 提供电话与网页语音通道，来电通过事件订阅转发到应用 |
-| Azure OpenAI 实时语音模型 | 以语音进行对话，按音频与文本 token 计费 |
-| Azure AI Search | 保存知识库切块与向量，为 `search` 工具提供检索结果 |
-| Azure Storage | 保存知识库文件与可选的自定义系统提示 |
+| ![Azure Communication Services](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/other/00968-icon-service-Azure-Communication-Services.svg) Azure Communication Services | 提供电话与网页语音通道，来电通过事件订阅转发到应用 |
+| ![Azure OpenAI](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/03438-icon-service-Azure-OpenAI.svg) Azure OpenAI 实时语音模型 | 以语音进行对话，按音频与文本 token 计费 |
+| ![Azure AI Search](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/search.svg) Azure AI Search | 保存知识库切块与向量，为 `search` 工具提供检索结果 |
+| ![Azure Storage](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/storage/10086-icon-service-Storage-Accounts.svg) Azure Storage | 保存知识库文件与可选的自定义系统提示 |
 | Azure Container Apps | 运行 Python 后端与网页前端 |
 | Azure Container Registry | 保存应用镜像 |
-| Event Grid | 把 ACS 的来电事件转发到应用的回调地址 |
-| Log Analytics 与 Application Insights | 保存日志与调用追踪 |
+| ![Event Grid](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/integration/10206-icon-service-Event-Grid-Topics.svg) Event Grid | 把 ACS 的来电事件转发到应用的回调地址 |
+| ![Log Analytics](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/analytics/00009-icon-service-Log-Analytics-Workspaces.svg) ![Application Insights](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/monitor/00012-icon-service-Application-Insights.svg) Log Analytics 与 Application Insights | 保存日志与调用追踪 |
 
 运行时的处理顺序如下：
 
@@ -65,7 +65,7 @@ Realtime Call Center Solution Accelerator 是 Azure 示例仓库，用 Azure Com
 
 | 成本项 | 计量单位 | 单价（美元） | 月用量（示例） | 月费用（美元） |
 | --- | --- | --- | --- | --- |
-| 实时模型音频输入（gpt-4o-realtime-preview，全球） | 每 100 万 token | 100 | 7.2 百万 token（12,000 分钟 × 600） | 720.00 |
+| 实时模型音频输入（全球，模型见“限制”一节） | 每 100 万 token | 100 | 7.2 百万 token（12,000 分钟 × 600） | 720.00 |
 | 实时模型音频输出 | 每 100 万 token | 200 | 7.2 百万 token（12,000 分钟 × 600） | 1,440.00 |
 | Container Apps 1 个 vCPU（活跃单价，全月） | 每 vCPU 秒 | 0.000024 | 2,628,000 秒 | 63.07 |
 | Container Apps 2 GiB 内存（活跃单价，全月） | 每 GiB 秒 | 0.000003 | 5,256,000 GiB 秒 | 15.77 |
@@ -109,7 +109,7 @@ Realtime Call Center Solution Accelerator 是 Azure 示例仓库，用 Azure Com
 ## 限制
 
 - 仓库自述为参考实现。代码中没有转人工的实现，企业需要自行补充转接、排队和工单能力。
-- 仓库默认部署的模型版本为 gpt-4o-realtime-preview（2024-12-17）。官方模型退役日程表未列出该版本，部署前需要通过 Models API 确认它在目标区域仍可用。日程表列出的替代模型是 gpt-realtime（2025-08-28），价格接口中未找到该模型的音频计量，因此本案例的价格以上表所列模型的计量为准。
+- 仓库默认部署的模型版本为 2024-12-17 的实时模型。官方模型退役日程表未列出该版本，部署前需要通过 Models API 确认它在目标区域仍可用。日程表列出的替代模型是 gpt-realtime（2025-08-28），价格接口中未找到该模型的音频计量，因此本案例的价格以上表所列模型的计量为准。
 - 语音与模型服务的区域覆盖、电话号码的可用地区，以官方页面为准。
 - 本案例基于仓库的公开内容整理，未经部署验证，也未审计应用代码。许可证为 MIT，以仓库中的 LICENSE 文件为准。
 

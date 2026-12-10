@@ -4,7 +4,7 @@ slug: translator-overview
 category: 专用 AI 服务 > 语音、翻译与语言 > 翻译服务
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 content_role: decision
 volatility: high
 sources:
@@ -16,6 +16,8 @@ sources:
   - https://learn.microsoft.com/en-us/azure/ai-services/language-support
 read_scope: 正文已读
 ---
+
+![Translator 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/translator.svg)
 
 应用需要多语言文本时可选择 Azure Translator 文本翻译；批量翻译文件并保留格式时选择异步文档翻译；需要领域术语或风格时评估自定义翻译。语音实时互译应选择语音服务，文本翻译的 Python 调用见[翻译快速开始](https://docs.lunalight.top/article/translator-quickstart)。
 
@@ -55,6 +57,8 @@ read_scope: 正文已读
 - 新接口可指定的大语言模型，以[官方概览页](https://learn.microsoft.com/en-us/azure/ai-services/translator/overview)为准。
 
 ## 参考来源
+
+- [What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services)：页面中服务图标的来源。
 
 - [Azure Translator 概览（What is Azure Translator in Foundry Tools?）](https://learn.microsoft.com/en-us/azure/ai-services/translator/overview)：文本、文档与自定义翻译的功能入口。
 - [文本翻译迁移指南](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/how-to/migrate-to-2026-06-06)：新接口与经典接口的对应关系。

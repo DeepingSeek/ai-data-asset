@@ -4,7 +4,7 @@ slug: content-safety-overview
 category: 评测与运行治理 > 安全与护栏 > 内容安全
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 sources:
   - https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview
   - https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/overview
@@ -18,6 +18,8 @@ volatility: high
 ---
 
 # 内容安全概览
+
+![Content Safety 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/content-safety.svg)
 
 Azure AI Content Safety 检测文本与图像中的有害内容，并检测用户提示攻击、受保护材料和智能体的工具调用偏离。应用把输入交给它，它返回每个类别的严重度或是否命中，处理方式由应用决定。
 
@@ -75,6 +77,8 @@ Azure AI Content Safety 检测文本与图像中的有害内容，并检测用�
 - 第一次调用：[内容安全快速开始](https://docs.lunalight.top/article/content-safety-quickstart)
 
 ## 参考来源
+
+- [What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services)：页面中服务图标的来源。
 
 - [What is Azure AI Content Safety?](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview)：能力、管理工具、身份、语言、定价层与限制。
 - [Guardrails and controls overview in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview)：护栏的风险适用性、干预点、动作，以及智能体护栏的覆盖关系。

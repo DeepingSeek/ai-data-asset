@@ -4,7 +4,7 @@ slug: arch-security-baseline
 category: 评测与运行治理 > 安全与护栏 > 安全治理
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 sources:
   - https://learn.microsoft.com/en-us/azure/well-architected/security/
   - https://learn.microsoft.com/en-us/azure/well-architected/security/establish-baseline
@@ -75,7 +75,7 @@ volatility: high
 | 网络隔离 | 私有端点与出站控制 | [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) |
 | Microsoft Purview | 可选；提供审计与敏感数据分类。应用层 DLP 拦截需另配 Purview Policy Middleware | 见参考架构的 Microsoft Purview 说明 |
 | WAF 调优 | 对聊天正文字段做排除，不整体关闭规则 | 应用网关层控制 |
-| DDoS 防护 | 建议在 Application Gateway 公网 IP 上启用 | 网络层控制 |
+| ![DDoS Protection](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/networking/10072-icon-service-DDoS-Protection-Plans.svg) DDoS 防护 | 建议在 Application Gateway 公网 IP 上启用 | 网络层控制 |
 
 ![图：AI 工作负载的参考架构控制项，包括身份与访问、内容安全、会话归属校验、Azure Policy、网络隔离、Microsoft Purview、WAF 与 DDoS 防护](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-security-baseline-01.png)
 

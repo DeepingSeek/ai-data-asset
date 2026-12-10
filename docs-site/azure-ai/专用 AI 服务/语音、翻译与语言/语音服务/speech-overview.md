@@ -4,7 +4,7 @@ slug: speech-overview
 category: 专用 AI 服务 > 语音、翻译与语言 > 语音服务
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 content_role: decision
 volatility: high
 sources:
@@ -15,6 +15,8 @@ read_scope: 正文已读
 ---
 
 # 语音服务概览
+
+![Speech 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/speech.svg)
 
 要把语音转成文字，先看音频是边说边出字，还是已经录好的文件。边说边出字（字幕、实时记录）选实时转写。已录好的文件选快速转写；大量录音可以异步处理，选批量转写。
 
@@ -56,6 +58,8 @@ read_scope: 正文已读
 - 负责任 AI 相关的透明度说明与使用限制分布在多个子页面，入口见官方概览页。
 
 ## 参考来源
+
+- [What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services)：页面中服务图标的来源。
 
 - [What Is Azure Speech?](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview)：能力范围、转写形态、部署位置与负责任 AI 入口。
 - [快速转写](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create)：预录音频的同步处理方式与适用场景。

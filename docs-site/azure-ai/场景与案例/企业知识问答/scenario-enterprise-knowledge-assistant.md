@@ -4,7 +4,7 @@ slug: scenario-enterprise-knowledge-assistant
 category: 场景与案例 > 企业知识问答
 type: Post
 status: Published
-last_synced_at: 2026-12-08
+last_synced_at: 2026-12-10
 content_role: architecture-playbook
 volatility: high
 sources:
@@ -74,16 +74,16 @@ read_scope: 正文已读
 
 | 组件 | 职责 | 详情 |
 | --- | --- | --- |
-| Azure AI Search | 存放块、向量、元数据与权限字段，执行检索 | [索引字段设计](https://docs.lunalight.top/article/search-index-fields) |
+| ![Azure AI Search](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/search.svg) Azure AI Search | 存放块、向量、元数据与权限字段，执行检索 | [索引字段设计](https://docs.lunalight.top/article/search-index-fields) |
 | 文档权限 | 原生 ACL/RBAC 过滤，或应用管理的安全过滤 | [安全过滤](https://docs.lunalight.top/article/search-security-filter) |
-| 嵌入模型 | 把块与问题转换为向量 | [用嵌入模型生成向量](https://docs.lunalight.top/article/aoai-embeddings) |
+| ![Azure OpenAI](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/03438-icon-service-Azure-OpenAI.svg) 嵌入模型 | 把块与问题转换为向量 | [用嵌入模型生成向量](https://docs.lunalight.top/article/aoai-embeddings) |
 | 切块与向量化 | 按规则切块并生成向量，可由索引器完成，也可由外部管道完成 | [分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization) |
-| Foundry 模型部署 | 基于通过过滤的块生成回答 | [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types) |
-| Foundry Agent Service | 调用检索工具，执行内容安全，管理会话 | [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) |
-| 会话存储（Azure Cosmos DB） | 保存对话记录与工具调用明细，支持续接 | [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference) |
+| ![Foundry Models](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/038470614-icon-service-Foundry-Models.svg) Foundry 模型部署 | 基于通过过滤的块生成回答 | [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types) |
+| ![Foundry Agent Service](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/038470523-icon-service-Foundry-Agent-Service.svg) Foundry Agent Service | 调用检索工具，执行内容安全，管理会话 | [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) |
+| ![Azure Cosmos DB](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/databases/10121-icon-service-Azure-Cosmos-DB.svg) 会话存储（Azure Cosmos DB） | 保存对话记录与工具调用明细，支持续接 | [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference) |
 | 网络与身份 | 私有终结点，服务间使用托管标识 | [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) |
-| 内容安全 | 筛查提示词与回答中的有害内容 | [内容安全概览](https://docs.lunalight.top/article/content-safety-overview) |
-| 监控 | 记录调用追踪与告警 | [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview) |
+| ![Content Safety](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/content-safety.svg) 内容安全 | 筛查提示词与回答中的有害内容 | [内容安全概览](https://docs.lunalight.top/article/content-safety-overview) |
+| ![Azure Monitor](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/monitor/00001-icon-service-Monitor.svg) 监控 | 记录调用追踪与告警 | [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview) |
 
 基线参考架构把这些组件放在一条请求路径上：应用通过 Agent 调用 Azure AI Search 与语言模型，每次请求与工具调用的明细写入 Azure Cosmos DB，入口由应用网关与 Web 应用防火墙提供。
 

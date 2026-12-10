@@ -4,7 +4,7 @@ slug: choose-azure-ai-service
 category: 开始 > 选择适合的 Azure AI 能力
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 content_role: decision
 volatility: high
 sources:
@@ -36,27 +36,27 @@ Azure AI 的能力分为两类：可以直接调用的 AI 服务（Foundry Tools
 
 | 概念 | 含义 |
 | --- | --- |
-| Microsoft Foundry | 构建 agent、模型与应用的平台，提供门户、SDK、观测与治理 |
+| ![Microsoft Foundry](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/035746832-icon-service-AI-Foundry.svg) Microsoft Foundry | 构建 agent、模型与应用的平台，提供门户、SDK、观测与治理 |
 | Foundry Tools | 预构建的 AI 服务（语音、翻译、语言、视觉、文档等），通过 REST API 或客户端库调用；官方 URL 仍使用 ai-services 命名 |
 | 开箱即用的 API | 不需要训练或定制，直接发送数据即可获得结果 |
 | 可定制的服务 | 支持用自有数据训练或调整模型；并非所有服务都支持 |
-| Foundry IQ（Azure AI Search） | 全托管的检索服务，支持全文、向量与混合检索，是 RAG 中的检索环节 |
+| ![Azure AI Search](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/search.svg) Foundry IQ（Azure AI Search） | 全托管的检索服务，支持全文、向量与混合检索，是 RAG 中的检索环节 |
 
 ## 按需求选择
 
 | 需求 | 优先考虑 | 说明 |
 | --- | --- | --- |
-| 语音转文字、文字转语音、语音翻译、说话人识别 | Speech | 语音服务 |
-| 文本翻译，覆盖多种语言与方言 | Translator | AI 驱动的翻译服务，支持的语言以服务页面为准 |
-| 理解用户文本中的意图与含义，做文本分析 | Language | 自然语言理解与文本分析 |
-| 从图片与视频中分析内容 | Vision | 分析图片与视频中的内容。Image Analysis API 已公告退役，按场景选择替代能力，见[迁移指南](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/migration-options) |
-| 从文档抽取结构化数据 | Document Intelligence | 把文档转为可用于业务流程的数据 |
+| 语音转文字、文字转语音、语音翻译、说话人识别 | ![Speech](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/speech.svg) Speech | 语音服务 |
+| 文本翻译，覆盖多种语言与方言 | ![Translator](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/translator.svg) Translator | AI 驱动的翻译服务，支持的语言以服务页面为准 |
+| 理解用户文本中的意图与含义，做文本分析 | ![Language](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/language.svg) Language | 自然语言理解与文本分析 |
+| 从图片与视频中分析内容 | ![Vision](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/vision.svg) Vision | 分析图片与视频中的内容。Image Analysis API 已公告退役，按场景选择替代能力，见[迁移指南](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/migration-options) |
+| 从文档抽取结构化数据 | ![Document Intelligence](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/document-intelligence.svg) Document Intelligence | 把文档转为可用于业务流程的数据 |
 | 对多种媒体内容做综合理解 | Content Understanding | 分析多种媒体类型 |
-| 检测不当内容 | Content Safety | 检测不希望出现的内容 |
-| 按业务定制图像识别 | Custom Vision（已公告计划退役） | 现有客户应规划迁移，替代路径见[视觉概览](https://docs.lunalight.top/article/vision-overview) |
-| 帮助用户阅读与理解文本 | Immersive Reader | 阅读辅助 |
-| 从企业文档检索依据，支撑 RAG | Foundry IQ（Azure AI Search） | 索引与检索，见[检索与排序](https://docs.lunalight.top/article/search-retrieval-types) |
-| 大模型生成、多轮对话、智能体与工具调用 | Microsoft Foundry | 平台级选择，见[平台概览与能力地图](https://docs.lunalight.top/article/foundry-platform-overview) |
+| 检测不当内容 | ![Content Safety](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/content-safety.svg) Content Safety | 检测不希望出现的内容 |
+| 按业务定制图像识别 | ![Custom Vision](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/custom-vision.svg) Custom Vision（已公告计划退役） | 现有客户应规划迁移，替代路径见[视觉概览](https://docs.lunalight.top/article/vision-overview) |
+| 帮助用户阅读与理解文本 | ![Immersive Reader](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/immersive-reader.svg) Immersive Reader | 阅读辅助 |
+| 从企业文档检索依据，支撑 RAG | ![Azure AI Search](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/search.svg) Foundry IQ（Azure AI Search） | 索引与检索，见[检索与排序](https://docs.lunalight.top/article/search-retrieval-types) |
+| 大模型生成、多轮对话、智能体与工具调用 | ![Microsoft Foundry](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/035746832-icon-service-AI-Foundry.svg) Microsoft Foundry | 平台级选择，见[平台概览与能力地图](https://docs.lunalight.top/article/foundry-platform-overview) |
 
 ### 不适用的情况
 

@@ -4,7 +4,7 @@ slug: aoai-billing-cost
 category: Microsoft Foundry 与模型开发 > 模型选择与部署
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 content_role: reference-card
 volatility: critical
 sources:
@@ -31,6 +31,8 @@ Azure OpenAI 的费用取决于部署类型。按令牌计费时，按实际消�
 | Provisioned（PTU） | 预留模型处理容量 | 按已部署的 PTU 数量按小时计费，与是否有请求无关 |
 | Azure 预留（Reservation） | 对 PTU 计费的承诺折扣 | 按月或按年承诺的折扣单价计费，不保证容量 |
 | PTU | 与具体模型无关的处理容量单位 | 部署时占用对应数量的 PTU 配额 |
+
+![图：Azure OpenAI 四种计费模式，每种模式列出计费依据与关键规则](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-billing-cost-01.png)
 
 ## 按令牌与预留 PTU 的对比
 

@@ -4,7 +4,7 @@ slug: about
 category: ""
 type: Page
 status: Published
-last_synced_at: 2026-12-08
+last_synced_at: 2026-12-10
 volatility: medium
 sources:
   - https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry
@@ -13,7 +13,7 @@ sources:
 read_scope: 正文已读
 ---
 
-这个文档站用中文整理 Azure AI 的服务选型、Microsoft Foundry 开发、RAG、智能体、评测与治理，以及企业 AI 项目的交付方法。不确定从哪里读时，按角色选一条阅读路径，路径中的每一步都是已发布的页面。
+这个文档站用中文整理 Azure AI 的服务选型、Microsoft Foundry 开发、RAG、智能体、评测与治理，以及企业 AI 项目的交付方法，并包含 Microsoft 365 Copilot 与企业智能体的独立分支。不确定从哪里读时，按角色选一条阅读路径，路径中的每一步都是已发布的页面。
 
 ## 常见问题
 
@@ -78,9 +78,10 @@ read_scope: 正文已读
 ### 成本与容量路径
 
 1. [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)：了解计费方式。
-2. [不同预算下的部署方案](https://docs.lunalight.top/article/azure-ai-budget-deployment-strategy)：按预算比较方案。
-3. [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：估算项目成本。
-4. [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：确认容量上限。
+2. [四类场景的成本与落地对比](https://docs.lunalight.top/article/scenario-comparison)：比较四类场景的成本结构、降本杠杆与落地复杂度。
+3. [不同预算下的部署方案](https://docs.lunalight.top/article/azure-ai-budget-deployment-strategy)：按预算比较方案。
+4. [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：估算项目成本。
+5. [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：确认容量上限。
 
 ### FDE 项目路径
 
@@ -112,6 +113,18 @@ read_scope: 正文已读
 5. [企业 AI 成熟度等级 E1 至 E5](https://docs.lunalight.top/article/fde-enterprise-ai-maturity-levels)：判断组织所处的阶段。
 6. [AI 风险治理与生产准入](https://docs.lunalight.top/article/fde-ai-governance-production-gate)：判断场景能否进入生产。
 7. [AI 业务价值与投资回报计算](https://docs.lunalight.top/article/fde-ai-value-roi)：判断投入是否值得继续。
+
+### 售前与管理层路径
+
+面向售前顾问与客户管理层，用于首次交流时的讲解。
+
+1. [如何选择 Azure AI 服务](https://docs.lunalight.top/article/choose-azure-ai-service)：先判断需求属于哪类能力。
+2. [什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)：先排除不需要 AI 的需求。
+3. [平台概览与能力地图](https://docs.lunalight.top/article/foundry-platform-overview)：了解 Microsoft Foundry 的组成与能力范围。
+4. [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)：明确售前可以描述什么、不承诺什么。
+5. [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)：查看四类边界与平台、客户的责任划分。
+6. [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)：四个阶段的目标与退出条件。
+7. [Microsoft 365 Copilot 产品体系与能力地图](https://docs.lunalight.top/article/m365-product-map)：客户问到 Copilot 时，区分购买 Copilot、Copilot Studio 与 Foundry 三条路径。
 
 ## 目录结构
 
@@ -177,17 +190,10 @@ read_scope: 正文已读
 - [模型、区域与配额入口](https://docs.lunalight.top/article/azure-ai-models-region-quota-pricing-entries)（学习路径与样例代码）
 - [Azure AI 项目常用门户与工具](https://docs.lunalight.top/article/azure-ai-portals-and-tools)（学习路径与样例代码）
 
-## 写作约定
-
-- 正文以中文为主，产品名与 API 名称保留英文。
-- 每页末尾的“参考来源”只列公开链接，并说明各链接覆盖的内容。站内相关页面放在“相关页面”一节。
-- 数字、价格、配额与区域等具体取值不在站内列出，以官方页面当期内容为准。
-- 页面之间可以使用站内相对链接，指向同站的其他页面。
-- 图片可以引用官方页面中的架构图或界面截图，并注明来源页面。站内绘制的图只描述图的内容，不标注绘制方式。
-
 ## 版本与更新
 
-- 最近更新：2026-12-08，新增企业 AI 能力与成熟度诊断框架，企业 RAG 阅读路径增加 SimpleChat 开源实现案例。
+- 最近更新：2026-12-10，新增售前与管理层阅读路径，入口页改为面向客户的导览；企业 AI 参考架构增加平台与客户的责任划分。
+- 2026-12-08：新增企业 AI 能力与成熟度诊断框架，企业 RAG 阅读路径增加 SimpleChat 开源实现案例。
 - 官方产品名、SDK 版本与门户入口变化较快。发现与官方页面不一致时，以官方页面为准。
 
 ## 参考来源

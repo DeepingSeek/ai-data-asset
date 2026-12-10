@@ -4,7 +4,7 @@ slug: arch-enterprise-ai-reference
 category: 架构与选型 > 企业参考架构
 type: Post
 status: Published
-last_synced_at: 2026-12-01
+last_synced_at: 2026-12-10
 content_role: architecture-playbook
 volatility: high
 sources:
@@ -51,6 +51,19 @@ Foundry 门户网站可从公网访问，但项目功能依赖私有网络。生
 - **区域**：单区域内使用可用区，不是多区域方案。部署类型的数据处理范围见 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。
 
 ![图：两条外呼路径，内置网页搜索的出站路径需逐项验证](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/arch-enterprise-ai-reference-01.png)
+
+## 责任划分
+
+下表列出平台提供的能力，以及需要客户完成的工作。上线评审前逐项确认归属，没有明确归属的项目不能进入生产。
+
+| 领域 | 平台提供 | 客户需要完成 |
+| --- | --- | --- |
+| 网络 | 私有终结点、![Application Gateway](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/networking/10076-icon-service-Application-Gateways.svg) 应用网关与 WAF、![Azure Firewall](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/networking/10084-icon-service-Firewalls.svg) Azure Firewall 等组件 | 配置出口规则；逐个验证内置工具的出站路径；限制生产环境的门户项目访问 |
+| 身份 | 服务间的托管标识；Hosted agent 的 Entra 智能体身份 | 按资源与项目拆分身份；应用在每次请求中确认用户拥有该会话 |
+| 会话与数据 | 服务托管会话时，由服务保存会话 | 选择会话管理方式；为会话库开启连续备份并验证时间点还原；定义保留期限 |
+| 检索 | ![Azure AI Search](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/search.svg) Azure AI Search 托管索引与检索 | 按数据源重建索引；把权限字段写到每个块上；维护切块规则 |
+| 治理 | 内容过滤策略可绑定到模型部署 | 配置过滤策略；固定模型版本；保留回滚步骤 |
+| 运维 | ![Azure Monitor](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/monitor/00001-icon-service-Monitor.svg) 追踪与监控 | 设置告警并对应处置动作；定期清理过期智能体与会话 |
 
 ## 请求与状态流
 

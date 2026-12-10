@@ -4,7 +4,7 @@ slug: document-intelligence-overview
 category: 专用 AI 服务 > 文档与内容理解
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 sources:
   - https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview
   - https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/layout
@@ -18,6 +18,8 @@ volatility: medium
 ---
 
 # 文档智能概览
+
+![Document Intelligence 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/document-intelligence.svg)
 
 文档智能（Azure Document Intelligence，属于 Foundry Tools）是基于机器学习的 OCR 与文档处理服务，把文字、表格与关键字段转为程序可用的结构化数据。版式固定、且属于预置模型覆盖范围的单据，优先使用预置模型。版式变化大或需要自定义字段时，评估自定义模型；需要生成式输出，或要处理音频、视频时，改用[内容理解](https://docs.lunalight.top/article/content-understanding-overview)。
 
@@ -83,6 +85,8 @@ volatility: medium
 - Studio 与 API 之间的功能差异，以[官方概述](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview)为准。
 
 ## 参考来源
+
+- [What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services)：页面中服务图标的来源。
 
 - [What Is Azure Document Intelligence in Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview)：模型分类与功能说明。
 - [Document layout analysis](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/layout)：版面分析的文字、表格与结构输出。

@@ -4,7 +4,7 @@ slug: language-overview
 category: 专用 AI 服务 > 语音、翻译与语言 > 语言服务
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 content_role: decision
 volatility: high
 sources:
@@ -15,6 +15,8 @@ read_scope: 正文已读
 ---
 
 # 语言服务概览
+
+![Language 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/language.svg)
 
 要从文本中识别个人信息、判断语言或抽取实体，选择语言服务中对应的功能。音频转写与音频语言识别使用[语音服务](https://docs.lunalight.top/article/speech-overview)。
 
@@ -84,6 +86,8 @@ read_scope: 正文已读
 - 定价与配额以官方概览页链接的定价信息为准。
 
 ## 参考来源
+
+- [What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services)：页面中服务图标的来源。
 
 - [What is Azure Language in Foundry Tools](https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview)：核心能力、遗留能力、选型表与智能体工具。
 - [PII 检测概览](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview)：PII 检测的功能说明入口。

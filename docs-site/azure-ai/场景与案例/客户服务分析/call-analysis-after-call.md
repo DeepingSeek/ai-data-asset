@@ -4,7 +4,7 @@ slug: call-analysis-after-call
 category: 场景与案例 > 客户服务分析
 type: Post
 status: Published
-last_synced_at: 2026-12-08
+last_synced_at: 2026-12-10
 content_role: architecture-playbook
 volatility: high
 sources:
@@ -98,7 +98,7 @@ read_scope: 正文已读（架构页与对话 PII 页，2026-12-03 核对）；M
 | 语音批量转写（标准，S1） | 每音频小时 | 0.18 | 12,000 小时（6,000 通/天 × 30 天 × 4 分钟） | 2,160.00 |
 | 语言模型输入（GPT-5.4 mini，全球标准） | 每 100 万输入 tokens | 0.75 | 360 百万 tokens（每通 2,000 × 18 万通） | 270.00 |
 | 语言模型输出（GPT-5.4 mini，全球标准） | 每 100 万输出 tokens | 4.50 | 72 百万 tokens（每通 400 × 18 万通） | 324.00 |
-| Blob 存储（热层，LRS，首 50 TB 档） | 每 GB 每月 | 0.0208 | 725 GB（录音 720 GB 滚动保留 30 天，文本与结果 5 GB） | 15.08 |
+| ![Azure Storage](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/storage/10086-icon-service-Storage-Accounts.svg) Blob 存储（热层，LRS，首 50 TB 档） | 每 GB 每月 | 0.0208 | 725 GB（录音 720 GB 滚动保留 30 天，文本与结果 5 GB） | 15.08 |
 | Power BI Pro（按年付费） | 每用户每月 | 14.00 | 20 人 | 280.00 |
 | 合计（5 项） | | | | 3,049 |
 

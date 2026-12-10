@@ -4,7 +4,7 @@ slug: foundry-platform-overview
 category: Microsoft Foundry 与模型开发 > 平台概览
 type: Post
 status: Published
-last_synced_at: 2026-11-28
+last_synced_at: 2026-12-10
 content_role: reference-card
 volatility: high
 sources:
@@ -16,6 +16,30 @@ read_scope: 正文已读
 想做模型调用、智能体或检索增强生成（RAG），先从哪里入手？本页列出 Microsoft Foundry 的主要能力和入口，并说明 Azure OpenAI 在其中的位置。
 
 Foundry 把智能体、模型和工具放在同一个资源提供程序命名空间下，统一用 RBAC、网络和策略管理。新项目可以先从一次模型调用或一个提示词智能体开始，之后再按需加入工具和自定义代码。
+
+## 能力一览
+
+![图：Azure AI Foundry 产品概览，左侧为开发入口，右侧为模型目录、服务与可观测性（来源：微软官方配图，图中沿用旧称 Azure AI Foundry）](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-platform-overview-02.png)
+
+| 能力 | 包含什么 |
+| --- | --- |
+| 智能体 | 提示词智能体、语音智能体，以及运行自有代码的托管智能体 |
+| 模型 | 模型目录中的模型，以及部署方式和数据处理范围 |
+| 模型调用与 API | Responses API、函数调用、结构化输出 |
+| 工具与知识 | 内置工具和 MCP。Toolbox 是官方推荐的统一添加工具方式 |
+| 开发与资源 | 门户、SDK、VS Code 扩展，以及用 IaC 创建资源 |
+| 身份与网络 | Microsoft Entra 身份、RBAC、网络隔离、Azure Policy |
+| 观测、评测与安全 | 追踪、评测、监控仪表板（部分为预览）、内容过滤。这部分位于“评测与运行治理”一级 |
+
+相关页面：
+
+- **智能体**：[Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)、[提示词智能体教程](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)、[托管智能体部署](https://docs.lunalight.top/article/foundry-hosted-agent-azd)、[语音智能体](https://docs.lunalight.top/article/foundry-voice-agent)
+- **模型**：[选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)、[部署类型与数据处理范围](https://docs.lunalight.top/article/foundry-deployment-types)
+- **模型调用与 API**：[Responses API](https://docs.lunalight.top/article/aoai-responses-api)、[函数调用](https://docs.lunalight.top/article/aoai-function-calling)、[结构化输出](https://docs.lunalight.top/article/aoai-structured-outputs)
+- **工具与知识**：[Toolbox](https://docs.lunalight.top/article/foundry-toolbox)、[为智能体添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)
+- **开发与资源**：[SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects)、[VS Code 扩展](https://docs.lunalight.top/article/foundry-vscode-extension)、[用 IaC 创建资源](https://docs.lunalight.top/article/foundry-create-resource-iac)
+- **身份与网络**：[身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)、[网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)
+- **观测、评测与安全**：[可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)、[运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)、[内容安全概览](https://docs.lunalight.top/article/content-safety-overview)
 
 ## 从任务出发
 
@@ -67,28 +91,6 @@ Foundry 把智能体、模型和工具放在同一个资源提供程序命名空
 本章只讲 Foundry 的产品实现，即平台上怎样创建、配置和调用。通用方法与上面的章节互相链接，不在本章重复。
 
 ![图：Foundry 智能体的三层组成，应用入口、智能体运行与数据与工具](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-agent-platform-v1-columns.png)
-
-## 能力一览
-
-| 能力 | 包含什么 |
-| --- | --- |
-| 智能体 | 提示词智能体、语音智能体，以及运行自有代码的托管智能体 |
-| 模型 | 模型目录中的模型，以及部署方式和数据处理范围 |
-| 模型调用与 API | Responses API、函数调用、结构化输出 |
-| 工具与知识 | 内置工具和 MCP。Toolbox 是官方推荐的统一添加工具方式 |
-| 开发与资源 | 门户、SDK、VS Code 扩展，以及用 IaC 创建资源 |
-| 身份与网络 | Microsoft Entra 身份、RBAC、网络隔离、Azure Policy |
-| 观测、评测与安全 | 追踪、评测、监控仪表板（部分为预览）、内容过滤。这部分位于“评测与运行治理”一级 |
-
-相关页面：
-
-- **智能体**：[Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)、[提示词智能体教程](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)、[托管智能体部署](https://docs.lunalight.top/article/foundry-hosted-agent-azd)、[语音智能体](https://docs.lunalight.top/article/foundry-voice-agent)
-- **模型**：[选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)、[部署类型与数据处理范围](https://docs.lunalight.top/article/foundry-deployment-types)
-- **模型调用与 API**：[Responses API](https://docs.lunalight.top/article/aoai-responses-api)、[函数调用](https://docs.lunalight.top/article/aoai-function-calling)、[结构化输出](https://docs.lunalight.top/article/aoai-structured-outputs)
-- **工具与知识**：[Toolbox](https://docs.lunalight.top/article/foundry-toolbox)、[为智能体添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)
-- **开发与资源**：[SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects)、[VS Code 扩展](https://docs.lunalight.top/article/foundry-vscode-extension)、[用 IaC 创建资源](https://docs.lunalight.top/article/foundry-create-resource-iac)
-- **身份与网络**：[身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)、[网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)
-- **观测、评测与安全**：[可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)、[运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)、[内容安全概览](https://docs.lunalight.top/article/content-safety-overview)
 
 ## Azure OpenAI 在这里的位置
 

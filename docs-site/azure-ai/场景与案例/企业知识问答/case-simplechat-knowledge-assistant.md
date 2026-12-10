@@ -4,7 +4,7 @@ slug: case-simplechat-knowledge-assistant
 category: 场景与案例 > 企业知识问答
 type: Post
 status: Published
-last_synced_at: 2026-12-08
+last_synced_at: 2026-12-10
 content_role: casebook
 volatility: high
 sources:
@@ -53,9 +53,9 @@ SimpleChat 把知识组织在个人、群组和公开三类工作区中。用户
 | Flask 应用（App Service） | 提供对话、文档管理与管理界面，协调其他服务 |
 | Microsoft Entra ID | 负责用户登录 |
 | Azure Cosmos DB | 保存会话、文档记录、用户、群组与设置 |
-| Azure AI Search | 保存切块、向量与检索元数据，支持工作区检索 |
+| ![Azure AI Search](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/search.svg) Azure AI Search | 保存切块、向量与检索元数据，支持工作区检索 |
 | 模型连接 | 按任务提供回答生成与文本嵌入 |
-| Azure Storage | 按配置保存引用用的源文件、派生文件与输出文件 |
+| ![Azure Storage](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/storage/10086-icon-service-Storage-Accounts.svg) Azure Storage | 按配置保存引用用的源文件、派生文件与输出文件 |
 
 ### 数据路径
 

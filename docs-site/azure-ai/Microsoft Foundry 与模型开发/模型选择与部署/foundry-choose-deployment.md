@@ -36,7 +36,7 @@ read_scope: 正文已读
 5. 从 Global Standard 开始。只有数据驻留、预留吞吐或批处理有明确需要时，才切换类型。
 6. 在部署对话框中确认部署类型、区域，以及显示的计费提示。
 
-![部署方式选择路径：先判断是否需要部署，再按模型类型选择无服务器 API 或托管计算，并按 Global、Data Zone、单区域的顺序收窄（来源：Deployment overview for Microsoft Foundry Models）](https://learn.microsoft.com/en-us/azure/foundry/concepts/media/deployments-overview/deployment-options-hierarchy.png)
+![图：部署方式选择路径，先确定部署形态；无服务器 API 再按数据驻留要求由宽到窄选择 Global、Data Zone 或单区域的部署类型，需要预留吞吐时对应 Provisioned 类型](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/foundry-choose-deployment-02.png)
 
 ## 选型表
 

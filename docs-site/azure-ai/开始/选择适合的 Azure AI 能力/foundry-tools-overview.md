@@ -4,7 +4,7 @@ slug: foundry-tools-overview
 category: 开始 > 选择适合的 Azure AI 能力
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 content_role: reference-card
 volatility: high
 sources:
@@ -30,16 +30,16 @@ Foundry Tools 是微软云上的一组预构建 AI 服务。开发者通过 REST
 
 | 服务 | 能力概述 | 站内页面 |
 | --- | --- | --- |
-| Speech | 语音转文本、文本转语音、语音翻译、说话人识别 | [语音服务概览](https://docs.lunalight.top/article/speech-overview) |
-| Translator | 神经机器翻译，覆盖多种语言与方言 | [翻译服务概览](https://docs.lunalight.top/article/translator-overview) |
-| Language | 自然语言理解与文本分析 | [语言服务概览](https://docs.lunalight.top/article/language-overview) |
-| Vision | 分析图片与视频中的内容 | [视觉概览](https://docs.lunalight.top/article/vision-overview) |
-| Custom Vision | 已公告计划退役；官方鼓励现有客户规划迁移 | [视觉概览](https://docs.lunalight.top/article/vision-overview) |
-| Immersive Reader | 帮助用户阅读与理解文本 | [视觉概览](https://docs.lunalight.top/article/vision-overview) |
-| Document Intelligence | 把文档转为结构化、可用于业务流程的数据 | [文档智能概览](https://docs.lunalight.top/article/document-intelligence-overview) |
+| ![Speech 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/speech.svg) Speech | 语音转文本、文本转语音、语音翻译、说话人识别 | [语音服务概览](https://docs.lunalight.top/article/speech-overview) |
+| ![Translator 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/translator.svg) Translator | 神经机器翻译，覆盖多种语言与方言 | [翻译服务概览](https://docs.lunalight.top/article/translator-overview) |
+| ![Language 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/language.svg) Language | 自然语言理解与文本分析 | [语言服务概览](https://docs.lunalight.top/article/language-overview) |
+| ![Vision 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/vision.svg) Vision | 分析图片与视频中的内容 | [视觉概览](https://docs.lunalight.top/article/vision-overview) |
+| ![Custom Vision 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/custom-vision.svg) Custom Vision | 已公告计划退役；官方鼓励现有客户规划迁移 | [视觉概览](https://docs.lunalight.top/article/vision-overview) |
+| ![Immersive Reader 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/immersive-reader.svg) Immersive Reader | 帮助用户阅读与理解文本 | [视觉概览](https://docs.lunalight.top/article/vision-overview) |
+| ![Document Intelligence 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/document-intelligence.svg) Document Intelligence | 把文档转为结构化、可用于业务流程的数据 | [文档智能概览](https://docs.lunalight.top/article/document-intelligence-overview) |
 | Content Understanding | 分析多种媒体内容类型 | [内容理解概览](https://docs.lunalight.top/article/content-understanding-overview) |
-| Content Safety | 检测不希望出现的内容 | [内容安全概览](https://docs.lunalight.top/article/content-safety-overview) |
-| Foundry IQ（Azure AI Search） | 连接企业数据的全托管检索服务，支持全文、向量、混合检索，用于 RAG | [检索与排序](https://docs.lunalight.top/article/search-retrieval-types) |
+| ![Content Safety 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/content-safety.svg) Content Safety | 检测不希望出现的内容 | [内容安全概览](https://docs.lunalight.top/article/content-safety-overview) |
+| ![Azure AI Search 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/search.svg) Foundry IQ（Azure AI Search） | 连接企业数据的全托管检索服务，支持全文、向量、混合检索，用于 RAG | [检索与排序](https://docs.lunalight.top/article/search-retrieval-types) |
 
 Custom Vision 已公告计划退役，官方鼓励现有客户规划迁移。经典图像分类与物体检测可评估 Azure Machine Learning AutoML；生成式视觉可评估 Foundry 模型或 Content Understanding。迁移方向见 [Custom Vision 概述](https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/overview)。
 

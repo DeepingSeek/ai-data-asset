@@ -4,7 +4,7 @@ slug: arch-china-global-regions
 category: 架构与选型 > Landing Zone 与区域
 type: Post
 status: Published
-last_synced_at: 2026-12-01
+last_synced_at: 2026-12-10
 content_role: decision
 volatility: high
 sources:
@@ -64,7 +64,7 @@ Azure 中国区（Microsoft Azure operated by 21Vianet）与全球 Azure 物理�
 | 门户 | portal.azure.com | portal.azure.cn |
 | 资源管理 | management.azure.com | management.chinacloudapi.cn |
 | 身份登录 | login.microsoftonline.com | login.chinacloudapi.cn |
-| Key Vault | *.vault.azure.net | *.vault.azure.cn |
+| ![Key Vault](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/security/10245-icon-service-Key-Vaults.svg) Key Vault | *.vault.azure.net | *.vault.azure.cn |
 | Container Apps 默认域名 | *.azurecontainerapps.io | 外部环境无默认域名，需配置自定义域名 |
 
 以上端点取自[中国区服务可用性页](https://learn.microsoft.com/en-us/azure/china/concepts-service-availability)。完整端点列表以该页为准。
@@ -75,8 +75,8 @@ Azure 中国区（Microsoft Azure operated by 21Vianet）与全球 Azure 物理�
 
 | 产品 | 处理方式 |
 | --- | --- |
-| Azure Machine Learning | 功能差异见[云域功能对齐页](https://learn.microsoft.com/en-us/azure/machine-learning/reference-machine-learning-cloud-parity#azure-operated-by-21vianet) |
-| Azure AI Speech、Translator | 功能与端点差异见 [sovereign clouds 页面](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/sovereign-clouds#microsoft-azure-operated-by-21vianet) 与 [Translator 页面](https://learn.microsoft.com/en-us/azure/ai-services/translator/sovereign-clouds?tabs=china) |
+| ![Azure Machine Learning](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/038470510-icon-service-Azure-Machine-Learning.svg) Azure Machine Learning | 功能差异见[云域功能对齐页](https://learn.microsoft.com/en-us/azure/machine-learning/reference-machine-learning-cloud-parity#azure-operated-by-21vianet) |
+| ![Speech](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/speech.svg) ![Translator](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/translator.svg) Azure AI Speech、Translator | 功能与端点差异见 [sovereign clouds 页面](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/sovereign-clouds#microsoft-azure-operated-by-21vianet) 与 [Translator 页面](https://learn.microsoft.com/en-us/azure/ai-services/translator/sovereign-clouds?tabs=china) |
 | Azure Managed Grafana | 功能可用性见 [sovereign clouds 说明](https://learn.microsoft.com/en-us/azure/managed-grafana/known-limitations#feature-availability-in-sovereign-clouds) |
 | Arc 启用的 Kubernetes 上的 Azure Machine Learning、Defender for Cloud | 官方页面列为中国区不受支持 |
 | Azure Container Apps 的 Azure Monitor 集成 | 官方页面列为中国区不受支持 |

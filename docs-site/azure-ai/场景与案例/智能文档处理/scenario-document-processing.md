@@ -4,7 +4,7 @@ slug: scenario-document-processing
 category: 场景与案例 > 智能文档处理
 type: Post
 status: Published
-last_synced_at: 2026-12-04
+last_synced_at: 2026-12-10
 content_role: architecture-playbook
 volatility: high
 sources:
@@ -113,8 +113,8 @@ read_scope: 正文已读（架构参考页、内容理解计费说明与概述�
 | 模型输入（GPT-5.4 mini，全球标准部署） | 每 100 万输入 token | 0.75 | 12 亿 token（每页 5,000） | 900.00 |
 | 模型输出（GPT-5.4 mini，全球标准部署） | 每 100 万输出 token | 4.50 | 7,200 万 token（每页 300） | 324.00 |
 | 队列操作（Queue Storage，LRS） | 每 10,000 次操作 | 0.004 | 150,000 次（每份 5 次，30,000 份） | 0.06 |
-| 存储（Blob Storage，热层，LRS） | 每 GB 每月 | 0.0208 | 100 GB（原始文件与中间产物） | 2.08 |
-| 结果库（Cosmos DB，无服务器 RU） | 每 100 万 RU | 0.25 | 1,000 万 RU | 2.50 |
+| ![Azure Storage](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/storage/10086-icon-service-Storage-Accounts.svg) 存储（Blob Storage，热层，LRS） | 每 GB 每月 | 0.0208 | 100 GB（原始文件与中间产物） | 2.08 |
+| ![Azure Cosmos DB](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/databases/10121-icon-service-Azure-Cosmos-DB.svg) 结果库（Cosmos DB，无服务器 RU） | 每 100 万 RU | 0.25 | 1,000 万 RU | 2.50 |
 | **合计** | | | | **1,710** |
 
 未计入：Cosmos DB 无服务器存储（单价未取得）与 Container Apps（实例数未确定），以官方定价页为准；上下文化默认不启用；文档智能预置抽取是可选路径，单价 1.50 美元/千页，仅作对照，不计入合计；人工复核按工时计，不计 Azure 费用。
