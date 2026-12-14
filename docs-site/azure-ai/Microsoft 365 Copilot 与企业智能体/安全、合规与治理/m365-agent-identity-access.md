@@ -4,11 +4,13 @@ slug: m365-agent-identity-access
 category: Microsoft 365 Copilot 与企业智能体 > 安全、合规与治理
 type: Post
 status: Published
-last_synced_at: 2026-12-04
+last_synced_at: 2026-12-10
 content_role: architecture-playbook
 read_scope: 正文已读
 volatility: medium
 sources:
+  - https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/autopilot-overview
+  - https://learn.microsoft.com/en-us/copilot/plan/copilot-overview
   - https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities
   - https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id
   - https://learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id
@@ -55,6 +57,28 @@ Entra ID 中有三类身份需要区分，它们的认证方式与生命周期�
 | 风险检测 | 识别异常活动，结果进入风险代理报告 | 管理员可据此处置风险代理 |
 
 代理享有与用户、工作负载相同的自适应访问策略、实时风险检测、生命周期管理和网络层控制，所有认证与活动均记录日志。
+
+## Autopilot 与代理用户账户
+
+Autopilot 是带代理用户账户的代理。它除了代理身份外，还在 Microsoft 365 中拥有一个用户形态的账户，包括邮箱、日历、OneDrive、Teams 身份和组织架构中的位置，并以自己的身份执行 Microsoft 365 操作。
+
+普通代理的 Microsoft 365 操作只能代表已登录用户执行。两类场景下这种方式行不通：事件触发的代理没有可代表的用户；群聊中的代理无法确定该代表谁，操作会记在未发起请求的人名下。代理用户账户解决的就是这两个问题。
+
+| 代理类型 | 代理身份 | 代理用户账户 | 能否以自身身份执行 Microsoft 365 操作 |
+| --- | --- | --- | --- |
+| 辅助型 | 有，代表登录用户 | 无 | 否，只能在该用户权限内 |
+| 后台服务型 | 有 | 无 | 否 |
+| Autopilot | 有 | 有 | 是 |
+
+判断一个代理是否为 Autopilot，看它是否有代理用户账户。记忆、主动性等能力会随版本变化，不作为判断依据。
+
+Autopilot 不直接创建。团队从 Foundry 托管代理（hosted agent）发布的蓝图实例化出各自的 Autopilot，每个实例有独立的代理身份和代理用户账户。蓝图定义代理能做什么，不预先授予某个团队的业务资源访问权限。各实例的访问范围由其负责人分别指派。
+
+蓝图上配置的策略由各实例继承，蓝图停用后实例随之停止。代理身份与代理用户账户是两个不同的策略对象，面向代理身份的策略不覆盖代理用户账户，反之亦然，见[条件访问的适用范围](#条件访问的适用范围)。
+
+每个 Autopilot 都有负责它的 manager，并受组织现有的安全、隐私和治理控制约束。上文关于 sponsor 与 owner 的核对要求针对代理身份和蓝图。代理用户账户上的 manager 字段及其核对方式，以官方页面为准。
+
+本页不展开创建与实例化的操作步骤，相关细节以官方页面为准：[What is an autopilot in Microsoft Foundry?](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/autopilot-overview)，代理用户账户的说明见 [Agent users](https://learn.microsoft.com/en-us/entra/agent-id/agent-users)。
 
 ## 关键决策
 
@@ -121,7 +145,8 @@ Microsoft Entra ID Protection（身份风险检测服务）对代理的检测主
 - 检测范围：多数代理风险检测只适用于自主代理的活动，OBO 流程中的风险活动归因于用户。代理风险检测当前为离线检测，新建或长期不活动的代理在学习模式下，行为类告警会被抑制。
 - 具体能力与状态以官方页面为准，包括风险检测范围与条件访问的适用范围：[ID Protection for Agents](https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents)、[Conditional Access for Agents in Microsoft Entra](https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id)。
 - 面向代理的条件访问等安全功能需要额外许可，具体许可组合、生效时间以及代理不能获得的权限清单，以官方页面为准：[What is Microsoft Entra Agent ID?](https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id)、[Authorization in Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id)。
-- 依据为 Entra 侧文档。不涉及 Copilot 声明式代理与插件的管理员同意流程，也不涉及中国区的代理身份与策略能力。
+- 依据为 Entra 侧文档与 Foundry 的 Autopilot 概述。不涉及 Copilot 声明式代理与插件的管理员同意流程，也不涉及中国区的代理身份与策略能力。
+- Microsoft 365 Copilot 中的 Autopilot 与 Foundry 页面使用同一名称。两者的对应关系、可用范围、计费与状态以官方页面为准：[Copilot 概述](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview)、[What is an autopilot in Microsoft Foundry?](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/autopilot-overview)。
 
 ## 相关页面
 
@@ -140,3 +165,5 @@ Microsoft Entra ID Protection（身份风险检测服务）对代理的检测主
 - [Conditional Access for Agents in Microsoft Entra](https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id)：讲条件访问的评估时机、三种访问模式和不适用的情形
 - [Best practices for Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/best-practices-agent-id)：讲凭据存放与轮换、最小权限，以及 sponsor 与 owner 的核对
 - [ID Protection for Agents - Microsoft Entra ID Protection](https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents)：讲代理的风险检测项、管理员处置方式，以及离线检测的说明
+- [What is an autopilot in Microsoft Foundry?](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/autopilot-overview)：讲 Autopilot 的代理用户账户、与其他代理的身份差异，以及蓝图与实例的关系
+- [What is Microsoft Copilot?](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview)：列出 Microsoft 365 Copilot 中同名的 Autopilot 能力，用于区分两处的概念

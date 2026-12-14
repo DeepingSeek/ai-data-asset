@@ -171,7 +171,7 @@ read_scope: 正文已读
 ## 参考实现
 
 - 门户验证：[用导入数据向导创建向量检索索引](https://docs.lunalight.top/article/search-import-wizard-index)，可以先在门户中验证切块、索引与检索。
-- 智能体接入：先[创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)，再按[为 agent 添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)接入检索。
+- 智能体接入：先[创建 prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)，再按[为 agent 添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)接入检索。
 - 代码样例：[azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo) 是 RAG 聊天应用样例，可以对照本页的组件边界。
 - 接入与问答加速器：[chat-with-your-data-solution-accelerator](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator) 是基于 RAG 模式的加速器，包含文档上传与网页索引的接入流程、带引用的问答，以及管理端。可以对照本页的数据流与运维边界。仓库自述为起点，而非开箱即用的生产系统，上线前仍需补充权限与评测。
 

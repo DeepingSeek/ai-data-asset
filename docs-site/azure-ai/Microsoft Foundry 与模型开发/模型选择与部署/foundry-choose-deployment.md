@@ -88,7 +88,8 @@ read_scope: 正文已读
 
 - [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)：各部署类型的数据处理范围、计费方式与区域检查要点。
 - [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：配额池范围、等级与 429 处理。
-- [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)：按令牌计费与预留 PTU 计费的差异。
+- [计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)：按令牌计费与预留 PTU 计费的差异。
+- [模型路由（Model Router）](https://docs.lunalight.top/article/foundry-model-router)：不固定单一模型、由路由按请求选择模型时的方式与限制。
 
 ## 参考来源
 

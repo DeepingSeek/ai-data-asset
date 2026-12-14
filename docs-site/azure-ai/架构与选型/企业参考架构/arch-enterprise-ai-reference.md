@@ -96,7 +96,7 @@ Foundry 门户网站可从公网访问，但项目功能依赖私有网络。生
 
 ## 参考实现
 
-- 创建智能体的步骤见 [创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)。
+- 创建智能体的步骤见 [创建 prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)。
 - 安全控制的落地顺序见 [安全基线](https://docs.lunalight.top/article/arch-security-baseline)。
 - 可对照的样例仓库见 [开源项目索引](https://docs.lunalight.top/article/samples-open-source-index)。
 

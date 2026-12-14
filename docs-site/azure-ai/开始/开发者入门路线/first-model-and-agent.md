@@ -44,7 +44,7 @@ read_scope: 正文已读
 
 ### 延伸：第一个提示词智能体
 
-- 操作：按[创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)创建智能体并完成多轮对话。
+- 操作：按[创建 prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)创建智能体并完成多轮对话。
 - 预期结果：智能体创建成功，第二轮提问能够接续第一轮的上下文。
 
 ## 常见问题
@@ -58,7 +58,7 @@ read_scope: 正文已读
 
 ## 清理
 
-- 不再需要的模型部署可在门户中删除。删除部署和资源对计费的影响见[计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)。
+- 不再需要的模型部署可在门户中删除。删除部署和资源对计费的影响见[计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)。
 - 删除资源组会删除其中的资源、项目与数据。只在确认不再需要时执行。
 - Responses API 支持按 ID 删除存储的响应。默认保留期限见[官方说明](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses)与[第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)。
 

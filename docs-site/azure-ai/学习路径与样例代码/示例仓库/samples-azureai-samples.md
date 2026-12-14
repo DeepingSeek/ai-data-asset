@@ -145,7 +145,7 @@ README 按服务分组列出这些仓库。分组沿用 README 的标题，同�
 - [PhiCookBook 导览](https://docs.lunalight.top/article/samples-phi-cookbook)：Phi 模型在 Foundry 与 Azure 上的样例章节。
 - [Azure AI 官方与社区入口](https://docs.lunalight.top/article/azure-ai-official-search-entries)：官方文档、社区与示例的入口。
 - [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)：对照 RAG 类样例的组件与数据流。
-- [Foundry 智能体教程](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)：对照智能体类样例的基础步骤。
+- [Quickstart: Create a prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)：对照智能体类样例的基础步骤。
 
 ## 参考来源
 

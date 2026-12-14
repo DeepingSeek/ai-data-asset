@@ -43,8 +43,8 @@ foundry-samples 是 Microsoft Foundry 官方文档示例代码的顶层仓库，
 
 | 样例方向 | 对照的站内页面 |
 | --- | --- |
-| 提示词智能体 | [创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial) |
-| 托管智能体部署 | [部署 hosted agent（azd）](https://docs.lunalight.top/article/foundry-hosted-agent-azd) |
+| 提示词智能体 | [Quickstart: Create a prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent) |
+| 托管智能体部署 | [Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent) |
 | Bicep 与基础设施 | [用 IaC 创建 Foundry 资源](https://docs.lunalight.top/article/foundry-create-resource-iac) |
 | SDK 与项目 | [SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects) |
 

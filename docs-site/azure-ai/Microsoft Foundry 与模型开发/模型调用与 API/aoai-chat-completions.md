@@ -113,7 +113,7 @@ for question in ["Who founded Microsoft?", "When was the company founded?"]:
 
 ## 清理
 
-脚本不创建资源，运行后无需清理。部署和资源的计费方式见 [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)。
+脚本不创建资源，运行后无需清理。部署和资源的计费方式见 [计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)。
 
 ## 限制
 

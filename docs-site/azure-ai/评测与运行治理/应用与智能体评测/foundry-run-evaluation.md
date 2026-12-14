@@ -37,7 +37,7 @@ read_scope: 正文已读
 | 角色 | 项目上的 Foundry User 角色；其他评测工作流所需的权限见 [评测工作流权限](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluation-permissions) |
 | 判分模型权限 | 若评测会调用模型部署，当前身份还需在 Foundry account 级有 Foundry User 角色；项目级角色不授权模型推理，详见上方权限链接 |
 | Traces 权限 | 评测 Traces 时，项目托管身份需在连接的 Application Insights 资源上有 Reader；若表受保护，还需 Privileged Monitoring Data Reader。权限范围见上方链接 |
-| 评测对象 | 与目标对应：项目中的 agent、已部署或可即时访问的模型、CSV 或 JSONL 数据集。托管 agent 的部署见 [托管 agent 部署](https://docs.lunalight.top/article/foundry-hosted-agent-azd) |
+| 评测对象 | 与目标对应：项目中的 agent、已部署或可即时访问的模型、CSV 或 JSONL 数据集。托管 agent 的部署见 [Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent) |
 | Azure OpenAI 连接 | 已部署的 GPT 模型，用于 AI 辅助质量评测 |
 
 ## 选择评测方式

@@ -83,7 +83,7 @@ read_scope: 正文已读（README 的概述、循环图、三阶段结构、基�
 | 观测 | [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)、[追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring) |
 | 评测 | [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)、[评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)、[上线门禁与回归](https://docs.lunalight.top/article/eval-release-gates) |
 | 红队测试 | [红队测试](https://docs.lunalight.top/article/eval-red-teaming) |
-| 托管智能体部署 | [部署 hosted agent（azd）](https://docs.lunalight.top/article/foundry-hosted-agent-azd) |
+| 托管智能体部署 | [Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent) |
 
 ## 限制
 

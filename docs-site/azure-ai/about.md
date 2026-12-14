@@ -60,7 +60,7 @@ read_scope: 正文已读
 
 1. [单 Agent 与多 Agent 选型](https://docs.lunalight.top/article/agents-single-vs-multi)：判断是否需要多个智能体。
 2. [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)：比较不同 Agent 类型的能力。
-3. [创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)：完成第一个提示词智能体。
+3. [Quickstart: Create a prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)：官方快速入门，完成第一个提示词智能体。
 4. [智能体的组成与执行循环](https://docs.lunalight.top/article/agents-anatomy-loop)：理解智能体的运行机制。
 5. [MCP 概念](https://docs.lunalight.top/article/mcp-concepts)：了解工具与上下文的接入协议。
 6. [Agent 评测方法](https://docs.lunalight.top/article/eval-agent-methods)：为智能体设计评测。
@@ -77,7 +77,7 @@ read_scope: 正文已读
 
 ### 成本与容量路径
 
-1. [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)：了解计费方式。
+1. [计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)：了解计费方式。
 2. [四类场景的成本与落地对比](https://docs.lunalight.top/article/scenario-comparison)：比较四类场景的成本结构、降本杠杆与落地复杂度。
 3. [不同预算下的部署方案](https://docs.lunalight.top/article/azure-ai-budget-deployment-strategy)：按预算比较方案。
 4. [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：估算项目成本。
@@ -121,10 +121,11 @@ read_scope: 正文已读
 1. [如何选择 Azure AI 服务](https://docs.lunalight.top/article/choose-azure-ai-service)：先判断需求属于哪类能力。
 2. [什么时候不应该使用生成式 AI、RAG 或 Agent](https://docs.lunalight.top/article/fde-when-not-ai)：先排除不需要 AI 的需求。
 3. [平台概览与能力地图](https://docs.lunalight.top/article/foundry-platform-overview)：了解 Microsoft Foundry 的组成与能力范围。
-4. [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)：明确售前可以描述什么、不承诺什么。
-5. [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)：查看四类边界与平台、客户的责任划分。
-6. [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)：四个阶段的目标与退出条件。
-7. [Microsoft 365 Copilot 产品体系与能力地图](https://docs.lunalight.top/article/m365-product-map)：客户问到 Copilot 时，区分购买 Copilot、Copilot Studio 与 Foundry 三条路径。
+4. [概览与可用服务](https://docs.lunalight.top/article/foundry-tools-overview)：按类别查看预构建 AI 服务的服务地图，并找到对应的站内概览。
+5. [FDE 与相邻角色的职责边界](https://docs.lunalight.top/article/fde-roles-boundary)：明确售前可以描述什么、不承诺什么。
+6. [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference)：查看四类边界与平台、客户的责任划分。
+7. [Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)：四个阶段的目标与退出条件。
+8. [Microsoft 365 Copilot 产品体系与能力地图](https://docs.lunalight.top/article/m365-product-map)：客户问到 Copilot 时，区分购买 Copilot、Copilot Studio 与 Foundry 三条路径。
 
 ## 目录结构
 

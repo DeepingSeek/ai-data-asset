@@ -1,100 +1,154 @@
 ---
-title: 配额与速率限制
+title: 配额与区域可用性
 slug: aoai-quotas-rate-limits
 category: Microsoft Foundry 与模型开发 > 模型选择与部署
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-10
 content_role: reference-card
 volatility: high
 sources:
-  - https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits
-  - https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types
+  - https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability
+  - https://learn.microsoft.com/en-us/azure/foundry/how-to/quota
   - https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/quota
-  - https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/monitor-openai
-  - https://learn.microsoft.com/en-us/azure/foundry-classic/openai/monitor-openai-reference
+  - https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/automate-quota-deployments
+  - https://learn.microsoft.com/en-us/azure/foundry/foundry-models/quotas-limits
+  - https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits
+  - https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits-gov
+  - https://learn.microsoft.com/en-us/azure/foundry/reference/region-support
+  - https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/provisioned-throughput-sizing
+  - https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry
+  - https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview
+  - https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/provisioned-get-started
+  - https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput-billing
+  - https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput
+  - https://learn.microsoft.com/en-us/rest/api/aiservices/accountmanagement/usages/list
+  - https://learn.microsoft.com/en-us/rest/api/aiservices/accountmanagement/model-capacities/list
   - https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-metric-alert-rule
 read_scope: 正文已读
 ---
 
-配额（quota）决定一个模型部署每分钟可用的请求数（RPM）和令牌数（TPM）。超出配额时，请求会返回 429。
+配额决定部署每分钟能用多少令牌（TPM）和请求（RPM），区域决定模型能否部署。下面先讲清几条关键规则，再按官方“Quota limits and region availability”模块的 8 个页面说明各自用途。具体操作与完整数值以官方页面为准。
 
-## 查阅表
+## 解决的典型问题
 
-| 查阅项 | 要点 | 去哪里看 |
+- 调用返回 429：先分清是哪一类限流，再决定重试、调配额还是换部署类型。见“429 怎么判断”。
+- 新建部署时配额不足，或模型在目标区域没有：见“配额的范围”与“区域检查”。
+- 需要批量创建部署，或在政府云中使用：见“模块地图”第 4 项与第 7 项。
+
+## 关键规则
+
+| 规则 | 要点 |
+| --- | --- |
+| 管理层级 | 订阅是最高层级，配额不在租户层面强制执行。 |
+| 配额单位 | 按每个部署分配 TPM。RPM 随 TPM 按比例设定，比例因模型而异，不能单独调整。 |
+| 分配方式 | 同一模型的配额可以在多个部署之间切分，但各部署之和不能超过该区域或配额池的上限。 |
+| 用量等级 | 免费层与多个付费等级。等级由订阅的用量、付款记录和报价决定，只影响按量计费的标准类部署的默认配额。可以关闭自动升级，方法见官方页面。 |
+| 申请增加 | 申请不改变等级。免费层订阅不能申请。 |
+| 批准不等于有容量 | 配额是上限，不保证该区域有可用容量。预留（PTU）部署尤其要先确认容量。 |
+| 即时访问模型 | 使用独立的全局配额池，不占用区域配额。Global Standard 部署会先从全局配额中保留一部分。 |
+
+## 配额的范围
+
+| 部署类型 | 配额池 |
+| --- | --- |
+| Global Standard | 同一模型与版本的部署，共用订阅内所有区域的一个池 |
+| Data Zone Standard | 同一模型与版本的部署，在每个数据区内共用一个池 |
+| 地理区域的标准部署（Standard） | 按订阅、区域、模型分别计算 |
+| 预留（Provisioned） | 按订阅、区域、部署类型分别计算，单位为 PTU，与按量池不互通 |
+
+以门户 Quota 页的 **Scope** 列为准：显示 Global 或 Data Zone 的模型为订阅级管理，显示某个区域名的为按区域管理。订阅级管理正在覆盖更多模型，不要凭模型类型推断。
+
+## 模块地图
+
+下表按官方目录的 8 个页面列出用途，目录名与官方目录一致。
+
+| 官方页面（目录名） | 看什么 | 什么时候用 |
 | --- | --- | --- |
-| 配额范围 | 最高层级是订阅，不在租户层面强制执行。配额跟踪正在从资源级、区域级转向订阅级，并逐步覆盖所有模型。 | [配额与限制](https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits) |
-| Global Standard 配额池 | 同一模型与版本的部署，共享订阅内所有区域的配额池。Flex processing 请求使用同一配额池。 | 同上 |
-| Data Zone Standard 配额池 | 同一模型与版本的部署，在每个数据区（如美国、欧盟）内共享一个配额池。 | 同上 |
-| 等级（Tier） | 等级按 Azure 订阅评估，决定默认配额。等级资格取决于用量、付款记录和订阅的 Azure 报价（offer）。 | 同上的等级说明与升级条件 |
-| 各模型的 RPM、TPM | 随模型、版本、部署类型和等级变化。 | 同上的配额表 |
-| 查看当前等级 | 通过控制平面的 quotaTiers 接口查询。 | 同上的查询示例 |
-| 查看区域配额 | 在 Foundry 门户的 Quota 页面按区域查看订阅的配额使用情况。 | [Foundry 门户配额页](https://ai.azure.com/resource/quota) |
-| 申请增加配额 | 通过官方配额申请表提交。获批后增加配额，但不改变等级。Tier 0 订阅不符合申请条件。 | 同上的申请规则 |
+| [Region availability for Foundry Models sold by Azure](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability) | 模型在各区域、各部署类型的上线情况，三类部署的数据处理范围 | 选定模型与部署类型后，逐一核对目标区域 |
+| [Manage quotas for Foundry resources](https://learn.microsoft.com/en-us/azure/foundry/how-to/quota) | 门户 Quota 页的 TPM 与 PTU 分配，在部署之间调整分配，提交增加申请 | 在门户中调整配额 |
+| [Manage Azure OpenAI deployment quotas](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/quota) | 用量与配额的查看方式，速率限制响应头，429 的分类与重试 | 排查 429，做客户端限流 |
+| [Automate Azure OpenAI deployments with quota](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/automate-quota-deployments) | 用 REST、CLI、PowerShell、ARM、Bicep、Terraform 创建部署并指定 TPM | 批量创建部署，或用基础设施即代码管理 |
+| [Foundry Models quotas and limits](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/quotas-limits) | 非 Azure OpenAI 模型的限额、并发请求数与客户端超时建议 | 使用其他提供方的模型 |
+| [Azure OpenAI quotas and limits](https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits) | 配额范围、配额池、用量等级的完整规则，默认限额表，申请规则 | 查询等级与默认限额的权威来源 |
+| [Azure OpenAI quotas and limits in Azure Government](https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits-gov) | 政府云按区域的配额规则，不做等级自动调整，申请使用单独的表单 | 部署在政府云 |
+| [Feature availability by region](https://learn.microsoft.com/en-us/azure/foundry/reference/region-support) | Foundry 项目可创建的区域，依赖服务的区域入口，政府云的功能限制 | 确认语音、内容安全、Agent 服务等依赖服务在同一区域可用 |
 
-Usage Tier 只适用于 Standard、Data Zone Standard 和 Global Standard 部署。Global Batch 和预留（Provisioned）部署不受用量等级约束，其配额规则见官方页面。
+## 429 怎么判断
 
-## 用量与配额监控
+| 现象 | 原因 | 处理 |
+| --- | --- | --- |
+| 提示超出限额 | 该部署的 TPM 或 RPM 已用完 | 查看该部署分到的 TPM，必要时在门户调整分配或申请增加 |
+| 提示服务暂时无法处理、系统繁忙 | 后端容量紧张，多为暂时性 | 按 `retry-after-ms` 退避重试；持续出现时再评估预留（PTU） |
+| 未超过配额，但响应头中的 token 上限低于部署配置的 TPM | 共享池容量紧张，系统暂时下调了该部署的有效限额 | 退避重试，这类下调通常在数小时内恢复；需要稳定吞吐时评估预留（PTU） |
 
-查看用量与配额在 Foundry 门户的 **Quota** 页面完成；查看指标与设置告警在 Azure 门户完成。
+要点：
 
-查看配额需要订阅范围的 **Cognitive Services Usages Reader** 角色。创建告警规则需要目标资源的读取权限，以及资源组的写入权限（如 Contributor）。
+- 用量指标只统计成功处理的请求，被限流的请求不计入。所以用量低于配额仍可能收到 429，指标适合看趋势，不单独用来判断限流。
+- RPM 按秒级的短窗口评估。请求集中到达时，即使整分钟内没有超过，也会返回 429，需要把流量摊平。
+- 被拒绝的请求同样计入每分钟限额，不退避的重发会让限流更严重。
+- 响应头 `x-ratelimit-remaining-requests` 与 `x-ratelimit-remaining-tokens` 给出剩余额度，应用可据此提前降速，降速阈值由团队自行设定。
+- 把响应头 `x-ratelimit-limit-tokens` 与部署配置的 TPM 对比，可以判断是否存在临时下调。
+- 客户端重试的写法见 [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry)。
 
-### 查看配额与用量
+## 查看与调整配额
 
-1. 打开 Foundry 门户，确认 **New Foundry** 开关已打开，进入项目，选择 **Manage**，再选择 **Quota**。
-2. 在 **Token per minute** 标签页查看标准部署的 TPM 分配，在 **Provisioned throughput unit** 标签页查看 PTU 分配。
-3. 点击某个部署，右侧详情窗格显示该部署当前的配额分配与用量。**Affiliated deployments using shared quota** 表格列出共享同一配额的其他部署。
+- **门户**：在 Manage 中打开 Quota 页，分为 TPM 与 PTU 两个标签。点击某个部署可以看到它的分配与用量，“共享同一配额的部署”一栏列出同一池中的其他部署，可在这里释放或调高分配。调整后生效需要一段时间，刷新页面确认。具体步骤见模块地图第 2 项。
+- **权限**：查看配额需要订阅级的 Cognitive Services Usages Reader 角色。只在资源组或资源级分配角色不够，因为用量接口是订阅范围的。调整分配和申请增加需要更高的权限，以官方页面为准。
+- **程序化查询**：Usages 接口返回某区域每条配额的已用与上限，适合做用量告警。Model Capacities 接口返回某模型在各区域、各部署类型的可用容量，适合在建部署前检查。接口说明见参考来源。
+- **指标与告警**：请求数（可按状态码拆分）与输入、输出令牌数（可按部署拆分）在 Azure 门户的指标浏览器中查看。给 429 设告警时按状态码拆分，配置方法见参考来源。
 
-经典 Foundry 门户提供指标仪表板。打开 Azure OpenAI 资源的概览窗格，选择 **Go to Microsoft Foundry portal**，再在 tools 下选择 metrics dashboard。仪表板分为 HTTP Requests、Tokens-Based Usage、PTU Utilization 和 Fine-tuning 四类。
+## 申请增加与容量
 
-需要自定义图表时，在 Azure 门户使用 **Metrics explorer**。常用指标如下，均可按 `ModelDeploymentName` 维度拆分到部署：
+- 在门户 Quota 页的 TPM 或 PTU 标签提交申请。处理按提交顺序进行，并优先照顾正在用满现有配额的客户。未实际使用现有配额的申请可能被拒。
+- 无法在门户提交时，按官方页面中的备用表单提交（见模块地图第 2 项）。
+- 预留（PTU）配额是上限，不是容量保留。批准后仍要确认该区域的容量，容量估算方法见下方“实操”。
 
-- Azure OpenAI Requests：请求数，可按 `StatusCode` 拆分。
-- Processed Prompt Tokens：输入令牌数。
-- Generated Completion Tokens：输出令牌数。
-- Processed Inference Tokens：输入加输出的令牌数。
+## 自动化创建部署
 
-### 判断是否接近上限
+- 创建部署时通过容量参数分配 TPM，换算方式以官方页面为准。
+- 管理资源用的接口版本与推理调用的版本不同，按自动化页面的说明使用。
+- 用接口直接删除资源时，配额不会立即释放。要立即回收，按官方页面中的清除步骤操作。
 
-- 令牌类指标只统计成功处理的请求。被限流的请求不计入，因此用量低于配额时仍可能收到 429。指标适合看趋势，不适合单独判断是否限流。
-- 每个响应头都包含剩余额度：`x-ratelimit-remaining-requests` 和 `x-ratelimit-remaining-tokens`。应用读取这两个值，剩余额度低于团队设定的阈值时降低发送速度。官方页面没有给出百分比阈值，阈值按负载自行设定。
-- 响应头 `x-ratelimit-limit-tokens` 低于部署配置的 TPM 时，系统可能正在临时下调该部署的限额。
+## 区域检查
 
-### 设置告警
-
-以下步骤创建的是 Azure Monitor 的指标告警规则（metric alert rule）：
-
-1. 在 Azure 门户选择 **Monitor**，再选择左侧的 **Alerts**，然后选择 **+ Create** > **Alert rule**。也可以打开 Azure OpenAI 资源，在左侧选择 **Alerts**，再选择 **+ Create** > **Alert rule**，此时范围已设为该资源。
-2. 在 **Condition** 标签页，打开 **Signal name** 下拉列表选择指标。列表中没有时，选择 **See all signals** 搜索。
-3. 在 **Alert logic** 中，**Threshold** 选择 **Static**，再设置 **Aggregation type**、**Operator** 和 **Threshold value**。
-4. 要按部署分别告警，在维度（dimensions）中按 `ModelDeploymentName` 拆分。每个时间序列单独触发告警，也单独计费。要单独监控 429，把 Azure OpenAI Requests 按 `StatusCode` 拆分，再选择 429 对应的取值。取值名称以门户中显示的为准。
-5. 在 **When to evaluate** 中设置 **Check every**（检查频率）和 **Lookback period**（回看时长）。
-6. 在 **Actions** 标签页选择或创建动作组（action group）。在 **Details** 标签页选择 **Severity** 并填写 **Alert rule name**。
-7. 选择 **Review + create**，验证通过后选择 **Create**。
-
-## 429 处理步骤
-
-按顺序处理：
-
-1. 确认是限流问题。即使用量指标低于配额，也可能收到 429。原因见官方页面的说明。
-2. 在客户端加入重试与指数退避，避免突发流量一次打满配额。示例见 [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry)。
-3. 在 Azure 门户查看用量指标，判断是否接近当前等级的上限，据此调整负载或部署方式。
-4. 持续超限时，申请增加配额（Tier 0 订阅不能申请），或评估预留（Provisioned）类型。预留类型按 PTU 容量计算，不受用量等级约束。
-
-部署类型与配额池的关系见 [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)。
+1. 在区域可用性页确认模型在目标区域、目标部署类型中上线（模块地图第 1 项）。
+2. 在门户 Quota 页确认该区域有配额，并看 Scope 列判断是订阅级还是区域级管理。
+3. 确认依赖的语音、内容安全、Agent 服务在同一区域可用（模块地图第 8 项）。
+4. 有数据驻留要求时，按 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types) 选择 Global、Data Zone 或地理区域类型。
+5. 政府云部署：模型区域与功能清单以政府云页面为准。批处理、微调、无服务器端点等功能在政府云中不可用（见模块地图第 8 项）。
 
 ## 限制
 
-- 配额数值、等级阈值与申请条件，以官方页面为准。
-- 有配额不代表容量可用。PTU 部署可能因容量不足而失败。
-- 同一模型在不同区域的配额分配规则因部署类型而异。区域与可用性见 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。
+- 配额数值、等级阈值、申请条件和区域清单变化较快，以官方页面为准。
+- 有配额不代表有容量，部署可能因容量不足而失败。
+- 政府云的配额规则与公有云不同，见模块地图第 7 项。
+
+## 实操
+
+官方教程按主题分组，以下入口按同样的分类列出，只做跳转，操作步骤以官方页面为准。
+
+**部署与配置**
+
+- [Determine PTU sizing for a workload](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/provisioned-throughput-sizing)：估算工作负载所需的 PTU 容量，在申请预留配额前使用。
+
+**运行与治理**
+
+- [RBAC, roles, permissions](https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry)：查看配额和调整分配所需的角色与范围。
+- [Microsoft Foundry governance](https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview)：门户 Manage 中的配额、成本与合规入口。
+- [Operate provisioned deployments in production](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/provisioned-get-started)：预留部署上线后的运维操作。
+- [Provisioned throughput billing and cost management](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput-billing)：预留部署的计费规则与成本管理。
+
+## 相关页面
+
+- [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)：三类部署的数据处理范围与计费方式。
+- [模型路由（Model Router）](https://docs.lunalight.top/article/foundry-model-router)：路由部署的配额与限流。
+- [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry)：429 的客户端重试写法。
+- [模型选择与生命周期](https://docs.lunalight.top/article/foundry-model-selection-lifecycle)：版本退役时配额与部署如何迁移。
 
 ## 参考来源
 
-- [Azure OpenAI in Microsoft Foundry Models 配额与限制](https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits)：配额范围、配额池、等级规则、申请与查询方式、429 处理建议。
-- [部署类型](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types)：各部署类型的数据处理范围与配额入口。
-- [Manage Azure OpenAI in Microsoft Foundry Models quota](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/quota)：配额的查看与申请步骤、速率限制响应头、429 的分类与重试建议。
-- [Monitor Azure OpenAI（经典门户版本）](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/monitor-openai)：资源概览中的指标仪表板、Metrics explorer 与诊断设置的入口。
-- [Monitoring data reference for Azure OpenAI（经典门户版本）](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/monitor-openai-reference)：指标显示名称、REST API 名称与维度。
-- [Create Azure Monitor metric alert rules](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-metric-alert-rule)：指标告警规则的创建步骤与界面名称。
+- [What is provisioned throughput for Foundry Models?](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput)：PTU 的配额与容量、延迟目标。
+- [Usages - List](https://learn.microsoft.com/en-us/rest/api/aiservices/accountmanagement/usages/list)：查询某区域配额已用量与上限的接口说明。
+- [Model Capacities - List](https://learn.microsoft.com/en-us/rest/api/aiservices/accountmanagement/model-capacities/list)：查询某模型在各区域与部署类型的可用容量的接口说明。
+- [Create Azure Monitor metric alert rules](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-metric-alert-rule)：指标告警规则的创建方式。

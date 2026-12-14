@@ -44,7 +44,7 @@ read_scope: 正文已读
 | --- | --- | --- |
 | 发现和比较模型 | Model Catalog、Model Playground。可比较提示词、参数和附件 | [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment) |
 | 创建 prompt agent | Agent Builder。保存版本，并生成调用已保存 agent 的客户端代码 | [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) |
-| 开发 hosted agent | 基于 Microsoft Agent Framework 的代码项目，可从源码或容器镜像部署 | [托管智能体部署](https://docs.lunalight.top/article/foundry-hosted-agent-azd) |
+| 开发 hosted agent | 基于 Microsoft Agent Framework 的代码项目，可从源码或容器镜像部署 | [Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent) |
 | 添加工具 | Tool Catalog，发现 Foundry 工具、MCP 服务器和 toolbox | [为智能体添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools) |
 | 本地调试 | Agent Inspector，查看本地实时请求、流式响应和工具调用 | 实时事件，与追踪记录的数据来源不同 |
 | 查看追踪 | 本地 OpenTelemetry 收集，或查看 hosted agent 的遥测数据（Application Insights） | [追踪与监控](https://docs.lunalight.top/article/foundry-tracing-monitoring) |

@@ -72,7 +72,7 @@ Foundry 门户的“查看示例应用代码”会提供项目终结点与智能
 
 ## 相关页面
 
-- [创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)：模板所调用的智能体如何创建。
+- [Quickstart: Create a prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)：模板所调用的智能体如何创建。
 - [身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)：模板中角色授权的背景。
 - [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)：生产环境的网络边界。
 - [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)：提示词智能体与托管智能体的区别。

@@ -97,7 +97,7 @@ volatility: critical
 
 ## 按量付费还是 PTU
 
-PTU 的计费规则（按部署数量按小时计费，删除部署后停止）见[计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)。因此，PTU 的盈亏必须按稳定负载比较，而不是按月度总量比较。
+PTU 的计费规则（按部署数量按小时计费，删除部署后停止）见[计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)。因此，PTU 的盈亏必须按稳定负载比较，而不是按月度总量比较。
 
 应继续按量付费的情况：
 
@@ -266,7 +266,7 @@ PTU 配额按订阅、区域与部署类型分别计算，配额不保证容量�
 - [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：建立成本模型的通用操作步骤，含控制手段与常见误区。
 - [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)：为已选定的模型决定部署类型。
 - [部署类型](https://docs.lunalight.top/article/foundry-deployment-types)：各部署类型的数据处理范围与计费方式。
-- [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)：按 Token 与 PTU 的计费规则。
+- [计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)：按 Token 与 PTU 的计费规则。
 - [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：上线前的容量核对与 429 处理。
 - [企业知识问答场景](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)：本页 RAG 成本假设所对应的典型场景。
 

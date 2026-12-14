@@ -63,7 +63,7 @@ read_scope: 仅元数据
 - 目录中显示的模型不代表在所有区域与部署类型中都可用。区域与部署类型的对应关系见 [部署类型](https://docs.lunalight.top/article/foundry-deployment-types)。
 - 模型上下线较快，模型名与访问条件以官方目录页为准。
 - 发布方标识来自第三方图标包，地址指向 `latest` 版本，图标可能随包更新而变化。标识的商标归各发布方所有，不代表发布方的官方授权。未标注发布方的模型不显示标识。
-- 配额与计费见 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) 与 [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)。
+- 配额与计费见 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) 与 [计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)。
 - 中国区的模型与部署可用性不在本页范围内，以官方区域页面为准。
 
 ## 相关页面
@@ -72,7 +72,8 @@ read_scope: 仅元数据
 - [部署类型](https://docs.lunalight.top/article/foundry-deployment-types)
 - [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)
 - [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)
-- [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)
+- [计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)
+- [模型路由（Model Router）](https://docs.lunalight.top/article/foundry-model-router)
 
 ## 参考来源
 

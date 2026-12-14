@@ -4,7 +4,7 @@ slug: m365-product-map
 category: Microsoft 365 Copilot 与企业智能体 > 产品体系与架构
 type: Post
 status: Published
-last_synced_at: 2026-12-04
+last_synced_at: 2026-12-10
 content_role: reference-card
 read_scope: 正文已读
 volatility: high
@@ -38,6 +38,8 @@ Microsoft 365 Copilot 的主要入口是应用内 Copilot 与 Copilot Chat，两
 Copilot Chat 可从 copilot.cloud.microsoft 网页、Microsoft Copilot 应用、Edge 浏览器，以及 Outlook 和 Teams 中访问。
 
 Copilot Studio 的基本构建单元包括代理、工作流和代理流，三者可单独使用，也可组合成端到端业务流程。代理可发布到 Microsoft Teams、Microsoft Copilot、网站和移动应用等渠道。
+
+Autopilot 是拥有自己代理用户账户的持久代理，以自身身份在 Microsoft 365 中执行操作。它的身份模型、与其他代理的区别及治理要点，见 [Agent 身份、最小权限与 Conditional Access](https://docs.lunalight.top/article/m365-agent-identity-access)。
 
 Security Copilot 与 GitHub Copilot 也带有 Copilot 名称，但官方概览把它们列为独立于 Microsoft 365 Copilot 的其他产品。
 

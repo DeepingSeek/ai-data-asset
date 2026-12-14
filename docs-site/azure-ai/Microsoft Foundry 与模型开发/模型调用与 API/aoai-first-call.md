@@ -88,7 +88,7 @@ client = OpenAI(
 
 - 删除单条响应数据：`client.responses.delete("<response_id>")`。
 - 响应在服务端保存一段时间，保留期限以官方页面为准。
-- 删除部署或资源对计费的影响，见 [计费与成本](https://docs.lunalight.top/article/aoai-billing-cost)。
+- 删除部署或资源对计费的影响，见 [计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)。
 
 ## 限制
 

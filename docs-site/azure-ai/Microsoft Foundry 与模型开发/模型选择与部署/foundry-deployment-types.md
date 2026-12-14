@@ -4,7 +4,7 @@ slug: foundry-deployment-types
 category: Microsoft Foundry 与模型开发 > 模型选择与部署
 type: Post
 status: Published
-last_synced_at: 2026-11-30
+last_synced_at: 2026-12-11
 content_role: reference-card
 volatility: high
 sources:
@@ -16,21 +16,21 @@ sources:
 read_scope: 正文已读
 ---
 
-部署类型决定推理数据在哪里处理、按什么方式计费，以及延迟特征。本页列出各类型的数据处理范围和计费方式，并给出区域检查要点。选型流程见 [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)。
+部署类型决定推理数据在哪里处理，以及延迟特征。本页列出各类型的数据处理范围，并给出区域检查要点。计费方式见 [模型计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)，选型流程见 [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)。
 
 ## 部署类型一览
 
-| 部署类型 | 数据处理范围 | 计费方式 | 典型用途 |
-| --- | --- | --- | --- |
-| Global Standard | 任意 Azure 区域 | 按令牌 | 通用负载，默认起点，配额池最大 |
-| Global Provisioned | 任意 Azure 区域 | 预留 PTU | 可预测的高吞吐，延迟波动较小 |
-| Global Batch | 任意 Azure 区域 | 批处理折扣 | 大规模异步任务 |
-| Data Zone Standard | 数据区内 | 按令牌 | 数据区合规 |
-| Data Zone Provisioned | 数据区内 | 预留 PTU | 数据区合规加可预测吞吐 |
-| Data Zone Batch | 数据区内 | 批处理折扣 | 数据区内的异步任务 |
-| Standard | Azure 地理区域内 | 按令牌 | 地域合规，低用量或突发流量 |
-| Regional Provisioned | Azure 地理区域内 | 预留 PTU | 地域合规加吞吐 |
-| Developer | 任意 Azure 区域 | 按令牌 | 仅用于微调模型的评估。生命周期较短，没有数据驻留保证与 SLA |
+| 部署类型 | 数据处理范围 | 典型用途 |
+| --- | --- | --- |
+| Global Standard | 任意 Azure 区域 | 通用负载，默认起点，配额池最大 |
+| Global Provisioned | 任意 Azure 区域 | 可预测的高吞吐，延迟波动较小 |
+| Global Batch | 任意 Azure 区域 | 大规模异步任务 |
+| Data Zone Standard | 数据区内 | 数据区合规 |
+| Data Zone Provisioned | 数据区内 | 数据区合规加可预测吞吐 |
+| Data Zone Batch | 数据区内 | 数据区内的异步任务 |
+| Standard | Azure 地理区域内 | 地域合规，低用量或突发流量 |
+| Regional Provisioned | Azure 地理区域内 | 地域合规加吞吐 |
+| Developer | 任意 Azure 区域 | 仅用于微调模型的评估。生命周期较短，没有数据驻留保证与 SLA |
 
 SKU 代码见 [部署类型官方页面](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types)。
 
@@ -61,23 +61,40 @@ Microsoft 可能在不通知的情况下向数据区增加区域。当前的数�
 
 新部署类型按 Global、Data Zone、地理区域的顺序上线。地理区域类型的上线时间没有保证。
 
+![图：新部署类型的上线顺序，Global Standard 先行，Global Provisioned 随后，Data Zone 再扩展，地理区域类型按容量最后上线（来源：Foundry Models 生命周期与支持政策）](https://learn.microsoft.com/en-us/azure/foundry/openai/media/concepts/lifecycle-availability-rollout.png)
+
 ## 通过 IaC 部署时
 
 部署的 `sku.name` 决定部署类型，进而决定数据处理范围。同一模型用 Standard 与 GlobalStandard 声明时，数据处理范围不同，两者不能互相替代。
 
 官方页面给出了可用 Azure Policy 限制部署 SKU 的示例策略。
 
+## 托管计算与无服务器部署
+
+同一个模型能用哪种部署选项，由模型提供方决定。Foundry 会根据所选模型展示可用选项，两者的差别如下。
+
+| 对比项 | 无服务器部署（Serverless API） | 托管计算（Managed compute） |
+| --- | --- | --- |
+| 适合的模型 | 所有 Foundry Models，包括 Azure 直销模型和部分合作伙伴与社区模型 | 开源、合作伙伴、行业或自定义权重模型 |
+| 运行位置 | Microsoft 托管的端点，按令牌或预留吞吐提供 | 由 Foundry 管理的专用 GPU 容量 |
+| 数据处理范围 | 全球、数据区或地理区域，按部署类型选择 | 全球或数据区 |
+| 配额 | 按模型与部署类型的配额池分配 | 按加速器类型与范围单独申请，与虚拟机配额分开 |
+| 计费 | 按令牌，或预留吞吐单位（PTU） | 按小时计费 |
+| 内容过滤 | 内置，可配置 | 不在部署的数据路径中，需自行调用 Azure AI 内容安全 API |
+
+![图：托管计算与无服务器 API 的服务边界对比，推理端点与计算资源的归属不同（来源：Foundry Models 概览）](https://learn.microsoft.com/en-us/azure/foundry-classic/media/explore/platform-service-cycle.png)
+
 ## 限制
 
 - 部分模型不支持全部部署类型。
-- 即时访问（instant access）可按模型名直接调用，无需创建部署；支持范围见官方页面。
-- 批处理的折扣幅度与目标周期、Developer 类型的生命周期、Provisioned 的 PTU 要求与可用容量，以官方页面为准。
+- 即时访问（instant access）可按模型名直接调用，无需创建部署；调用方式与支持范围见[模型选择与生命周期](https://docs.lunalight.top/article/foundry-model-selection-lifecycle)的“调用方式”一节和官方页面。
+- Developer 类型的生命周期、Provisioned 的 PTU 要求与可用容量，以官方页面为准。计费相关的内容见 [模型计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)。
 - 价格与配额的数值以定价页面和配额页面为准。
 - 中国区的模型与部署可用性不在本页范围内，以官方区域页面为准。
 
 ## 参考来源
 
-- [Understanding deployment types in Microsoft Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types)：部署类型、SKU 代码、数据处理范围、计费方式、Azure Policy 示例。
+- [Understanding deployment types in Microsoft Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types)：部署类型、SKU 代码、数据处理范围、Azure Policy 示例。
 - [Deployment overview for Microsoft Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/concepts/deployments-overview)：部署与服务端点，托管计算与无服务器 API 的区别。
 - [Foundry Models overview](https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-models-overview)：模型目录与部署选项。
 - [直接销售模型的区域可用性](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability)：各部署类型的区域表。

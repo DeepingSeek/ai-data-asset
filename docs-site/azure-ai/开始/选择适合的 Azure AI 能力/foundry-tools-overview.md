@@ -28,6 +28,8 @@ Foundry Tools 是微软云上的一组预构建 AI 服务。开发者通过 REST
 
 服务类别见[官方服务总表](https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services)。Image Analysis API 已宣布将退役，可按场景选择替代能力，见[迁移指南](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/migration-options)。
 
+![图：Foundry 门户中“为外部资源添加连接”的资源类型列表，包括 Azure OpenAI、Microsoft Foundry、Azure AI Search、内容安全、语音、语言、翻译与文档智能等，部分类型为预览（来源：Microsoft Learn，Foundry 门户截图）](https://learn.microsoft.com/en-us/azure/ai-services/media/ai-foundry/connections-add-assets.png)
+
 | 服务 | 能力概述 | 站内页面 |
 | --- | --- | --- |
 | ![Speech 图标，来源：What are Foundry Tools?](https://learn.microsoft.com/en-us/azure/reusable-content/ce-skilling/azure/media/ai-services/speech.svg) Speech | 语音转文本、文本转语音、语音翻译、说话人识别 | [语音服务概览](https://docs.lunalight.top/article/speech-overview) |

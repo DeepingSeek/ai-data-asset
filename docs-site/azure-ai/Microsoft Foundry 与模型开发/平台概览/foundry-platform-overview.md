@@ -33,13 +33,25 @@ Foundry 把智能体、模型和工具放在同一个资源提供程序命名空
 
 相关页面：
 
-- **智能体**：[Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)、[提示词智能体教程](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)、[托管智能体部署](https://docs.lunalight.top/article/foundry-hosted-agent-azd)、[语音智能体](https://docs.lunalight.top/article/foundry-voice-agent)
+- **智能体**：[Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)、[提示词智能体概念](https://docs.lunalight.top/article/foundry-prompt-agent)、[托管智能体概念](https://docs.lunalight.top/article/foundry-hosted-agent)、[语音智能体](https://docs.lunalight.top/article/foundry-voice-agent)
 - **模型**：[选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)、[部署类型与数据处理范围](https://docs.lunalight.top/article/foundry-deployment-types)
 - **模型调用与 API**：[Responses API](https://docs.lunalight.top/article/aoai-responses-api)、[函数调用](https://docs.lunalight.top/article/aoai-function-calling)、[结构化输出](https://docs.lunalight.top/article/aoai-structured-outputs)
 - **工具与知识**：[Toolbox](https://docs.lunalight.top/article/foundry-toolbox)、[为智能体添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)
 - **开发与资源**：[SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects)、[VS Code 扩展](https://docs.lunalight.top/article/foundry-vscode-extension)、[用 IaC 创建资源](https://docs.lunalight.top/article/foundry-create-resource-iac)
 - **身份与网络**：[身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)、[网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)
 - **观测、评测与安全**：[可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)、[运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)、[内容安全概览](https://docs.lunalight.top/article/content-safety-overview)
+
+### Agent Service 的组成
+
+| 组成 | 说明 |
+| --- | --- |
+| 运行时 | 托管提示词智能体与托管智能体，负责会话、工具调用和生命周期 |
+| Toolbox | 把工具打包为一个 MCP 兼容端点，供多个智能体共用，并集中管理认证、治理与版本 |
+| 模型 | 模型目录中的多种模型，切换模型不需要改智能体代码 |
+| 观测 | 端到端追踪、指标与评测，并集成 Application Insights |
+| 优化（预览） | 智能体优化器基于评测结果生成更好的指令、技能、工具描述和模型选择 |
+| 身份与安全 | Microsoft Entra 身份、RBAC、内容过滤与虚拟网络隔离 |
+| 发布 | 版本管理，发布为稳定端点，并通过 Microsoft Copilot、Teams 和 Entra Agent Registry 共享 |
 
 ## 从任务出发
 
@@ -52,9 +64,9 @@ Foundry 把智能体、模型和工具放在同一个资源提供程序命名空
 | 选择模型，并了解版本的生命周期 | [模型选择与生命周期](https://docs.lunalight.top/article/foundry-model-selection-lifecycle) |
 | 选择部署方式 | [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment) |
 | 处理 429 或配额不足 | [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) |
-| 创建第一个提示词智能体 | [创建 prompt agent](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial) |
+| 创建第一个提示词智能体 | [Quickstart: Create a prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent) |
 | 选择智能体类型 | [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) |
-| 把托管智能体部署到 Foundry | [部署 hosted agent（azd）](https://docs.lunalight.top/article/foundry-hosted-agent-azd) |
+| 把托管智能体部署到 Foundry | [Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent) |
 | 为智能体添加工具 | [为 agent 添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)、[Toolbox 与工具](https://docs.lunalight.top/article/foundry-toolbox) |
 | 用代码创建资源 | [用 IaC 创建 Foundry 资源](https://docs.lunalight.top/article/foundry-create-resource-iac) |
 | 配置身份、角色与网络 | [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)、[网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) |
@@ -106,7 +118,7 @@ Azure OpenAI 既是一个模型来源，也是一种资源类型。
 | --- | --- |
 | Foundry 门户 | 探索模型、调试提示词、无代码创建提示词智能体 |
 | SDK（Python、C#、JavaScript、Java） | 在应用代码中创建和调用智能体，各语言包见 [SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects) |
-| Azure Developer CLI（azd） | 生成项目骨架，本地运行、测试和部署托管智能体，见 [托管智能体部署](https://docs.lunalight.top/article/foundry-hosted-agent-azd) |
+| Azure Developer CLI（azd） | 生成项目骨架，本地运行、测试和部署托管智能体，见 [Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent) |
 | VS Code 扩展 | 在编辑器中连接项目，调试和部署智能体，见 [VS Code 扩展](https://docs.lunalight.top/article/foundry-vscode-extension) |
 | 编码智能体与 MCP | 通过 Foundry Skill 或 MCP 服务器，让编码助手完成搭建 |
 

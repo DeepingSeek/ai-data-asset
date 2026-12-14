@@ -90,8 +90,8 @@ read_scope: 正文已读
 - [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)：对照 ragas 与 deepeval 的指标。
 - [工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)：智能体样例中的工具调用。
 - [单 Agent 与多 Agent 选型](https://docs.lunalight.top/article/agents-single-vs-multi)：对照框架对比与多智能体样例。
-- [Foundry 智能体教程](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)：对照 Foundry 智能体样例的基础步骤。
-- [部署 hosted agent（azd）](https://docs.lunalight.top/article/foundry-hosted-agent-azd)：对照 azd 部署流程。
+- [Quickstart: Create a prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)：对照 Foundry 智能体样例的基础步骤。
+- [Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent)：对照官方部署流程。
 - [评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods)：评测工具所用指标的基础。
 - [运行评测](https://docs.lunalight.top/article/foundry-run-evaluation)：在 Foundry 中运行评测的步骤。
 - [SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects)：SDK 与项目的关系。

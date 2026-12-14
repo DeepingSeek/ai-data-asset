@@ -36,6 +36,8 @@ read_scope: 正文已读
 | 会话 | 保存多轮交互的上下文 |
 | 运行时 | 协调模型与工具调用、处理生命周期并记录追踪 |
 
+![图：智能体接收用户消息、系统事件与智能体消息作为输入，由模型、指令与工具组成，输出智能体消息与结构化输出；工具调用包括检索、动作与记忆（来源：What is Microsoft Foundry Agent Service?）](https://learn.microsoft.com/en-us/azure/foundry/agents/media/what-is-an-agent.png)
+
 ## 执行循环
 
 1. 应用把用户输入交给模型。

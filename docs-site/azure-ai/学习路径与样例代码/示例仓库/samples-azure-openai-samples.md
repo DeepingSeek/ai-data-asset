@@ -126,7 +126,7 @@ README 说明该样例仅用于公开数据或自有数据，不用于机密的�
 - [开源项目索引（RAG、Agent、评测）](https://docs.lunalight.top/article/samples-open-source-index)：同一仓库的一行概述，以及其他样例仓库的前置与清理提示。
 - [azureai-samples：Azure AI 官方示例仓库导览](https://docs.lunalight.top/article/samples-azureai-samples)：官方示例集合的分组与目录。
 - [单 Agent 与多 Agent 选型](https://docs.lunalight.top/article/agents-single-vs-multi)：对照 `Agent_Based_Samples` 中的多智能体方案。
-- [Foundry 智能体教程](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)：对照智能体方案的基础步骤。
+- [Quickstart: Create a prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)：对照智能体方案的基础步骤。
 - [工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)：对照 Release Manager 与 Document Generator 的工具调用方式。
 - [评测发布门槛](https://docs.lunalight.top/article/eval-release-gates)：对照方案中的夜间运行与评估环节。
 - [Azure AI 官方与社区入口](https://docs.lunalight.top/article/azure-ai-official-search-entries)：官方文档与社区的入口。

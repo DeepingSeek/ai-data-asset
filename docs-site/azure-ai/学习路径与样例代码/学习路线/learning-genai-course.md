@@ -48,7 +48,7 @@ read_scope: 正文已读
 - **第 03 课**（智能体设计模式）与 **第 08 课**（多智能体模式）：[单 Agent 与多 Agent 选型](https://docs.lunalight.top/article/agents-single-vs-multi)。
 - **第 04 课**（工具使用模式）：[工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)；[MCP 概念](https://docs.lunalight.top/article/mcp-concepts)。
 - **第 06 课**（构建可信赖的智能体）：[Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)。
-- **第 10 课**（生产环境中的智能体）与 **第 16 课**（部署可扩展的智能体）：[部署 hosted agent（azd）](https://docs.lunalight.top/article/foundry-hosted-agent-azd)（产品侧）。
+- **第 10 课**（生产环境中的智能体）与 **第 16 课**（部署可扩展的智能体）：[Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent)（产品侧）。
 - **第 11 课**（智能体协议：MCP、A2A 与 NLWeb）：[MCP 概念](https://docs.lunalight.top/article/mcp-concepts)。
 - **第 18 课**（智能体安全）：[工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)；[Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)。
 

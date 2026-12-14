@@ -69,7 +69,7 @@ read_scope: 正文已读（README 的概述、架构流程、两个实验的说�
 
 ## 相关页面
 
-- [托管智能体的部署（azd）](https://docs.lunalight.top/article/foundry-hosted-agent-azd)：用命令行完成同类部署。
+- [Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent)：官方快速入门，命令行部署的同类步骤。
 - [VS Code 扩展](https://docs.lunalight.top/article/foundry-vscode-extension)：扩展的功能与使用方式。
 - [单智能体与多智能体](https://docs.lunalight.top/article/agents-single-vs-multi)：Lab 02 的结构背景。
 - [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)：提示词智能体与托管智能体的区别。

@@ -40,6 +40,8 @@ read_scope: 正文已读
 
 ## 方式一：Toolbox（适合共用）
 
+![图：Toolbox 将工具、技能与智能体整理为一个兼容 MCP 的统一端点，左侧为智能体框架与运行环境，右侧为可接入的协议与工具类型，并提供发现与治理能力（来源：What is Toolbox in Microsoft Foundry?）](https://learn.microsoft.com/en-us/azure/foundry/agents/media/tools/toolbox/toolbox-architecture.png)
+
 1. 为工具引用的凭据创建项目连接。每个凭据记录一次调用，参数随认证类型不同，见官方页面。
 2. 编写工具集定义文件（YAML）。连接按名称引用，文件中不写凭据。
 3. 创建工具集。第一个版本自动成为默认版本。

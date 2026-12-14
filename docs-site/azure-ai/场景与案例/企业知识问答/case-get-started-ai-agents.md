@@ -81,8 +81,8 @@ get-started-with-ai-agents 是 Azure-Samples 中的文件问答智能体模板�
 
 - [企业知识助手](https://docs.lunalight.top/article/scenario-enterprise-knowledge-assistant)：场景与方案选型。
 - [azure-search-openai-demo：RAG 聊天应用的实现案例](https://docs.lunalight.top/article/case-azure-search-rag-demo)：检索放在应用层的对照实现。
-- [Foundry 智能体教程](https://docs.lunalight.top/article/foundry-prompt-agent-tutorial)：智能体的基础创建与调用步骤。
-- [部署 hosted agent（azd）](https://docs.lunalight.top/article/foundry-hosted-agent-azd)：以 azd 部署智能体的步骤。
+- [Quickstart: Create a prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent)：智能体的基础创建与调用步骤。
+- [Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent)：官方快速入门，部署托管智能体的步骤。
 - [工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)：智能体调用检索工具的方式。
 - [Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection)：上传文件进入提示词时的注入风险。
 - [样例仓库导览](https://docs.lunalight.top/article/samples-azureai-samples)：本模板在官方示例集合中的位置。
