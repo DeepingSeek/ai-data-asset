@@ -94,7 +94,7 @@ PhiCookBook 是 Microsoft 维护的 Phi 系列小型语言模型样例集，覆�
 ## 相关页面
 
 - [模型目录](https://docs.lunalight.top/article/foundry-model-catalog)：在模型目录中查找与部署模型的入口。
-- [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)：部署方式的选择与区域限制。
+- [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)：部署方式的选择与区域限制。
 - [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture)：检索增强的通用组件与数据流。
 - [RAG 评测指标](https://docs.lunalight.top/article/rag-evaluation-metrics)：评估检索与回答质量的指标。
 - [评测发布门槛](https://docs.lunalight.top/article/eval-release-gates)：上线前的评测门槛设计。

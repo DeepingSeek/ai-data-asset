@@ -26,7 +26,7 @@ volatility: medium
 
 ## 适用与不适用
 
-本页用于立项阶段的架构层级选择，在估算成本与评估风险前使用。具体产品与 SDK 的选择见 [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) 与 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。
+本页用于立项阶段的架构层级选择，在估算成本与评估风险前使用。具体产品与 SDK 的选择见 [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) 与 [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)。
 
 ## 复杂度分级
 

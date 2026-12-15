@@ -70,7 +70,7 @@ read_scope: 仅元数据
 
 - [模型选择与生命周期](https://docs.lunalight.top/article/foundry-model-selection-lifecycle)
 - [部署类型](https://docs.lunalight.top/article/foundry-deployment-types)
-- [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)
+- [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)
 - [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)
 - [计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)
 - [模型路由（Model Router）](https://docs.lunalight.top/article/foundry-model-router)

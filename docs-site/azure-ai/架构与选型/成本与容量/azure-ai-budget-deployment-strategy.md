@@ -88,7 +88,7 @@ volatility: critical
 
 ## 部署方式的选择
 
-多数工作负载可先评估 Global Standard。只有数据驻留、预留吞吐或异步批处理等需求明确时，才评估其他部署类型。可用选项因模型和区域而异。详细选型规则见[如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)。
+多数工作负载可先评估 Global Standard。只有数据驻留、预留吞吐或异步批处理等需求明确时，才评估其他部署类型。可用选项因模型和区域而异。详细选型规则见[部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)。
 - 数据驻留要求限定可选范围：全球类型可在任意 Azure 区域处理推理数据；数据区类型只在该数据区内处理；地理区域类型在指定 Azure 地理区域内处理（依据：[部署类型页面](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types)）。
 - 不要求实时返回的批量任务（如分类、批量摘要、文档处理）可以用 Batch。Batch 使用独立的排队 token 配额，避免影响在线负载。
 - [Priority Processing](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/priority-processing) 面向需要低延迟、同时希望保留按量付费灵活性的负载。PTU 面向需要固定容量和可预测吞吐的负载；是否适用以工作负载基准测试为依据。
@@ -264,7 +264,7 @@ PTU 配额按订阅、区域与部署类型分别计算，配额不保证容量�
 ## 相关页面
 
 - [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：建立成本模型的通用操作步骤，含控制手段与常见误区。
-- [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)：为已选定的模型决定部署类型。
+- [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)：为已选定的模型决定部署类型。
 - [部署类型](https://docs.lunalight.top/article/foundry-deployment-types)：各部署类型的数据处理范围与计费方式。
 - [计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)：按 Token 与 PTU 的计费规则。
 - [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：上线前的容量核对与 429 处理。

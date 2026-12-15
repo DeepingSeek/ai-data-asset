@@ -97,7 +97,7 @@ Azure OpenAI 资源的推理授权与 Foundry 角色并存。两类页面对推�
 
 项目和 agent 用 Foundry 角色。直接调用模型推理，按上面的页面核对角色。落地前，在资源的“访问控制 (IAM)”中核对目标角色的 Actions 与 DataActions。
 
-Entra ID 认证的调用示例见 [用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)。
+Entra ID 认证的调用示例见 [Responses API 调用入口与对照](https://docs.lunalight.top/article/aoai-responses-api)。
 
 ## 边界表
 

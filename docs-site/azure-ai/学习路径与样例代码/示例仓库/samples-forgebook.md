@@ -32,7 +32,7 @@ Forgebook 是 Microsoft Foundry 组织维护的 Jupyter notebook 配方集，覆
 | Foundry IQ 与检索 | Mastering Foundry IQ；Migrate Azure OpenAI On Your Data to Foundry IQ；BYO Vector Store: LlamaCloud Index V2 到 Azure AI Search | [RAG 参考架构](https://docs.lunalight.top/article/rag-reference-architecture) |
 | Toolbox 与工具 | Mastering Toolboxes in Microsoft Foundry | [Toolbox](https://docs.lunalight.top/article/foundry-toolbox) |
 | 智能体 | Create Your First Agent（上、下两部分）；Fix Agent Citations for Custom Azure AI Search Schemas | [Quickstart: Create a prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent) |
-| 模型迁移 | 从旧模型迁移到新模型的配方 | [选择部署](https://docs.lunalight.top/article/foundry-choose-deployment) |
+| 模型迁移 | 从旧模型迁移到新模型的配方 | [选择部署](https://docs.lunalight.top/article/foundry-deployment-types) |
 | 多模态 | 图像、语音、转写与视频生成的配方；基于 Content Understanding 置信度的人工复核 | [视觉服务概览](https://docs.lunalight.top/article/vision-overview) |
 
 ## 与样例仓库索引的关系

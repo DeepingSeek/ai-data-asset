@@ -36,7 +36,7 @@ Azure AI 资源出现连接失败、返回错误或部署失败时，按服务�
    | --- | --- | --- |
    | 返回 5xx、超时或延迟突增 | 服务端或网络 | 见“错误排查” |
    | 返回限流错误（429） | 配额或速率限制 | [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) |
-   | 返回 4xx（参数、权限、路径错误） | 调用方配置 | [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry) |
+   | 返回 4xx（参数、权限、路径错误） | 调用方配置 | [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api) |
    | 部署失败，或目标区域没有可选模型 | 配额、区域或部署类型 | 见“错误排查” |
 
 4. **仍无法定位**：整理信息后，按“升级提交”提交支持请求。

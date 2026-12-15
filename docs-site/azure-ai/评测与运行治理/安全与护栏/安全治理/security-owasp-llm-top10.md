@@ -42,7 +42,7 @@ volatility: medium
 
 - LLM01：[提示注入](https://docs.lunalight.top/article/security-prompt-injection)、[护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)
 - LLM02：[护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)、[安全基线](https://docs.lunalight.top/article/arch-security-baseline)
-- LLM03：[选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)
+- LLM03：[选择部署](https://docs.lunalight.top/article/foundry-deployment-types)
 - LLM05：[护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)
 - LLM06：[工具滥用防护](https://docs.lunalight.top/article/security-tool-abuse-protection)、[身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)
 - LLM07：[提示注入](https://docs.lunalight.top/article/security-prompt-injection)

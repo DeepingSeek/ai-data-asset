@@ -18,7 +18,7 @@ read_scope: 正文已读
 ## 常见问题
 
 - 第一次使用 Azure AI，先看哪个服务：[如何选择 Azure AI 服务](https://docs.lunalight.top/article/choose-azure-ai-service)
-- 模型部署和容量怎么定：[部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)
+- 模型部署和容量怎么定：[部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)
 - AI 项目怎样从 PoC 走到上线：[Demo、PoC、Pilot 与 Production](https://docs.lunalight.top/article/fde-demo-poc-pilot-production)
 
 ## 阅读路径
@@ -29,13 +29,13 @@ read_scope: 正文已读
 
 1. [如何选择 Azure AI 服务](https://docs.lunalight.top/article/choose-azure-ai-service)：先判断要解决的问题属于哪类能力。
 2. [平台概览与能力地图](https://docs.lunalight.top/article/foundry-platform-overview)：了解 Microsoft Foundry 的组成与能力范围。
-3. [用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)：完成第一次调用并看到结果。
+3. [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api)：了解两种调用入口与常见错误，第一次调用的步骤见官方教程。
 
 ### AI Engineer 路径
 
-1. [用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)：确认环境并完成第一次调用。
-2. [选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)：决定模型的部署方式。
-3. [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)：核对各部署类型的范围与限制。
+1. [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api)：了解两种调用入口、错误码与重试要点。
+2. [选择部署](https://docs.lunalight.top/article/foundry-deployment-types)：决定模型的部署方式。
+3. [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)：核对各部署类型的范围与限制。
 4. [Responses API](https://docs.lunalight.top/article/aoai-responses-api)：查阅接口的参数与用法。
 5. [函数调用](https://docs.lunalight.top/article/aoai-function-calling)：让模型调用自己的函数。
 
@@ -161,7 +161,7 @@ read_scope: 正文已读
 ## 常用查阅入口
 
 - [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)（Azure OpenAI）
-- [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)（Microsoft Foundry）
+- [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)（Microsoft Foundry）
 - [Responses API](https://docs.lunalight.top/article/aoai-responses-api)（Azure OpenAI）
 - [SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects)（Microsoft Foundry）
 - [护栏策略](https://docs.lunalight.top/article/foundry-guardrail-policy)（Microsoft Foundry）

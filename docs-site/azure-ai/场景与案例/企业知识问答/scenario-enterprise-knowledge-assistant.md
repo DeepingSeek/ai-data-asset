@@ -76,9 +76,9 @@ read_scope: 正文已读
 | --- | --- | --- |
 | ![Azure AI Search](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/learn-ai-services/search.svg) Azure AI Search | 存放块、向量、元数据与权限字段，执行检索 | [索引字段设计](https://docs.lunalight.top/article/search-index-fields) |
 | 文档权限 | 原生 ACL/RBAC 过滤，或应用管理的安全过滤 | [安全过滤](https://docs.lunalight.top/article/search-security-filter) |
-| ![Azure OpenAI](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/03438-icon-service-Azure-OpenAI.svg) 嵌入模型 | 把块与问题转换为向量 | [用嵌入模型生成向量](https://docs.lunalight.top/article/aoai-embeddings) |
+| ![Azure OpenAI](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/03438-icon-service-Azure-OpenAI.svg) 嵌入模型 | 把块与问题转换为向量 | [嵌入的调用方式](https://docs.lunalight.top/article/aoai-function-calling) |
 | 切块与向量化 | 按规则切块并生成向量，可由索引器完成，也可由外部管道完成 | [分块与向量化操作](https://docs.lunalight.top/article/rag-chunking-vectorization) |
-| ![Foundry Models](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/038470614-icon-service-Foundry-Models.svg) Foundry 模型部署 | 基于通过过滤的块生成回答 | [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types) |
+| ![Foundry Models](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/038470614-icon-service-Foundry-Models.svg) Foundry 模型部署 | 基于通过过滤的块生成回答 | [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types) |
 | ![Foundry Agent Service](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/ai%20%2B%20machine%20learning/038470523-icon-service-Foundry-Agent-Service.svg) Foundry Agent Service | 调用检索工具，执行内容安全，管理会话 | [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) |
 | ![Azure Cosmos DB](https://raw.githubusercontent.com/DeepingSeek/Azure-Icon-Library/main/icons/azure/databases/10121-icon-service-Azure-Cosmos-DB.svg) 会话存储（Azure Cosmos DB） | 保存对话记录与工具调用明细，支持续接 | [企业 AI 参考架构](https://docs.lunalight.top/article/arch-enterprise-ai-reference) |
 | 网络与身份 | 私有终结点，服务间使用托管标识 | [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation) |

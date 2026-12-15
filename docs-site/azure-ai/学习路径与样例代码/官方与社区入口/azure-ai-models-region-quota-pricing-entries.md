@@ -44,12 +44,12 @@ read_scope: 正文已读
 | [配额层级查询（REST API）](https://learn.microsoft.com/en-us/rest/api/microsoftfoundry/accountmanagement/quota-tiers/get) | 订阅当前层级、升级资格与升级策略 | 平台团队、自动化运维 | 不提供逐模型用量查询 |
 | [旧版配额申请表](https://aka.ms/oai/stuquotarequest) | 门户无法提交申请时的备用入口 | 实施、运维 | 申请规则见下文“政策概述” |
 
-站内相关说明：部署类型与区域范围见 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)；选择部署方式见 [选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)；估算成本时参考 [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)。
+站内相关说明：部署类型与选型见 [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)；估算成本时参考 [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)。
 
 ## 必须标出的坑
 
 - 配额范围随模型是否纳入订阅级管理而异。已纳入的模型可在门户 Quota 页的 Scope 列查看：Global Standard 的同一模型与版本跨区域共享订阅配额池，Data Zone Standard 在各数据区域内共享；其他模型可能按区域管理。
-- Global、Data Zone 和 Regional 不能只按价格比较。三者的数据处理范围、延迟波动与合规影响不同，选择方法见 [选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)。
+- Global、Data Zone 和 Regional 不能只按价格比较。三者的数据处理范围、延迟波动与合规影响不同，选择方法见 [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)。
 
 ## 政策概述
 

@@ -68,14 +68,14 @@ read_scope: 正文已读
 - 费用由两部分组成：按输入令牌收取的路由费，加上所选模型的用量费。由自有预留（PTU）部署的 OpenAI 模型承接的请求，只收路由费。费率以官方价格页为准。
 - 路由会分析提示词以决定路由，但不保存提示词。
 - 内容过滤器设在路由部署上，作用于该部署的全部流量，不按底层模型分别设置。
-- Auto 的数据始终按 Global Standard 方式处理。有数据驻留要求时，应使用自有路由部署，并选择 Data Zone Standard，部署类型的范围见 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。
+- Auto 的数据始终按 Global Standard 方式处理。有数据驻留要求时，应使用自有路由部署，并选择 Data Zone Standard，部署类型的范围见 [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)。
 
 ## 选择路径
 
 1. 先用单一模型跑通业务，记录质量、成本与延迟的基线。
 2. 用自己的提示词，在路由与基线模型之间做比较。官方建议在切换生产流量前完成这一步。
 3. 比较通过后，原型阶段使用 Auto；生产流量改用自有路由部署，并设定路由模式与模型子集。
-4. 按 [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment) 确认数据处理范围与部署类型。
+4. 按 [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types) 确认数据处理范围与部署类型。
 
 ## 限制
 
@@ -123,11 +123,11 @@ read_scope: 正文已读
 
 ## 相关页面
 
-- [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment)：固定单一模型时的部署类型选择。
-- [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)：各部署类型的数据处理范围与计费方式。
+- [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)：固定单一模型时的部署类型选择。
+- [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)：各部署类型的数据处理范围与计费方式。
 - [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：路由部署的配额池与 429 处理。
 - [计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)：按令牌计费与预留计费的差异。
-- [Responses API](https://docs.lunalight.top/article/aoai-responses-api) 与 [Chat Completions](https://docs.lunalight.top/article/aoai-chat-completions)：路由部署支持的两种调用接口。
+- [Responses API](https://docs.lunalight.top/article/aoai-responses-api) 与 [Chat Completions](https://docs.lunalight.top/article/aoai-responses-api)：路由部署支持的两种调用接口。
 
 ## 参考来源
 

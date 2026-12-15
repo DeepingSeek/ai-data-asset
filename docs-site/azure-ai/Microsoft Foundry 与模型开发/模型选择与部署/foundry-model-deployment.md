@@ -35,7 +35,7 @@ read_scope: 正文已读
 | 概念 | 要点 |
 | --- | --- |
 | 部署名 | 调用时放在请求的 `model` 字段。可以与模型名不同；同一模型可以用不同部署名部署多次，便于对比不同配置，例如不同的内容过滤器。 |
-| 部署类型 | 决定推理数据的处理范围、计费方式与配额池。类型清单与选择见 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。 |
+| 部署类型 | 决定推理数据的处理范围、计费方式与配额池。类型清单与选择见 [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)。 |
 | 配额 | 部署时按 TPM 分配，占用该模型在对应配额池中的额度。超出时申请增加，或调整其他部署的分配。规则见 [配额与区域可用性](https://docs.lunalight.top/article/aoai-quotas-rate-limits)。 |
 | 权限 | 创建与管理部署需要资源上的 Cognitive Services Contributor 或等效权限。 |
 | 市场订阅 | 合作伙伴与社区模型需要先在 Azure Marketplace 订阅；Foundry Models sold by Azure 不需要。 |
@@ -107,7 +107,7 @@ read_scope: 正文已读
 | 401 | 密钥无效，或 Entra ID 令牌的 scope 不正确 | 密钥、令牌与 scope |
 | 403 | 网络访问限制，或资源被滥用策略暂停 | 资源的网络设置；暂停需提交支持请求 |
 | 404 | 端点 URL 有误，或部署名不存在 | 端点与部署名 |
-| 429 | 超出配额或被限流 | 按 `retry-after-ms` 退避重试，见 [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry) |
+| 429 | 超出配额或被限流 | 按 `retry-after-ms` 退避重试，见 [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api) |
 | 500、503 | 服务端短暂故障 | 指数退避重试；持续出现时查看服务运行状况 |
 
 ## 限制
@@ -137,9 +137,9 @@ read_scope: 正文已读
 
 ## 相关页面
 
-- [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)：各部署类型的数据处理范围与计费方式。
+- [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)：各部署类型的数据处理范围与计费方式。
 - [配额与区域可用性](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：配额池、429 判断与申请增加。
-- [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry)：客户端的重试与退避写法。
+- [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api)：客户端的重试与退避写法。
 - [模型选择与生命周期](https://docs.lunalight.top/article/foundry-model-selection-lifecycle)：选型与版本退役。
 
 ## 参考来源

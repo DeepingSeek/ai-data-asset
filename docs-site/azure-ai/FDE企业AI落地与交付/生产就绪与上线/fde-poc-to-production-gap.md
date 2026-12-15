@@ -99,7 +99,7 @@ PoC 进入生产时可能出现五种失败模式。
 - [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac)：角色授权与认证方式的配置入口。
 - [网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)：私有连接与网络边界的配置入口。
 - [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)：配额与限流的概念与管理入口。
-- [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry)：限流类错误的处理方式。
+- [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api)：限流类错误的处理方式。
 - [安全过滤（Security filter）](https://docs.lunalight.top/article/search-security-filter)：检索结果按权限过滤的方法。
 - [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview)：追踪、指标与日志的整体结构。
 - [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method)：单任务成本与预算的估算方法。

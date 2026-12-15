@@ -31,11 +31,11 @@ read_scope: 正文已读
 | --- | --- | --- |
 | L00 | 课程环境设置（Course Setup） | [第一次调用模型与创建 agent](https://docs.lunalight.top/article/first-model-and-agent) |
 | L01 | 生成式 AI 与大语言模型入门（Introduction to Generative AI and LLMs） | — |
-| L02 | 探索与比较不同的 LLM（Exploring and Comparing Different LLMs） | [选择部署](https://docs.lunalight.top/article/foundry-choose-deployment) |
+| L02 | 探索与比较不同的 LLM（Exploring and Comparing Different LLMs） | [选择部署](https://docs.lunalight.top/article/foundry-deployment-types) |
 | L03 | 负责任地使用生成式 AI（Using Generative AI Responsibly） | [负责任 AI 与内容安全治理](https://docs.lunalight.top/article/responsible-ai-governance) |
 | L04 | 提示工程基础（Understanding Prompt Engineering Fundamentals） | — |
 | L05 | 进阶提示设计（Creating Advanced Prompts） | — |
-| L06 | 构建文本生成应用（Building Text Generation Applications） | [用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call) |
+| L06 | 构建文本生成应用（Building Text Generation Applications） | [Responses API 调用入口与对照](https://docs.lunalight.top/article/aoai-responses-api) |
 
 “—”表示暂无直接对应的页面。L07 及之后的 genai 课程不在这条学习路线中，读者可按各课 README 选读。
 

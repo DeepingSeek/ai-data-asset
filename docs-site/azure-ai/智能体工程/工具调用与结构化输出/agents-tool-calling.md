@@ -61,7 +61,7 @@ Tool calling（函数调用）是模型请求“调用某个函数并传入这�
 
 ## 结构化输出
 
-结构化输出是让模型按给定的 JSON Schema 返回数据的能力。Tool calling 中的参数本身就是一种结构化输出：模型按参数 schema 生成，应用再解析与校验。协议层的写法见 [函数调用（API 写法）](https://docs.lunalight.top/article/aoai-function-calling)，schema 支持的关键字与模型范围见 [结构化输出（API 写法）](https://docs.lunalight.top/article/aoai-structured-outputs)。
+结构化输出是让模型按给定的 JSON Schema 返回数据的能力。Tool calling 中的参数本身就是一种结构化输出：模型按参数 schema 生成，应用再解析与校验。协议层的写法（工具声明、回传结果与 JSON Schema 输出）见 [工具调用、结构化输出与嵌入](https://docs.lunalight.top/article/aoai-function-calling)，两种接口的差异见 [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api)。
 
 以下校验与失败处理为应用侧做法：
 

@@ -1,162 +1,113 @@
 ---
-title: 函数调用
+title: 工具调用、结构化输出与嵌入
 slug: aoai-function-calling
 category: Microsoft Foundry 与模型开发 > 模型调用与 API
 type: Post
 status: Published
-last_synced_at: 2026-11-27
-content_role: runbook
-volatility: medium
+last_synced_at: 2026-12-14
+content_role: reference-card
+volatility: high
 sources:
   - https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/function-calling
+  - https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs
+  - https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/embeddings
   - https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses
 read_scope: 正文已读
 ---
 
-# 函数调用
+# 工具调用、结构化输出与嵌入
 
-Azure OpenAI 的函数调用有两种写法：Chat Completions 和 Responses。本页对照两者的请求格式与结果回传方式，并给出可运行的最小示例。
+这三种能力分别解决三类问题：让模型调用应用里的函数（工具调用），让输出严格符合指定的结构（结构化输出），把文本转换为向量（嵌入）。本页对照关键格式与约束，完整的代码与步骤以官方教程为准。
 
-函数调用的通用概念、工具设计和安全要求，见 [工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)。
+![图：函数调用的往返过程，从带工具声明的请求到按调用标识回传结果](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-function-calling-01.png)
 
-## 前提
+## 解决的典型问题
 
-- 一个支持函数调用的模型部署，并记下部署名。
-- 端点形如 `https://<资源名称>.openai.azure.com/openai/v1/`。
-- 认证方式为 API 密钥或 Microsoft Entra ID。
+- 模型需要调用业务函数，工具声明与结果回传的格式在两种接口中不同。
+- 需要稳定的结构化结果，而不只是合法的 JSON。
+- 需要把文本转换为向量，用于检索、分类或聚类。
 
-## 两种写法的对照
+## 工具调用
 
-| 环节 | Chat Completions | Responses |
+工具调用的通用设计与安全要求，见 [工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)。下表只对照两种接口的 API 写法。
+
+| 环节 | Chat Completions | Responses API |
 | --- | --- | --- |
-| 工具声明 | `tools` 每项为 `{"type": "function", "function": {name, description, parameters}}` | `tools` 每项为扁平结构 `{"type": "function", name, description, parameters}` |
-| 模型返回的调用 | `message.tool_calls`，每项含 `id`、`function.name`、`function.arguments` | `output` 中 `type` 为 `function_call` 的项，含 `call_id`、`name`、`arguments` |
-| 回传结果 | 追加一条 `role` 为 `tool` 的消息，并带 `tool_call_id` | 追加一项 `type` 为 `function_call_output` 的内容，并带 `call_id` 与 `output` |
-| 继续生成 | 再次调用 chat.completions，传入包含工具结果的完整 messages | 把返回的输出项和工具结果追加到 input，再次调用 responses |
-| 并行调用 | 一次响应可含多个 tool_calls，每个都要回传结果 | 一次响应可含多个 function_call 项，每个都要用对应的 call_id 回传结果 |
+| 工具声明 | `tools` 的每一项包一层 `function` 对象 | `tools` 的每一项为扁平结构 |
+| 模型返回的调用 | `message` 中的 `tool_calls`，含调用标识、函数名与参数 | `output` 中类型为函数调用的项，含 `call_id`、函数名与参数 |
+| 回传结果 | 追加 `role` 为 `tool` 的消息，并带上调用标识 | 追加类型为函数调用输出的项，并带上 `call_id` |
+| 继续生成 | 带上工具结果的完整 `messages` 再次请求 | 把输出项与工具结果追加到 `input` 再次请求 |
+| 并行调用 | 一次响应可含多个调用，每个都要回传结果 | 同样可含多个调用，按 `call_id` 逐个回传 |
 
-Chat Completions 的 `functions` 和 `function_call` 参数已弃用，改用 `tools` 和 `tool_choice`。`tool_choice` 可设为 `auto`（默认）、`none`，或指定某个函数名强制调用。
+要点：
 
-![图：函数调用的往返过程，从带 tools 的请求到按 id 回传结果](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-function-calling-01.png)
+- 工具的参数是模型生成的 JSON。应用端要捕获解析失败的情况，必要时重新请求。
+- 每个调用都必须回传对应的结果。缺少任何一个，下一次请求都会失败。
+- 函数名、描述与参数说明决定模型何时调用、如何填参数。写清用途与格式。
+- 工具调用的选择方式（`tool_choice`）与旧参数的对应关系，以官方页面为准。
 
-## 最小示例：Chat Completions
+## 结构化输出
 
-```python
-import json
-import os
-from openai import OpenAI
+- JSON mode 只保证输出是合法的 JSON。结构化输出还保证输出符合指定的 JSON Schema。
+- Chat Completions 用 `response_format` 定义 Schema，Responses API 用 `text.format` 定义。
+- 编写 Schema 时的常用规则：所有字段列入必填项，可选字段用可空的联合类型表示；每个对象都关闭额外属性；根对象不能是联合类型；支持引用与递归定义。
+- 对象的属性数量、嵌套层数与可用的关键字有限制。不支持的关键字清单随版本变化，以官方页面为准。
+- 与工具调用一起使用时，需要为函数设置严格模式，并关闭并行调用。
+- 响应中出现拒绝内容时，不解析结果，向用户提示。
+- 以下场景不支持结构化输出：使用自有数据的检索、Assistants 与 Foundry Agent 服务。其他限制以官方页面为准。
 
-client = OpenAI(
-    base_url="https://<资源名称>.openai.azure.com/openai/v1/",
-    api_key=os.getenv("AZURE_OPENAI_API_KEY"),
-)
-MODEL = "<部署名>"
+## 嵌入
 
-def get_order_status(order_id):
-    # 示例实现，替换为可信的数据源
-    return {"order_id": order_id, "status": "Shipped"}
+![图：入库时，文本先切分成块，再转成向量写入索引；查询时，问题同样转成向量，与索引比较，取出相近内容交给模型](https://raw.githubusercontent.com/DeepingSeek/ai-data-asset/main/assets/diagrams/export/aoai-embeddings-01.png)
 
-tools = [{
-    "type": "function",
-    "function": {
-        "name": "get_order_status",
-        "description": "查询订单状态",
-        "parameters": {
-            "type": "object",
-            "properties": {"order_id": {"type": "string"}},
-            "required": ["order_id"],
-        },
-    },
-}]
+- 嵌入模型把文本转换为一组浮点数，语义相近的文本，向量之间的距离也更近。
+- 常见用途是向量检索、分类和聚类。检索增强生成中的切分与向量化，见 [切分与向量化](https://docs.lunalight.top/article/rag-chunking-vectorization)；索引中向量字段的设计，见 [索引字段](https://docs.lunalight.top/article/search-index-fields)。
+- 向量的维度由所用的嵌入模型决定。不同模型生成的向量不能直接比较。
+- 一次请求可以传入多条文本。输入条数与一次请求的 token 总量都有上限，超限会返回请求错误。按官方页面的建议拆分批量请求。
+- 认证方式与所需角色，以官方页面和 [身份与 RBAC](https://docs.lunalight.top/article/foundry-identity-rbac) 为准。
 
-messages = [{"role": "user", "content": "订单 A123 的状态是什么？"}]
+## 实操
 
-# 第一次调用：模型决定是否调用函数
-first = client.chat.completions.create(
-    model=MODEL, messages=messages, tools=tools, tool_choice="auto",
-)
-message = first.choices[0].message
-messages.append(message)
+以下入口只做跳转，操作步骤以官方页面为准。
 
-# 执行函数，并按 tool_call_id 回传结果
-for call in message.tool_calls or []:
-    args = json.loads(call.function.arguments)
-    result = get_order_status(args["order_id"])
-    messages.append({
-        "role": "tool",
-        "tool_call_id": call.id,
-        "content": json.dumps(result, ensure_ascii=False),
-    })
-
-# 第二次调用：得到基于工具结果的最终回答
-final = client.chat.completions.create(model=MODEL, messages=messages)
-print(final.choices[0].message.content)
-```
-
-## 最小示例：Responses
-
-```python
-import json
-import os
-from openai import OpenAI
-
-client = OpenAI(
-    base_url="https://<资源名称>.openai.azure.com/openai/v1/",
-    api_key=os.getenv("AZURE_OPENAI_API_KEY"),
-)
-MODEL = "<部署名>"
-
-def get_order_status(order_id):
-    # 示例实现，替换为可信的数据源
-    return {"order_id": order_id, "status": "Shipped"}
-
-tools = [{
-    "type": "function",
-    "name": "get_order_status",
-    "description": "查询订单状态",
-    "parameters": {
-        "type": "object",
-        "properties": {"order_id": {"type": "string"}},
-        "required": ["order_id"],
-        "additionalProperties": False,
-    },
-}]
-
-conversation = [{"role": "user", "content": "订单 A123 的状态是什么？"}]
-
-response = client.responses.create(model=MODEL, input=conversation, tools=tools)
-
-# 保留模型返回的输出项（含 function_call），再追加工具结果
-conversation += [item.model_dump(exclude_none=True) for item in response.output]
-for item in response.output:
-    if item.type == "function_call":
-        args = json.loads(item.arguments)
-        result = get_order_status(args["order_id"])
-        conversation.append({
-            "type": "function_call_output",
-            "call_id": item.call_id,
-            "output": json.dumps(result, ensure_ascii=False),
-        })
-
-final = client.responses.create(model=MODEL, input=conversation, tools=tools)
-print(final.output_text)
-```
+- [函数调用](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/function-calling)：两种接口下的工具声明、回传结果与并行调用。
+- [结构化输出](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs)：JSON Schema 输出的写法、两种接口的差异与不支持的场景。
+- [使用 Azure OpenAI 生成嵌入](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/embeddings)：嵌入调用的写法、认证方式与输入上限。
+- [使用 Azure OpenAI Responses API](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses)：Responses API 中的函数调用输出项与内置工具。
 
 ## 排错
 
 | 现象 | 处理 |
 | --- | --- |
-| arguments 不是合法 JSON | 官方提示返回的 JSON 不一定总是有效。应用端用 try/except 处理解析错误，必要时重新请求。 |
-| 多个调用只回传了部分结果 | 每个调用都需要一条对应的结果（tool_call 的 id 或 function_call 的 call_id），否则下一次调用会失败。 |
-| 模型不调用函数，或参数不对 | 在函数和参数的 description 中写清用途和格式。 |
+| 函数参数不是合法的 JSON | 应用端捕获解析错误，必要时重新请求 |
+| 工具调用缺少回传结果 | 核对每个调用标识都有对应的结果 |
+| 模型不调用函数，或参数不对 | 改进函数与参数的描述，写清用途和格式 |
+| 结构化输出请求被拒绝，提示 Schema 不支持 | 对照官方页面的关键字清单，删除对应约束 |
+| 嵌入请求返回请求错误 | 按官方页面检查输入条数、单条长度与 token 总量，拆分请求 |
+| 响应中出现拒绝内容 | 按拒绝处理，不解析内容 |
+
+通用的错误码与重试规则，见 [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api)。
+
+## 清理
+
+- 工具调用与结构化输出不创建资源，无需清理。
+- 嵌入与对话调用的计费，见 [模型计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)。
 
 ## 限制
 
-- 支持函数调用的模型、API 和部署类型因模型与版本而异，以模型详情为准。
-- 工具和函数描述有长度上限，具体数值以官方页面为准。
-- 与结构化输出一起使用（strict 模式）时，需要关闭并行调用，见 [结构化输出](https://docs.lunalight.top/article/aoai-structured-outputs)。
+- 支持的模型、API 与部署类型因模型而异，以模型详情为准。
+- 工具调用与结构化输出的支持范围、Schema 限制与 API 行为随版本变化，以官方页面为准。
+- 嵌入模型的输入上限、可用区域与可用性，以官方页面为准。
+
+## 相关页面
+
+- [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api)：两种调用入口的对照，错误码与重试。
+- [工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)：工具调用的通用设计与安全要求。
+- [切分与向量化](https://docs.lunalight.top/article/rag-chunking-vectorization)：检索增强生成中向量的生成与切分。
 
 ## 参考来源
 
-- [函数调用](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/function-calling)：Chat Completions 的函数定义、tool_calls 与 tool 消息格式，tool_choice 与并行调用示例。
-- [使用 Azure OpenAI Responses API](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses)：Responses 的函数调用输出项与 function_call_output 格式。
+- [函数调用](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/function-calling)：两种接口的工具声明、回传结果与并行调用。
+- [结构化输出](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs)：JSON Schema 输出、两种接口的写法与限制。
+- [使用 Azure OpenAI 生成嵌入](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/embeddings)：嵌入调用、认证与批量输入的说明。
+- [使用 Azure OpenAI Responses API](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses)：函数调用输出项与内置工具。

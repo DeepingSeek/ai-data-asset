@@ -89,7 +89,7 @@ read_scope: 正文已读
 - 被拒绝的请求同样计入每分钟限额，不退避的重发会让限流更严重。
 - 响应头 `x-ratelimit-remaining-requests` 与 `x-ratelimit-remaining-tokens` 给出剩余额度，应用可据此提前降速，降速阈值由团队自行设定。
 - 把响应头 `x-ratelimit-limit-tokens` 与部署配置的 TPM 对比，可以判断是否存在临时下调。
-- 客户端重试的写法见 [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry)。
+- 客户端重试的写法见 [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api)。
 
 ## 查看与调整配额
 
@@ -115,7 +115,7 @@ read_scope: 正文已读
 1. 在区域可用性页确认模型在目标区域、目标部署类型中上线（模块地图第 1 项）。
 2. 在门户 Quota 页确认该区域有配额，并看 Scope 列判断是订阅级还是区域级管理。
 3. 确认依赖的语音、内容安全、Agent 服务在同一区域可用（模块地图第 8 项）。
-4. 有数据驻留要求时，按 [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types) 选择 Global、Data Zone 或地理区域类型。
+4. 有数据驻留要求时，按 [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types) 选择 Global、Data Zone 或地理区域类型。
 5. 政府云部署：模型区域与功能清单以政府云页面为准。批处理、微调、无服务器端点等功能在政府云中不可用（见模块地图第 8 项）。
 
 ## 限制
@@ -141,9 +141,9 @@ read_scope: 正文已读
 
 ## 相关页面
 
-- [部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)：三类部署的数据处理范围与计费方式。
+- [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)：三类部署的数据处理范围与计费方式。
 - [模型路由（Model Router）](https://docs.lunalight.top/article/foundry-model-router)：路由部署的配额与限流。
-- [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry)：429 的客户端重试写法。
+- [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api)：429 的客户端重试写法。
 - [模型选择与生命周期](https://docs.lunalight.top/article/foundry-model-selection-lifecycle)：版本退役时配额与部署如何迁移。
 
 ## 参考来源

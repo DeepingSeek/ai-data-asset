@@ -1,5 +1,5 @@
 ---
-title: VS Code 扩展
+title: VS Code 工具地图
 slug: foundry-vscode-extension
 category: Microsoft Foundry 与模型开发 > 资源与开发工具
 type: Post
@@ -12,9 +12,9 @@ sources:
 read_scope: 正文已读
 ---
 
-# VS Code 扩展
+# VS Code 工具地图
 
-在 VS Code 中，Microsoft Foundry Toolkit 扩展可以发现和比较模型、创建与调试 agent、添加工具、查看追踪和运行评测。
+本页用于查找：在 VS Code 的 Microsoft Foundry Toolkit 扩展中，每类任务在哪个区域、由哪个入口完成，以及应该去哪一页看细节。操作步骤以官方快速入门为准。
 
 ## 前提
 
@@ -42,7 +42,7 @@ read_scope: 正文已读
 
 | 任务 | 入口或功能 | 相关页面 |
 | --- | --- | --- |
-| 发现和比较模型 | Model Catalog、Model Playground。可比较提示词、参数和附件 | [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment) |
+| 发现和比较模型 | Model Catalog、Model Playground。可比较提示词、参数和附件 | [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types) |
 | 创建 prompt agent | Agent Builder。保存版本，并生成调用已保存 agent 的客户端代码 | [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) |
 | 开发 hosted agent | 基于 Microsoft Agent Framework 的代码项目，可从源码或容器镜像部署 | [Quickstart: Deploy your first hosted agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent) |
 | 添加工具 | Tool Catalog，发现 Foundry 工具、MCP 服务器和 toolbox | [为智能体添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools) |

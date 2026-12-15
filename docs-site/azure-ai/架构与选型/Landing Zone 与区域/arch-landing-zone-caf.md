@@ -80,7 +80,7 @@ Azure Policy 用于评估资源是否符合组织规则，并可审计、拒绝�
 
 ## 数据驻留与区域策略
 
-位置类策略限制资源可创建的区域，但不决定推理数据的处理范围。推理数据范围由部署类型决定，详见[部署类型与区域范围](https://docs.lunalight.top/article/foundry-deployment-types)。有驻留要求时，应同时核对资源位置策略和部署类型。
+位置类策略限制资源可创建的区域，但不决定推理数据的处理范围。推理数据范围由部署类型决定，详见[部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types)。有驻留要求时，应同时核对资源位置策略和部署类型。
 
 ## 日志集中
 

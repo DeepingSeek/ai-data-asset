@@ -34,8 +34,8 @@ Foundry 把智能体、模型和工具放在同一个资源提供程序命名空
 相关页面：
 
 - **智能体**：[Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types)、[提示词智能体概念](https://docs.lunalight.top/article/foundry-prompt-agent)、[托管智能体概念](https://docs.lunalight.top/article/foundry-hosted-agent)、[语音智能体](https://docs.lunalight.top/article/foundry-voice-agent)
-- **模型**：[选择部署](https://docs.lunalight.top/article/foundry-choose-deployment)、[部署类型与数据处理范围](https://docs.lunalight.top/article/foundry-deployment-types)
-- **模型调用与 API**：[Responses API](https://docs.lunalight.top/article/aoai-responses-api)、[函数调用](https://docs.lunalight.top/article/aoai-function-calling)、[结构化输出](https://docs.lunalight.top/article/aoai-structured-outputs)
+- **模型**：[选择部署](https://docs.lunalight.top/article/foundry-deployment-types)、[部署类型与数据处理范围](https://docs.lunalight.top/article/foundry-deployment-types)
+- **模型调用与 API**：[Responses API](https://docs.lunalight.top/article/aoai-responses-api)、[函数调用](https://docs.lunalight.top/article/aoai-function-calling)、[结构化输出](https://docs.lunalight.top/article/aoai-function-calling)
 - **工具与知识**：[Toolbox](https://docs.lunalight.top/article/foundry-toolbox)、[为智能体添加工具](https://docs.lunalight.top/article/foundry-add-agent-tools)
 - **开发与资源**：[SDK 与项目](https://docs.lunalight.top/article/foundry-sdk-projects)、[VS Code 扩展](https://docs.lunalight.top/article/foundry-vscode-extension)、[用 IaC 创建资源](https://docs.lunalight.top/article/foundry-create-resource-iac)
 - **身份与网络**：[身份、RBAC 与策略](https://docs.lunalight.top/article/foundry-identity-rbac)、[网络隔离](https://docs.lunalight.top/article/foundry-network-isolation)
@@ -58,11 +58,11 @@ Foundry 把智能体、模型和工具放在同一个资源提供程序命名空
 | 我想…… | 去哪里 |
 | --- | --- |
 | 选择服务，或判断该用哪类 AI 能力 | [选择适合的 Azure AI 能力](https://docs.lunalight.top/article/choose-azure-ai-service) |
-| 第一次调用模型 | [用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call) |
-| 用 Chat Completions 调用模型 | [用 Chat Completions 完成模型调用](https://docs.lunalight.top/article/aoai-chat-completions) |
-| 生成文本向量 | [用嵌入模型生成向量](https://docs.lunalight.top/article/aoai-embeddings) |
+| 第一次调用模型 | [Responses API 调用入口与对照](https://docs.lunalight.top/article/aoai-responses-api) |
+| 用 Chat Completions 调用模型 | [调用入口与对照](https://docs.lunalight.top/article/aoai-responses-api) |
+| 生成文本向量 | [嵌入的调用方式](https://docs.lunalight.top/article/aoai-function-calling) |
 | 选择模型，并了解版本的生命周期 | [模型选择与生命周期](https://docs.lunalight.top/article/foundry-model-selection-lifecycle) |
-| 选择部署方式 | [如何选择部署方式](https://docs.lunalight.top/article/foundry-choose-deployment) |
+| 选择部署方式 | [部署类型与选型](https://docs.lunalight.top/article/foundry-deployment-types) |
 | 处理 429 或配额不足 | [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) |
 | 创建第一个提示词智能体 | [Quickstart: Create a prompt agent](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent) |
 | 选择智能体类型 | [Agent 类型对比](https://docs.lunalight.top/article/foundry-agent-types) |

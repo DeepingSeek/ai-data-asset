@@ -44,7 +44,7 @@ Foundry-Local-Lab 是一套在本机运行语言模型并构建应用的研讨�
 
 | 模块 | 内容 | 对照的站内页面 |
 | --- | --- | --- |
-| Part 1 至 Part 3 | CLI 与 SDK，模型别名，服务管理，OpenAI 兼容接口的流式对话 | [用 Chat Completions 完成模型调用](https://docs.lunalight.top/article/aoai-chat-completions) |
+| Part 1 至 Part 3 | CLI 与 SDK，模型别名，服务管理，OpenAI 兼容接口的流式对话 | [调用入口与对照](https://docs.lunalight.top/article/aoai-responses-api) |
 | Part 4 | 检索增强生成的最小流程 | [RAG 最小端到端示例](https://docs.lunalight.top/article/rag-minimal-end-to-end) |
 | Part 5 | 单智能体的指令、角色与结构化输出 | [智能体的组成与执行循环](https://docs.lunalight.top/article/agents-anatomy-loop) |
 | 后续主题 | 多智能体协作与反馈，工具调用，评测 | [单智能体与多智能体](https://docs.lunalight.top/article/agents-single-vs-multi)、[工具调用与结构化输出](https://docs.lunalight.top/article/agents-tool-calling)、[评测指标与方法](https://docs.lunalight.top/article/eval-metrics-methods) |

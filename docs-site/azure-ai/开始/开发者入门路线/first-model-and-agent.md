@@ -22,7 +22,7 @@ read_scope: 正文已读
 
 - 一个有效的 Azure 订阅，以及可访问的 Microsoft Foundry 项目。
 - 按这条路线调用已部署的模型。没有部署时，先按官方快速入门“设置 Microsoft Foundry 资源”的说明完成资源创建与模型部署；其他免部署调用方式以[官方快速入门](https://learn.microsoft.com/en-us/azure/foundry/quickstarts/get-started-code)为准。
-- 本机装有 Python。第 3 步的 SDK 与认证库安装方法见[第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)；其他开发环境按官方快速入门准备。
+- 本机装有 Python。第 3 步的 SDK 与认证库安装方法见[官方教程：使用 Responses API](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses)；其他开发环境按官方快速入门准备。
 - 能以 `az login` 登录，且该账号对项目有访问权限。
 
 ## 三步
@@ -39,7 +39,7 @@ read_scope: 正文已读
 
 ### 第 3 步：第一次模型调用
 
-- 操作：按[用 Responses API 完成第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)向已部署的模型发送一条文本请求。
+- 操作：按[官方教程：使用 Responses API](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses)向已部署的模型发送一条文本请求。调用入口的对照与常见错误见[调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api)。
 - 预期结果：请求成功返回一个完整的响应对象，其中包含模型生成的文本。文本内容随输入而变。
 
 ### 延伸：第一个提示词智能体
@@ -51,7 +51,7 @@ read_scope: 正文已读
 
 | 现象 | 处理 |
 | --- | --- |
-| 认证失败 | 重新执行 `az login`，确认账号对项目有访问权限。第 3 步页面中说明了认证方式。 |
+| 认证失败 | 重新执行 `az login`，确认账号对项目有访问权限。第 3 步的官方教程说明了认证方式。 |
 | 找不到模型部署 | 核对项目名称与部署名。代码中的模型参数需与部署名一致。 |
 | 模型在所选区域不可用 | 模型与部署类型的区域范围不同，见[部署类型](https://docs.lunalight.top/article/foundry-deployment-types)。 |
 | 返回 429 或配额不足 | 查看[配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits)，加入重试与退避后再试。 |
@@ -60,7 +60,7 @@ read_scope: 正文已读
 
 - 不再需要的模型部署可在门户中删除。删除部署和资源对计费的影响见[计费与成本](https://docs.lunalight.top/article/foundry-billing-cost)。
 - 删除资源组会删除其中的资源、项目与数据。只在确认不再需要时执行。
-- Responses API 支持按 ID 删除存储的响应。默认保留期限见[官方说明](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses)与[第一次模型调用](https://docs.lunalight.top/article/aoai-first-call)。
+- Responses API 支持按 ID 删除存储的响应。默认保留期限见[官方说明](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses)与[Responses API 调用入口与对照](https://docs.lunalight.top/article/aoai-responses-api)。
 
 ## 限制
 

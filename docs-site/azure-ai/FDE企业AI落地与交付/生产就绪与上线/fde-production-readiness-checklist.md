@@ -37,7 +37,7 @@ read_scope: 仅元数据
 | 6 Prompt 注入防护 | 用户输入与检索内容按不可信数据处理，工具调用前完成参数与权限校验，注入类样本纳入回归集。见 [Prompt Injection 与防护](https://docs.lunalight.top/article/security-prompt-injection) | 注入样本测试结果；工具网关校验规则；回归集版本记录 | 应用负责人、安全负责人 |
 | 7 上线门禁 | 回归集达到团队定义的门槛，人工复核无未解决的分歧，门禁记录完整。见 [上线门禁](https://docs.lunalight.top/article/eval-release-gates) | 评测报告；门禁记录；人工复核结论 | 评测负责人、应用负责人 |
 | 8 配额与限流 | 容量已按峰值估算并预留，限流类错误有明确处理路径，高峰流量有压测记录。见 [配额与速率限制](https://docs.lunalight.top/article/aoai-quotas-rate-limits) | 容量估算表；压测报告；配额申请记录 | 平台团队、应用负责人 |
-| 9 重试与熔断 | 重试次数、退避方式与熔断条件由团队定义，重试不会放大限流，降级路径经过演练。见 [处理错误与重试](https://docs.lunalight.top/article/aoai-error-handling-retry) | 重试与熔断配置；故障演练记录 | 应用负责人 |
+| 9 重试与熔断 | 重试次数、退避方式与熔断条件由团队定义，重试不会放大限流，降级路径经过演练。见 [调用入口、对照与错误处理](https://docs.lunalight.top/article/aoai-responses-api) | 重试与熔断配置；故障演练记录 | 应用负责人 |
 | 10 日志与告警 | 请求追踪、指标与审计日志已接入，告警有接收人和响应安排，日志字段符合数据边界规则。见 [可观测性概览](https://docs.lunalight.top/article/foundry-observability-overview) | 仪表板导出；告警规则清单；值班表；日志留存规则 | 运维负责人 |
 | 11 成本预算 | 项目预算与超限告警已设置，单任务成本有基线，超限动作已定义。估算方法见 [成本估算方法](https://docs.lunalight.top/article/cost-estimation-method) | 预算配置；单任务成本估算表；告警测试记录 | 业务负责人、运维负责人 |
 | 12 灾难恢复 | 关键组件的恢复目标与备份范围已定义，恢复步骤经过演练 | 恢复方案；演练记录；索引与配置的备份记录 | 平台团队 |
