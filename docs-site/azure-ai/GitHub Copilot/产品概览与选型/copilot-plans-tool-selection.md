@@ -3,7 +3,7 @@ title: GitHub Copilot 套餐与工具选型
 slug: copilot-plans-tool-selection
 category: GitHub Copilot > 产品概览与选型
 type: Post
-status: Draft
+status: Published
 last_synced_at: 2026-12-14
 content_role: decision
 read_scope: 正文已读
@@ -20,7 +20,7 @@ sources:
 
 # GitHub Copilot 套餐与工具选型
 
-选择 GitHub Copilot 套餐，先看三件事：使用者是个人还是组织，需要的是行内补全与聊天，还是云端 Agent 和集中管理，以及团队是否需要统一控制模型、用量与数据。套餐决定可用的功能、额度与管理方式，而额度与模型范围的变化较快，本页只给选型思路，具体价格、额度和模型清单以套餐页为准。适合：为个人、小团队或整个组织选择 Copilot 方案的负责人。
+选择 GitHub Copilot 套餐，先看三件事：使用者是个人还是组织，需要的是行内补全与聊天，还是云端 Agent 和集中管理，以及团队是否需要统一控制模型、用量与数据。套餐决定可用的功能、额度与管理方式，而额度与模型范围的变化较快，具体价格、额度和模型清单以套餐页为准。适合：为个人、小团队或整个组织选择 Copilot 方案的负责人。
 
 ## 解决的典型问题
 
@@ -41,24 +41,21 @@ GitHub Enterprise Server 目前不能使用 Copilot，这类环境需要另行�
 
 ## 选型判断
 
-- **只需要行内补全和聊天**：个人方案已能满足，先用一段时间观察用量。
-- **需要云端 Agent 与 Pull Request 流程**：确认所选方案与客户端都支持这些功能，并检查组织是否已启用相应策略。
-- **团队需要统一的模型、MCP 与插件策略**：选择组织或企业方案，由管理员在策略中设定。
-- **需要审计日志、预算上限与成本中心**：选择企业方案，或组织方案加组织预算。
-- **需要接入自有模型**：自带密钥（BYOK）目前在企业与组织配置中处于公开预览，并受策略控制，是否启用需要先确认。
+- 只需要行内补全和聊天：个人方案已能满足，先用一段时间观察用量。
+- 需要云端 Agent 与 Pull Request 流程：确认所选方案与客户端都支持这些功能，并检查组织是否已启用相应策略。
+- 团队需要统一的模型、MCP 与插件策略：选择组织或企业方案，由管理员在策略中设定。
+- 需要审计日志、预算上限与成本中心：选择企业方案，或组织方案加组织预算。
+- 需要接入自有模型：自带密钥（BYOK）的两种形式与当前状态见 [Bring your own key for GitHub Copilot](https://docs.github.com/en/copilot/concepts/models/bring-your-own-key)，启用前核对该功能的适用方案。
 
 ## 模型选择方式
 
-用户通常可以在支持的界面中选择具体模型，也可以选择 Auto，由 Copilot 按任务的复杂度与当前可用性挑选模型。Auto 下的用量仍按实际所用的模型计费，付费方案在部分场景有模型费用折扣。不同模型的速度与推理能力各有侧重，同一模型在不同 IDE 中的可用性也可能不同。
+用户可以在支持的界面中选择具体模型，也可以选择 Auto 由 Copilot 自动挑选。Auto 下的用量按实际选中的模型计费，付费方案在 Copilot Chat 与 Copilot 云端 Agent 中使用 Auto 时享有模型费用折扣，规则详见 [About GitHub Copilot auto model selection](https://docs.github.com/en/copilot/concepts/models/auto-model-selection)。
 
 ## 计费与用量控制
 
-- 个人与组织的高级用量以 AI credits 计量。代码补全与下一编辑建议（next edit suggestions）不按 credits 计费。
-- 组织和企业的额度可以在成员之间共享，额度不结转到下一个月。
-- 预算分为用户、成本中心、组织与企业等层级。用户级预算始终硬性停止，其他层级需要启用“超出预算时停止用量”才会停止。
-- 席位按周期末的使用者计算。移除成员后，计费持续到本周期结束。
+Copilot Business 与 Copilot Enterprise 的每个许可证为共享额度池贡献 AI credits。组织席位按周期末已分配的席位数计算，成员被移出后，其席位计费持续到当前周期结束。个人与组织的计费规则、预算层级与超额处理见官方计费页：[Usage-based billing for individuals](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing)、[Usage-based billing for organizations and enterprises](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing)，席位规则见 [Seats and billing cycles for organizations and enterprises](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/seats-and-billing-cycles)。
 
-计费细节与成本评估方法放在 [GitHub Copilot 成本与使用评估](copilot-cost-usage-evaluation.md)。
+计费细节与成本评估方法参见《GitHub Copilot 成本与使用评估》。
 
 ## 工具比较维度
 
@@ -77,7 +74,6 @@ GitHub Enterprise Server 目前不能使用 Copilot，这类环境需要另行�
 
 - 套餐、额度与模型范围变化较快。在采购或推广前，需要打开套餐页核对当前内容。
 - 不同客户端对功能的支持不同，套餐能力与客户端能力需要分别确认。
-- 本页不写价格与额度数字。
 
 ## 相关页面
 
@@ -92,7 +88,7 @@ GitHub Enterprise Server 目前不能使用 Copilot，这类环境需要另行�
 - [Plans for GitHub Copilot - GitHub Docs](https://docs.github.com/en/copilot/get-started/plans)：列出各类方案的适用对象与差异方向。
 - [Models in GitHub Copilot - GitHub Docs](https://docs.github.com/en/copilot/concepts/models/overview)：说明模型选择的基本方式与可用性限制。
 - [About GitHub Copilot auto model selection - GitHub Docs](https://docs.github.com/en/copilot/concepts/models/auto-model-selection)：说明 Auto 的工作方式、计费规则与可用范围。
-- [Bring your own key for GitHub Copilot - GitHub Docs](https://docs.github.com/en/copilot/concepts/models/bring-your-own-key)：说明自带模型的两种形式与预览状态。
+- [Bring your own key for GitHub Copilot - GitHub Docs](https://docs.github.com/en/copilot/concepts/models/bring-your-own-key)：说明自带模型的两种形式。
 - [Usage-based billing for individuals - GitHub Docs](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing)：说明个人用户的 AI credits 与超额规则。
 - [Usage-based billing for organizations and enterprises - GitHub Docs](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing)：说明组织与企业的额度共享与计费方式。
 - [Seats and billing cycles for organizations and enterprises - GitHub Docs](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/seats-and-billing-cycles)：说明席位分配与周期计费规则。
